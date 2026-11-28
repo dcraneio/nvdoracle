@@ -1,0 +1,12 @@
+figures.py start 2026-12-01T22:34:59Z
+python 3.10.12 matplotlib 3.10.9 numpy 2.2.6 on Linux-6.8.0-149-generic-x86_64-with-glibc2.35
+wrote fig_pipeline
+wrote fig_nvd_self_agreement
+wrote fig_corpus_tiers
+wrote fig_per_metric_accuracy
+wrote fig_confidence_per_metric
+wrote fig_era_shift
+wrote fig_reader_test
+wrote fig_cartography
+wrote fig_unscored
+done in 2.84 s

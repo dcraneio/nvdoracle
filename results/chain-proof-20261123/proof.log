@@ -1,0 +1,28 @@
+== (b) prepare
+2026-11-23T14:34:02Z
+# cpu_layout: measured profile: 2026-10-24 desktop, fold-0 expert jobs, pinned 4x6 SMT -12.47% vs unpinned 3x8
+machine: {"cpus": 24, "physical_cores": 12, "cpu_model": "AMD Ryzen 9 5900X 12-Core Processor", "mem_available_gb": 61.5, "layout": "pinned: 4 workers x 6 threads"}
+[2026-11-23T14:34:02Z] build
+8 s built {"cves": 398385, "scored": 154617, "rejected": 18412, "unscored": 225356, "with_nvd_v30": 41536, "with_cna_vector": 80567, "with_cisa_vector": 24146, "desc_rule_hit": 6853, "no_en_description": 0}
+[2026-11-23T14:34:10Z] meta
+{
+ "input_manifest_sha256": "11c4ad4528398bd477848923f875b1cc10dcb61ce32ff85c9eca782f14b2f405",
+ "labels_sha256": "57e4f26e593143e00e1735a0690619f45f3e8fb39a0646d3818e90f03c48346f",
+ "script_sha256": "87d607d26340970f30727da3e92dd06e0079c4ee17d2d0846e1dd92e637d9e70",
+ "output_sha256": "e64e5cd84af4bd40bc2140631982590792ba873fcefffc7219604c72f1fa38a7",
+ "records": 225356,
+ "labels": 225356
+}
+wrote $PROOF/b/inputs (labels, cna, meta)
+57e4f26e593143e00e1735a0690619f45f3e8fb39a0646d3818e90f03c48346f  $PROOF/b/inputs/labels.jsonl.gz
+3217f54173b092479afc23bbe57b525265ed25d81961cd7e2558c71d24b99520  $PROOF/b/inputs/cna.jsonl.gz
+e64e5cd84af4bd40bc2140631982590792ba873fcefffc7219604c72f1fa38a7  $PROOF/b/inputs/meta.jsonl.gz
+== (a) inputs for the 2026 test CVEs from the study files
+labels 14833
+cna 14833
+meta 14833
+== (a) predict
+2026-11-23T14:34:30Z
+# cpu_layout: measured profile: 2026-10-24 desktop, fold-0 expert jobs, pinned 4x6 SMT -12.47% vs unpinned 3x8
+machine: {"cpus": 24, "physical_cores": 12, "cpu_model": "AMD Ryzen 9 5900X 12-Core Processor", "mem_available_gb": 61.3, "layout": "pinned: 4 workers x 6 threads"}
+encoder failed (exit 1); see $PROOF/a/encoder/container.log

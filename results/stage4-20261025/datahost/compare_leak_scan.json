@@ -1,0 +1,57 @@
+{
+ "checks": "$NVDORACLE_WORK/repo/tests/compare/leak_scan.json",
+ "ref": "<working folder, not published>",
+ "cand": "<working folder, not published>",
+ "pass": true,
+ "skipped": [],
+ "map": [],
+ "json_ignore": [
+  "(^|/)seconds$",
+  "_s$",
+  "/phase_s/",
+  "_utc$",
+  "sha256_8$",
+  "/cache_key$",
+  "/kernel$",
+  "/built_by$",
+  "^/masker$",
+  "(^|/)script$",
+  "_sha256$",
+  "/masker_key$",
+  "/blocksplit$"
+ ],
+ "items": [
+  {
+   "name": "leak scan counts",
+   "path": "leak_scan_strong.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 37,
+   "ignored_keys": [
+    "/seconds"
+   ],
+   "differs": [],
+   "n_differs": 0
+  },
+  {
+   "name": "leak scan samples",
+   "path": "samples_strong.jsonl",
+   "kind": "lines",
+   "match": true,
+   "ref": {
+    "sha256": "7d044fba95f128f698cfb4b0f05b407390b8a760c555bf31be294310425965a1",
+    "lines": 3,
+    "line_multiset": "27f35ed78f268ac7a98d6cf9832ab82c"
+   },
+   "cand": {
+    "sha256": "7cf5c057eece5a8ec01075dc80f8872bb62c50829d5c12b0762a72fa8f80e459",
+    "lines": 3,
+    "line_multiset": "27f35ed78f268ac7a98d6cf9832ab82c"
+   },
+   "only_order_differs": true
+  }
+ ],
+ "unchecked_ref_files": [],
+ "candidate_only_files": [],
+ "tool_sha8": "4ce9aa67"
+}

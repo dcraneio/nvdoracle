@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+_local/
+# NVD pulls live here, gitignored and pinned by hash in docs/DATASTORES.json
+data/
+# runs and working folders when NVDORACLE_WORK is unset (analysis/paths.py)
+work/

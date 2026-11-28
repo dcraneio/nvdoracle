@@ -1,0 +1,76 @@
+2026-10-25T22:55:53-0400 >> pm_rerank
+7 s inputs: train 138785 test 14833
+71 s train neighbours
+79 s test neighbours
+88 s tables built
+93 s train rows (1419266, 59)
+94 s test rows (157191, 59)
+94 s fitting 48 jobs
+118 s done test A -1
+119 s done test I -1
+119 s done test C -1
+120 s done test PR -1
+141 s done test AV -1
+142 s done oof PR 4
+142 s done oof PR 3
+145 s done oof PR 2
+166 s done oof PR 0
+169 s done test UI -1
+169 s done oof PR 1
+173 s done oof C 1
+189 s done oof C 3
+191 s done oof C 0
+191 s done oof C 4
+195 s done oof C 2
+210 s done oof I 1
+213 s done oof I 3
+213 s done oof I 2
+217 s done oof I 0
+232 s done oof I 4
+234 s done test S -1
+234 s done test AC -1
+239 s done oof A 1
+254 s done oof A 3
+255 s done oof A 4
+255 s done oof A 0
+260 s done oof A 2
+273 s done oof AV 3
+275 s done oof AV 0
+275 s done oof AV 4
+280 s done oof AV 2
+294 s done oof UI 1
+294 s done oof AV 1
+294 s done oof UI 0
+299 s done oof UI 4
+313 s done oof S 1
+313 s done oof UI 3
+313 s done oof UI 2
+318 s done oof S 3
+331 s done oof S 0
+332 s done oof S 2
+333 s done oof S 4
+337 s done oof AC 3
+350 s done oof AC 0
+350 s done oof AC 2
+351 s done oof AC 1
+355 s done oof AC 4
+369 s == oof_2025 (n 23204)
+369 s   AV pm acc 0.9759 cov95 1.0000 | head acc 0.9729 cov95 1.0000 | gold reranker pick acc 0.9745
+369 s   AC pm acc 0.9810 cov95 1.0000 | head acc 0.9801 cov95 1.0000 | gold reranker pick acc 0.9799
+369 s   PR pm acc 0.9165 cov95 0.9181 | head acc 0.8954 cov95 0.8501 | gold reranker pick acc 0.9147
+369 s   UI pm acc 0.9792 cov95 1.0000 | head acc 0.9750 cov95 1.0000 | gold reranker pick acc 0.9767
+369 s   S  pm acc 0.9819 cov95 1.0000 | head acc 0.9803 cov95 1.0000 | gold reranker pick acc 0.9802
+369 s   C  pm acc 0.9157 cov95 0.9249 | head acc 0.9122 cov95 0.8956 | gold reranker pick acc 0.9168
+369 s   I  pm acc 0.9232 cov95 0.9401 | head acc 0.9139 cov95 0.9036 | gold reranker pick acc 0.9218
+369 s   A  pm acc 0.9408 cov95 0.9830 | head acc 0.9342 cov95 0.9626 | gold reranker pick acc 0.9382
+369 s   composed {"pm_composed_confidence": {"acc": 0.7481, "coverage_at_0.95": 0.5151, "coverage_at_0.90": 0.7036, "aurc": 0.0712}, "gold_reranker_own_confidence": {"acc": 0.7598, "coverage_at_0.95": 0.5243, "coverage_at_0.90": 0.7035, "aurc": 0.0696}, "all8_answered_share": 0.8154, "exact_on_all8": 0.8421, "per_metric_lines": {"AV": 0.0115, "AC": 0.2526, "PR": 0.6365, "UI": 0.0707, "S": 0.0283, "C": 0.6704, "I": 0.6249, "A": 0.454}}
+369 s == test_2026 (n 14833)
+369 s   AV pm acc 0.9500 cov95 0.9999 | head acc 0.9510 cov95 1.0000 | gold reranker pick acc 0.9487
+369 s   AC pm acc 0.9638 cov95 1.0000 | head acc 0.9654 cov95 1.0000 | gold reranker pick acc 0.9610
+369 s   PR pm acc 0.8756 cov95 0.7727 | head acc 0.8772 cov95 0.7767 | gold reranker pick acc 0.8735
+369 s   UI pm acc 0.9467 cov95 0.9933 | head acc 0.9420 cov95 0.9824 | gold reranker pick acc 0.9421
+369 s   S  pm acc 0.9525 cov95 1.0000 | head acc 0.9538 cov95 1.0000 | gold reranker pick acc 0.9537
+369 s   C  pm acc 0.8649 cov95 0.7434 | head acc 0.8665 cov95 0.7313 | gold reranker pick acc 0.8606
+369 s   I  pm acc 0.8716 cov95 0.7505 | head acc 0.8753 cov95 0.7610 | gold reranker pick acc 0.8704
+369 s   A  pm acc 0.8971 cov95 0.8579 | head acc 0.9001 cov95 0.8590 | gold reranker pick acc 0.8939
+369 s   composed {"pm_composed_confidence": {"acc": 0.5807, "coverage_at_0.95": 0.0723, "coverage_at_0.90": 0.2778, "aurc": 0.1969}, "gold_reranker_own_confidence": {"acc": 0.5888, "coverage_at_0.95": 0.0798, "coverage_at_0.90": 0.2625, "aurc": 0.1976}, "all8_answered_share": 0.4764, "exact_on_all8": 0.7938, "per_metric_lines": {"AV": 0.1912, "AC": 0.2394, "PR": 0.8063, "UI": 0.4555, "S": 0.2629, "C": 0.8306, "I": 0.8334, "A": 0.7599}}

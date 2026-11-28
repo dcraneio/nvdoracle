@@ -1,0 +1,60 @@
+{
+ "chain": "gold section cache (harness/refs/build_section_cache.py)",
+ "note": "2026-10-25 (token cache key set and arrays)",
+ "ignore_files": [
+  "*.log"
+ ],
+ "json_ignore": [
+  "(^|/)seconds$",
+  "_s$",
+  "/phase_s/",
+  "_utc$",
+  "sha256_8$",
+  "/cache_key$",
+  "/kernel$",
+  "/built_by$",
+  "^/masker$",
+  "(^|/)script$",
+  "_sha256$",
+  "/masker_key$",
+  "/blocksplit$"
+ ],
+ "items": [
+  {
+   "name": "token ids",
+   "path": "ids.bin",
+   "kind": "bytes"
+  },
+  {
+   "name": "text keys",
+   "path": "keys.txt",
+   "kind": "lines"
+  },
+  {
+   "name": "offsets",
+   "path": "offs.npy",
+   "kind": "arrays"
+  },
+  {
+   "name": "stored lengths",
+   "path": "lens.npy",
+   "kind": "arrays"
+  },
+  {
+   "name": "full lengths",
+   "path": "full_lens.npy",
+   "kind": "arrays"
+  },
+  {
+   "name": "rows",
+   "path": "rows.jsonl.gz",
+   "kind": "lines"
+  },
+  {
+   "name": "build summary",
+   "path": "build_summary.json",
+   "kind": "json",
+   "ignore": []
+  }
+ ]
+}

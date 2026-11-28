@@ -1,0 +1,9 @@
+# cpu_layout: measured profile: 2026-10-24 desktop, fold-0 expert jobs, pinned 4x6 SMT -12.47% vs unpinned 3x8
+2026-10-25T22:30:03-0400 RUNS DONE
+DIFFER kernel classes  [{"key": "/inputs[4]", "ref": "$NVDORACLE_DATA/cache/empty.jsonl.gz", "cand": "<missing>"}]
+DIFFER pick vectors check  [{"key": "/pick_mismatch", "ref": 14261, "cand": "<missing>"}, {"key": "/runner_mismatch", "ref": 39006, "cand": "<missing>"}]
+FAIL: 23/25 items match (0 skipped by --skip); 0 reference files unchecked; 0 candidate-only files -> $NVDORACLE_WORK/repo/results/stage4-20261025/graded/compare_chain.json
+DIFFER state  ""
+FAIL: 60/61 items match (0 skipped by --skip); 0 reference files unchecked; 0 candidate-only files -> $NVDORACLE_WORK/repo/results/stage4-20261025/graded/compare_serve_fit.json
+PASS: 3/3 items match (0 skipped by --skip); 0 reference files unchecked; 0 candidate-only files -> $NVDORACLE_WORK/repo/results/stage4-20261025/graded/compare_pm_rerank.json
+22:30:17 GRADED DONE

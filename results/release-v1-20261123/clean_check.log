@@ -1,0 +1,64 @@
+== clean check
+2026-11-23T15:26:56Z
+# cpu_layout: measured profile: 2026-10-24 desktop, fold-0 expert jobs, pinned 4x6 SMT -12.47% vs unpinned 3x8
+machine: {"cpus": 24, "physical_cores": 12, "cpu_model": "AMD Ryzen 9 5900X 12-Core Processor", "mem_available_gb": 61.0, "layout": "pinned: 4 workers x 6 threads"}
+wrote $BUILD/clean/a/preds.jsonl.gz (14833 CVEs)
+# cpu_layout: measured profile: 2026-10-24 desktop, fold-0 expert jobs, pinned 4x6 SMT -12.47% vs unpinned 3x8
+machine: {"cpus": 24, "physical_cores": 12, "cpu_model": "AMD Ryzen 9 5900X 12-Core Processor", "mem_available_gb": 60.9, "layout": "pinned: 4 workers x 6 threads"}
+[2026-11-23T15:27:43Z] secfacts
+{"rows": 0, "rows_parsed_in_full": 0, "cves_with_product": 0, "cves_with_sections": 0, "kernel_cves": 0, "wordfence_cves": 0, "seconds": 0.0}
+[2026-11-23T15:27:43Z] kernel
+{"kernel_cves": 2650, "out": "$BUILD/clean/a/score/kernel_classes_cves.jsonl.gz"}
+[2026-11-23T15:27:44Z] gold
+2 s scoring 14833 cves
+11 s rows (165910, 170)
+{
+ "script_sha256": "b213ca1e230d7ef619b337de84f844c8e71a90e8df313898f7b17d033045e770",
+ "model_dir": "$BUILD/clean/data/models/gold-serve-20261025-graded",
+ "fit": "2026-10-25T15:22:45.364816Z",
+ "window": "recent",
+ "preds": "$BUILD/clean/a/preds.jsonl.gz",
+ "preds_sha256": "e2912be55559194f0b3f88ccab6cc37d0e1e975a7f6be4b59a61b76704fd1f0f",
+ "cves": 14833,
+ "answered": 0.2211,
+ "labeled": 14833,
+ "pick_exact": 0.5648,
+ "accuracy_on_answered": 0.8902,
+ "seconds": 15
+}
+[2026-11-23T15:27:59Z] pm
+2 s neighbours from the gold stage 14833
+3 s rows (162195, 59)
+6 s scored 14833
+[2026-11-23T15:28:05Z] arb
+{
+ "script_sha256": "2ce69d2195574bcdccdf99a4e10d1cc639ce95ab89079db8e24e3d6cfe1f299b",
+ "gold_score": "$BUILD/clean/a/score/gold_cves.jsonl.gz",
+ "pm_score": "$BUILD/clean/a/score/pm_cves.jsonl.gz",
+ "X": 0.7,
+ "cves": 14833,
+ "vectors_changed": 315,
+ "metrics_changed": {
+  "S": 40,
+  "A": 58,
+  "UI": 38,
+  "I": 34,
+  "AC": 51,
+  "C": 30,
+  "PR": 36,
+  "AV": 36
+ },
+ "answered": 0.22106114744151553,
+ "labeled": 14833,
+ "exact": 0.5645520124047732,
+ "exact_gold_pick": 0.5647542641407672,
+ "accuracy_on_answered": 0.8905154010369015
+}
+[2026-11-23T15:28:06Z] confidence
+1 s confidence: {"whole": {"answered": 3240, "answered_pct": 21.84, "precision_pct": 88.95}}
+wrote $BUILD/clean/a/score/arb_cves.jsonl.gz (picks) and $BUILD/clean/a/score/conf_cves.jsonl.gz (confidence, answers)
+preds.jsonl.gz 95d090d04ddd8eba
+score/arb_cves.jsonl.gz 36272c97a5234df3
+score/conf_cves.jsonl.gz 327aa87774d6af22
+2026-11-23T15:28:08Z
+DONE

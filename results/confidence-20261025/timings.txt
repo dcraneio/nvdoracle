@@ -1,0 +1,8 @@
+2026-10-25T22:55:53-0400 >> pm_rerank
+pm_rerank wall_370.10_s cpu_6688.69+104.84_s maxrss_3002576_KB
+2026-10-25T23:02:03-0400 >> conf_fit
+conf_fit wall_5.27_s cpu_6.51+0.42_s maxrss_832152_KB
+2026-10-25T23:02:09-0400 >> score
+score wall_49.23_s cpu_193.24+19.06_s maxrss_2492768_KB
+2026-10-25T23:03:00-0400 >> score_again
+score_again wall_9.31_s cpu_8.92+0.84_s maxrss_494144_KB

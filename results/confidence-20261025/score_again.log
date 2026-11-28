@@ -1,0 +1,8 @@
+2026-10-25T23:03:00-0400 >> score_again
+{"rows": 1079072, "rows_parsed_in_full": 370817, "cves_with_product": 234127, "cves_with_sections": 338497, "kernel_cves": 17839, "wordfence_cves": 37783, "seconds": 8.3}
+stage cache STORED secfacts 87a0284bfbca8bcd 1 files, ran 8.5 s
+stage cache HIT gold_score c2b38127d46f83e0 restored 2 files in 0.0 s (stored run took 21.4 s, threads {'OMP_NUM_THREADS': '8', 'RR_JOBS': '8', 'RR_PROCS': '3', 'RR_BIG': None, 'RR_SMALL': None})
+stage cache HIT pm_score b5f1dc87aead96c9 restored 3 files in 0.0 s (stored run took 16.0 s, threads {'OMP_NUM_THREADS': '8', 'RR_JOBS': '8', 'RR_PROCS': '3', 'RR_BIG': None, 'RR_SMALL': None})
+stage cache HIT arb 726472deee668ecc restored 2 files in 0.0 s (stored run took 0.6 s, threads {'OMP_NUM_THREADS': '8', 'RR_JOBS': '8', 'RR_PROCS': '3', 'RR_BIG': None, 'RR_SMALL': None})
+stage cache HIT confidence 4367372a61c678ab restored 2 files in 0.0 s (stored run took 0.9 s, threads {'OMP_NUM_THREADS': '8', 'RR_JOBS': '8', 'RR_PROCS': '3', 'RR_BIG': None, 'RR_SMALL': None})
+wrote <working folder, not published> <working folder, not published>

@@ -1,0 +1,1684 @@
+{
+ "host": "datahost",
+ "root": "$NVDORACLE_WORK/repo",
+ "python": "3.12.3",
+ "entries": [
+  "$NVDORACLE_WORK/repo/teacher/store/chain_store.sh"
+ ],
+ "nodes": {
+  "$NVDORACLE_WORK/repo/teacher/store/chain_store.sh": {
+   "path": "$NVDORACLE_WORK/repo/teacher/store/chain_store.sh",
+   "kind": "shell",
+   "name": null,
+   "sha8": "b6bc03af",
+   "lines": 30,
+   "inside_root": true
+  },
+  "$NVDORACLE_WORK/repo/teacher/build_evidence.py": {
+   "path": "$NVDORACLE_WORK/repo/teacher/build_evidence.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "24751cfd",
+   "lines": 406,
+   "inside_root": true
+  },
+  "argparse": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "argparse",
+   "origin": null
+  },
+  "ast": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "ast",
+   "origin": null
+  },
+  "glob": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "glob",
+   "origin": null
+  },
+  "gzip": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "gzip",
+   "origin": null
+  },
+  "hashlib": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "hashlib",
+   "origin": null
+  },
+  "json": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "json",
+   "origin": null
+  },
+  "os": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "os",
+   "origin": null
+  },
+  "re": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "re",
+   "origin": null
+  },
+  "signal": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "signal",
+   "origin": null
+  },
+  "subprocess": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "subprocess",
+   "origin": null
+  },
+  "sys": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "sys",
+   "origin": null
+  },
+  "threading": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "threading",
+   "origin": null
+  },
+  "time": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "time",
+   "origin": null
+  },
+  "collections": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "collections",
+   "origin": null
+  },
+  "concurrent": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "concurrent",
+   "origin": null
+  },
+  "multiprocessing": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "multiprocessing",
+   "origin": null
+  },
+  "pyarrow": {
+   "path": null,
+   "kind": "third_party",
+   "name": "pyarrow",
+   "origin": "$NVDORACLE_WORK/venv/lib/python3.12/site-packages/pyarrow/__init__.py"
+  },
+  "$NVDORACLE_WORK/repo/harness/refs/gzpipe.py": {
+   "path": "$NVDORACLE_WORK/repo/harness/refs/gzpipe.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "b4ee7c23",
+   "lines": 90,
+   "inside_root": true
+  },
+  "io": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "io",
+   "origin": null
+  },
+  "shutil": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "shutil",
+   "origin": null
+  },
+  "zstandard": {
+   "path": null,
+   "kind": "third_party",
+   "name": "zstandard",
+   "origin": "$NVDORACLE_WORK/venv/lib/python3.12/site-packages/zstandard/__init__.py"
+  },
+  "$NVDORACLE_WORK/repo/harness/refs/linestore.py": {
+   "path": "$NVDORACLE_WORK/repo/harness/refs/linestore.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "022307fb",
+   "lines": 156,
+   "inside_root": true
+  },
+  "$NVDORACLE_WORK/repo/teacher/boiler_model.py": {
+   "path": "$NVDORACLE_WORK/repo/teacher/boiler_model.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "61fe0142",
+   "lines": 101,
+   "inside_root": true
+  },
+  "pickle": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "pickle",
+   "origin": null
+  },
+  "$NVDORACLE_WORK/repo/teacher/store/build_base.py": {
+   "path": "$NVDORACLE_WORK/repo/teacher/store/build_base.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "ec6f21a7",
+   "lines": 198,
+   "inside_root": true
+  },
+  "unicodedata": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "unicodedata",
+   "origin": null
+  },
+  "blocksplit": {
+   "path": null,
+   "kind": "compiled",
+   "name": "blocksplit",
+   "origin": "$NVDORACLE_WORK/venv/lib/python3.12/site-packages/blocksplit/__init__.py"
+  },
+  "duckdb": {
+   "path": null,
+   "kind": "third_party",
+   "name": "duckdb",
+   "origin": "$NVDORACLE_WORK/venv/lib/python3.12/site-packages/duckdb/__init__.py"
+  },
+  "orjson": {
+   "path": null,
+   "kind": "third_party",
+   "name": "orjson",
+   "origin": "$NVDORACLE_WORK/venv/lib/python3.12/site-packages/orjson/__init__.py"
+  },
+  "$NVDORACLE_WORK/repo/teacher/store/storelib.py": {
+   "path": "$NVDORACLE_WORK/repo/teacher/store/storelib.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "0864fba6",
+   "lines": 79,
+   "inside_root": true
+  },
+  "$NVDORACLE_WORK/repo/teacher/store/build_index.py": {
+   "path": "$NVDORACLE_WORK/repo/teacher/store/build_index.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "9985c43b",
+   "lines": 55,
+   "inside_root": true
+  },
+  "$NVDORACLE_WORK/repo/teacher/clean_evidence.py": {
+   "path": "$NVDORACLE_WORK/repo/teacher/clean_evidence.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "9d49a51d",
+   "lines": 824,
+   "inside_root": true
+  },
+  "$NVDORACLE_WORK/repo/teacher/fastre.py": {
+   "path": "$NVDORACLE_WORK/repo/teacher/fastre.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "4970e49a",
+   "lines": 191,
+   "inside_root": true
+  },
+  "sre_parse": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "sre_parse",
+   "origin": null
+  },
+  "sre_constants": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "sre_constants",
+   "origin": null
+  },
+  "re2": {
+   "path": null,
+   "kind": "third_party",
+   "name": "re2",
+   "origin": "$NVDORACLE_WORK/venv/lib/python3.12/site-packages/re2/__init__.py"
+  },
+  "$NVDORACLE_WORK/repo/teacher/mask_vectors.py": {
+   "path": "$NVDORACLE_WORK/repo/teacher/mask_vectors.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "d3d99421",
+   "lines": 489,
+   "inside_root": true
+  },
+  "bisect": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "bisect",
+   "origin": null
+  },
+  "urllib": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "urllib",
+   "origin": null
+  },
+  "$NVDORACLE_WORK/repo/teacher/masker.py": {
+   "path": "$NVDORACLE_WORK/repo/teacher/masker.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "73a63dd6",
+   "lines": 190,
+   "inside_root": true
+  },
+  "maskrs": {
+   "path": null,
+   "kind": "compiled",
+   "name": "maskrs",
+   "origin": "$NVDORACLE_WORK/venv/lib/python3.12/site-packages/maskrs/__init__.py"
+  },
+  "$NVDORACLE_WORK/repo/teacher/store/clean_layer.py": {
+   "path": "$NVDORACLE_WORK/repo/teacher/store/clean_layer.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "cd21d4de",
+   "lines": 144,
+   "inside_root": true
+  },
+  "$NVDORACLE_WORK/repo/teacher/store/mask_layer.py": {
+   "path": "$NVDORACLE_WORK/repo/teacher/store/mask_layer.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "2a1d5ef8",
+   "lines": 101,
+   "inside_root": true
+  },
+  "$NVDORACLE_WORK/repo/teacher/store/render.py": {
+   "path": "$NVDORACLE_WORK/repo/teacher/store/render.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "8f60bb8b",
+   "lines": 63,
+   "inside_root": true
+  },
+  "$NVDORACLE_WORK/repo/teacher/store/audit_layer.py": {
+   "path": "$NVDORACLE_WORK/repo/teacher/store/audit_layer.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "cdd202b9",
+   "lines": 324,
+   "inside_root": true
+  },
+  "leakscan": {
+   "path": null,
+   "kind": "compiled",
+   "name": "leakscan",
+   "origin": "$NVDORACLE_WORK/venv/lib/python3.12/site-packages/leakscan/__init__.py"
+  },
+  "$NVDORACLE_WORK/repo/teacher/leak_audit.py": {
+   "path": "$NVDORACLE_WORK/repo/teacher/leak_audit.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "ff549dc3",
+   "lines": 161,
+   "inside_root": true
+  },
+  "math": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "math",
+   "origin": null
+  },
+  "$NVDORACLE_WORK/repo/teacher/leak_scan.py": {
+   "path": "$NVDORACLE_WORK/repo/teacher/leak_scan.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "a778e76d",
+   "lines": 163,
+   "inside_root": true
+  },
+  "$NVDORACLE_WORK/repo/teacher/store/view_tools.py": {
+   "path": "$NVDORACLE_WORK/repo/teacher/store/view_tools.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "790bc349",
+   "lines": 160,
+   "inside_root": true
+  },
+  "zlib": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "zlib",
+   "origin": null
+  }
+ },
+ "edges": [
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/build_evidence.py",
+   "to": "argparse",
+   "how": "import",
+   "line": 28
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/build_evidence.py",
+   "to": "ast",
+   "how": "import",
+   "line": 28
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/build_evidence.py",
+   "to": "glob",
+   "how": "import",
+   "line": 28
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/build_evidence.py",
+   "to": "gzip",
+   "how": "import",
+   "line": 28
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/build_evidence.py",
+   "to": "hashlib",
+   "how": "import",
+   "line": 28
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/build_evidence.py",
+   "to": "json",
+   "how": "import",
+   "line": 28
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/build_evidence.py",
+   "to": "os",
+   "how": "import",
+   "line": 28
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/build_evidence.py",
+   "to": "re",
+   "how": "import",
+   "line": 28
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/build_evidence.py",
+   "to": "signal",
+   "how": "import",
+   "line": 28
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/build_evidence.py",
+   "to": "subprocess",
+   "how": "import",
+   "line": 28
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/build_evidence.py",
+   "to": "sys",
+   "how": "import",
+   "line": 28
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/build_evidence.py",
+   "to": "threading",
+   "how": "import",
+   "line": 28
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/build_evidence.py",
+   "to": "time",
+   "how": "import",
+   "line": 28
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/build_evidence.py",
+   "to": "collections",
+   "how": "import",
+   "line": 29
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/build_evidence.py",
+   "to": "concurrent",
+   "how": "import",
+   "line": 30
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/build_evidence.py",
+   "to": "multiprocessing",
+   "how": "import",
+   "line": 31
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/build_evidence.py",
+   "to": "pyarrow",
+   "how": "import",
+   "line": 33
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/build_evidence.py",
+   "to": "pyarrow",
+   "how": "import",
+   "line": 33
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/harness/refs/gzpipe.py",
+   "to": "gzip",
+   "how": "import",
+   "line": 11
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/harness/refs/gzpipe.py",
+   "to": "io",
+   "how": "import",
+   "line": 11
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/harness/refs/gzpipe.py",
+   "to": "os",
+   "how": "import",
+   "line": 11
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/harness/refs/gzpipe.py",
+   "to": "shutil",
+   "how": "import",
+   "line": 11
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/harness/refs/gzpipe.py",
+   "to": "subprocess",
+   "how": "import",
+   "line": 11
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/harness/refs/gzpipe.py",
+   "to": "zstandard",
+   "how": "import",
+   "line": 79
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/harness/refs/gzpipe.py",
+   "to": "zstandard",
+   "how": "import",
+   "line": 88
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/build_evidence.py",
+   "to": "$NVDORACLE_WORK/repo/harness/refs/gzpipe.py",
+   "how": "import",
+   "line": 35
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/harness/refs/linestore.py",
+   "to": "hashlib",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/harness/refs/linestore.py",
+   "to": "json",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/harness/refs/linestore.py",
+   "to": "os",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/harness/refs/linestore.py",
+   "to": "sys",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/harness/refs/linestore.py",
+   "to": "pyarrow",
+   "how": "import",
+   "line": 11
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/harness/refs/linestore.py",
+   "to": "pyarrow",
+   "how": "import",
+   "line": 11
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/harness/refs/linestore.py",
+   "to": "concurrent",
+   "how": "import",
+   "line": 43
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/harness/refs/linestore.py",
+   "to": "shutil",
+   "how": "import",
+   "line": 73
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/harness/refs/linestore.py",
+   "to": "$NVDORACLE_WORK/repo/harness/refs/gzpipe.py",
+   "how": "import",
+   "line": 126
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/build_evidence.py",
+   "to": "$NVDORACLE_WORK/repo/harness/refs/linestore.py",
+   "how": "import",
+   "line": 35
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/boiler_model.py",
+   "to": "collections",
+   "how": "import",
+   "line": 12
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/boiler_model.py",
+   "to": "hashlib",
+   "how": "import",
+   "line": 12
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/boiler_model.py",
+   "to": "io",
+   "how": "import",
+   "line": 12
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/boiler_model.py",
+   "to": "json",
+   "how": "import",
+   "line": 12
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/boiler_model.py",
+   "to": "multiprocessing",
+   "how": "import",
+   "line": 12
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/boiler_model.py",
+   "to": "os",
+   "how": "import",
+   "line": 12
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/boiler_model.py",
+   "to": "pickle",
+   "how": "import",
+   "line": 12
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/boiler_model.py",
+   "to": "re",
+   "how": "import",
+   "line": 12
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/boiler_model.py",
+   "to": "signal",
+   "how": "import",
+   "line": 12
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/boiler_model.py",
+   "to": "subprocess",
+   "how": "import",
+   "line": 12
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/boiler_model.py",
+   "to": "sys",
+   "how": "import",
+   "line": 12
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/boiler_model.py",
+   "to": "time",
+   "how": "import",
+   "line": 12
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/build_evidence.py",
+   "to": "$NVDORACLE_WORK/repo/teacher/boiler_model.py",
+   "how": "import",
+   "line": 36
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/chain_store.sh",
+   "to": "$NVDORACLE_WORK/repo/teacher/build_evidence.py",
+   "how": "shell",
+   "line": 21
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/build_base.py",
+   "to": "argparse",
+   "how": "import",
+   "line": 19
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/build_base.py",
+   "to": "hashlib",
+   "how": "import",
+   "line": 19
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/build_base.py",
+   "to": "json",
+   "how": "import",
+   "line": 19
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/build_base.py",
+   "to": "os",
+   "how": "import",
+   "line": 19
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/build_base.py",
+   "to": "shutil",
+   "how": "import",
+   "line": 19
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/build_base.py",
+   "to": "subprocess",
+   "how": "import",
+   "line": 19
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/build_base.py",
+   "to": "threading",
+   "how": "import",
+   "line": 19
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/build_base.py",
+   "to": "time",
+   "how": "import",
+   "line": 19
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/build_base.py",
+   "to": "unicodedata",
+   "how": "import",
+   "line": 19
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/build_base.py",
+   "to": "multiprocessing",
+   "how": "import",
+   "line": 20
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/build_base.py",
+   "to": "blocksplit",
+   "how": "import",
+   "line": 22
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/build_base.py",
+   "to": "duckdb",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/build_base.py",
+   "to": "orjson",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/build_base.py",
+   "to": "pyarrow",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/build_base.py",
+   "to": "$NVDORACLE_WORK/repo/harness/refs/gzpipe.py",
+   "how": "import",
+   "line": 25
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/build_base.py",
+   "to": "$NVDORACLE_WORK/repo/harness/refs/linestore.py",
+   "how": "import",
+   "line": 25
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/storelib.py",
+   "to": "hashlib",
+   "how": "import",
+   "line": 2
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/storelib.py",
+   "to": "json",
+   "how": "import",
+   "line": 2
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/storelib.py",
+   "to": "os",
+   "how": "import",
+   "line": 2
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/storelib.py",
+   "to": "signal",
+   "how": "import",
+   "line": 2
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/storelib.py",
+   "to": "duckdb",
+   "how": "import",
+   "line": 3
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/storelib.py",
+   "to": "pyarrow",
+   "how": "import",
+   "line": 34
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/build_base.py",
+   "to": "$NVDORACLE_WORK/repo/teacher/store/storelib.py",
+   "how": "import",
+   "line": 26
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/build_base.py",
+   "to": "glob",
+   "how": "import",
+   "line": 57
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/chain_store.sh",
+   "to": "$NVDORACLE_WORK/repo/teacher/store/build_base.py",
+   "how": "shell",
+   "line": 22
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/build_index.py",
+   "to": "argparse",
+   "how": "import",
+   "line": 11
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/build_index.py",
+   "to": "glob",
+   "how": "import",
+   "line": 11
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/build_index.py",
+   "to": "gzip",
+   "how": "import",
+   "line": 11
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/build_index.py",
+   "to": "hashlib",
+   "how": "import",
+   "line": 11
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/build_index.py",
+   "to": "json",
+   "how": "import",
+   "line": 11
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/build_index.py",
+   "to": "os",
+   "how": "import",
+   "line": 11
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/build_index.py",
+   "to": "re",
+   "how": "import",
+   "line": 11
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/build_index.py",
+   "to": "time",
+   "how": "import",
+   "line": 11
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/build_index.py",
+   "to": "duckdb",
+   "how": "import",
+   "line": 13
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/build_index.py",
+   "to": "orjson",
+   "how": "import",
+   "line": 13
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/build_index.py",
+   "to": "pyarrow",
+   "how": "import",
+   "line": 13
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/build_index.py",
+   "to": "pyarrow",
+   "how": "import",
+   "line": 13
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/chain_store.sh",
+   "to": "$NVDORACLE_WORK/repo/teacher/store/build_index.py",
+   "how": "shell",
+   "line": 23
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/clean_evidence.py",
+   "to": "argparse",
+   "how": "import",
+   "line": 52
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/clean_evidence.py",
+   "to": "collections",
+   "how": "import",
+   "line": 52
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/clean_evidence.py",
+   "to": "glob",
+   "how": "import",
+   "line": 52
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/clean_evidence.py",
+   "to": "gzip",
+   "how": "import",
+   "line": 52
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/clean_evidence.py",
+   "to": "hashlib",
+   "how": "import",
+   "line": 52
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/clean_evidence.py",
+   "to": "io",
+   "how": "import",
+   "line": 52
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/clean_evidence.py",
+   "to": "json",
+   "how": "import",
+   "line": 52
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/clean_evidence.py",
+   "to": "multiprocessing",
+   "how": "import",
+   "line": 52
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/clean_evidence.py",
+   "to": "os",
+   "how": "import",
+   "line": 52
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/clean_evidence.py",
+   "to": "pickle",
+   "how": "import",
+   "line": 52
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/clean_evidence.py",
+   "to": "re",
+   "how": "import",
+   "line": 52
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/clean_evidence.py",
+   "to": "signal",
+   "how": "import",
+   "line": 52
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/clean_evidence.py",
+   "to": "subprocess",
+   "how": "import",
+   "line": 52
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/clean_evidence.py",
+   "to": "sys",
+   "how": "import",
+   "line": 52
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/clean_evidence.py",
+   "to": "time",
+   "how": "import",
+   "line": 52
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/fastre.py",
+   "to": "re",
+   "how": "import",
+   "line": 18
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/fastre.py",
+   "to": "sys",
+   "how": "import",
+   "line": 19
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/fastre.py",
+   "to": "re",
+   "how": "import",
+   "line": 22
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/fastre.py",
+   "to": "sre_parse",
+   "how": "import",
+   "line": 24
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/fastre.py",
+   "to": "sre_constants",
+   "how": "import",
+   "line": 24
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/fastre.py",
+   "to": "re2",
+   "how": "import",
+   "line": 26
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/clean_evidence.py",
+   "to": "$NVDORACLE_WORK/repo/teacher/fastre.py",
+   "how": "import",
+   "line": 54
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/mask_vectors.py",
+   "to": "bisect",
+   "how": "import",
+   "line": 34
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/mask_vectors.py",
+   "to": "re",
+   "how": "import",
+   "line": 35
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/mask_vectors.py",
+   "to": "$NVDORACLE_WORK/repo/teacher/fastre.py",
+   "how": "import",
+   "line": 37
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/clean_evidence.py",
+   "to": "$NVDORACLE_WORK/repo/teacher/mask_vectors.py",
+   "how": "import",
+   "line": 55
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/clean_evidence.py",
+   "to": "urllib",
+   "how": "import",
+   "line": 339
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/chain_store.sh",
+   "to": "$NVDORACLE_WORK/repo/teacher/clean_evidence.py",
+   "how": "shell",
+   "line": 24
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/masker.py",
+   "to": "hashlib",
+   "how": "import",
+   "line": 22
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/masker.py",
+   "to": "json",
+   "how": "import",
+   "line": 22
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/masker.py",
+   "to": "os",
+   "how": "import",
+   "line": 22
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/masker.py",
+   "to": "pickle",
+   "how": "import",
+   "line": 22
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/masker.py",
+   "to": "re",
+   "how": "import",
+   "line": 22
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/masker.py",
+   "to": "sys",
+   "how": "import",
+   "line": 22
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/masker.py",
+   "to": "unicodedata",
+   "how": "import",
+   "line": 22
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/masker.py",
+   "to": "re",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/masker.py",
+   "to": "maskrs",
+   "how": "import",
+   "line": 25
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/masker.py",
+   "to": "$NVDORACLE_WORK/repo/teacher/fastre.py",
+   "how": "import",
+   "line": 27
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/masker.py",
+   "to": "$NVDORACLE_WORK/repo/teacher/mask_vectors.py",
+   "how": "import",
+   "line": 28
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/masker.py",
+   "to": "glob",
+   "how": "import",
+   "line": 172
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/chain_store.sh",
+   "to": "$NVDORACLE_WORK/repo/teacher/masker.py",
+   "how": "shell",
+   "line": 24
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/clean_layer.py",
+   "to": "argparse",
+   "how": "import",
+   "line": 12
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/clean_layer.py",
+   "to": "collections",
+   "how": "import",
+   "line": 12
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/clean_layer.py",
+   "to": "gzip",
+   "how": "import",
+   "line": 12
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/clean_layer.py",
+   "to": "json",
+   "how": "import",
+   "line": 12
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/clean_layer.py",
+   "to": "os",
+   "how": "import",
+   "line": 12
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/clean_layer.py",
+   "to": "pickle",
+   "how": "import",
+   "line": 12
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/clean_layer.py",
+   "to": "shutil",
+   "how": "import",
+   "line": 12
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/clean_layer.py",
+   "to": "time",
+   "how": "import",
+   "line": 12
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/clean_layer.py",
+   "to": "multiprocessing",
+   "how": "import",
+   "line": 13
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/clean_layer.py",
+   "to": "duckdb",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/clean_layer.py",
+   "to": "orjson",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/clean_layer.py",
+   "to": "pyarrow",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/clean_layer.py",
+   "to": "$NVDORACLE_WORK/repo/harness/refs/linestore.py",
+   "how": "import",
+   "line": 17
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/clean_layer.py",
+   "to": "$NVDORACLE_WORK/repo/teacher/clean_evidence.py",
+   "how": "import",
+   "line": 18
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/clean_layer.py",
+   "to": "$NVDORACLE_WORK/repo/teacher/store/storelib.py",
+   "how": "import",
+   "line": 19
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/chain_store.sh",
+   "to": "$NVDORACLE_WORK/repo/teacher/store/clean_layer.py",
+   "how": "shell",
+   "line": 25
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/mask_layer.py",
+   "to": "argparse",
+   "how": "import",
+   "line": 13
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/mask_layer.py",
+   "to": "hashlib",
+   "how": "import",
+   "line": 13
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/mask_layer.py",
+   "to": "json",
+   "how": "import",
+   "line": 13
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/mask_layer.py",
+   "to": "os",
+   "how": "import",
+   "line": 13
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/mask_layer.py",
+   "to": "time",
+   "how": "import",
+   "line": 13
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/mask_layer.py",
+   "to": "multiprocessing",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/mask_layer.py",
+   "to": "duckdb",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/mask_layer.py",
+   "to": "pyarrow",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/mask_layer.py",
+   "to": "pyarrow",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/mask_layer.py",
+   "to": "$NVDORACLE_WORK/repo/teacher/masker.py",
+   "how": "import",
+   "line": 18
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/mask_layer.py",
+   "to": "$NVDORACLE_WORK/repo/teacher/store/storelib.py",
+   "how": "import",
+   "line": 19
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/chain_store.sh",
+   "to": "$NVDORACLE_WORK/repo/teacher/store/mask_layer.py",
+   "how": "shell",
+   "line": 26
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/render.py",
+   "to": "argparse",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/render.py",
+   "to": "json",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/render.py",
+   "to": "os",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/render.py",
+   "to": "time",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/render.py",
+   "to": "duckdb",
+   "how": "import",
+   "line": 12
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/render.py",
+   "to": "$NVDORACLE_WORK/repo/teacher/masker.py",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/render.py",
+   "to": "$NVDORACLE_WORK/repo/teacher/store/storelib.py",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/chain_store.sh",
+   "to": "$NVDORACLE_WORK/repo/teacher/store/render.py",
+   "how": "shell",
+   "line": 27
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/audit_layer.py",
+   "to": "argparse",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/audit_layer.py",
+   "to": "collections",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/audit_layer.py",
+   "to": "glob",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/audit_layer.py",
+   "to": "gzip",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/audit_layer.py",
+   "to": "hashlib",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/audit_layer.py",
+   "to": "json",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/audit_layer.py",
+   "to": "os",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/audit_layer.py",
+   "to": "re",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/audit_layer.py",
+   "to": "time",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/audit_layer.py",
+   "to": "unicodedata",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/audit_layer.py",
+   "to": "multiprocessing",
+   "how": "import",
+   "line": 24
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/audit_layer.py",
+   "to": "leakscan",
+   "how": "import",
+   "line": 26
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/audit_layer.py",
+   "to": "pyarrow",
+   "how": "import",
+   "line": 27
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/audit_layer.py",
+   "to": "pyarrow",
+   "how": "import",
+   "line": 27
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/leak_audit.py",
+   "to": "collections",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/leak_audit.py",
+   "to": "gzip",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/leak_audit.py",
+   "to": "io",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/leak_audit.py",
+   "to": "json",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/leak_audit.py",
+   "to": "math",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/leak_audit.py",
+   "to": "multiprocessing",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/leak_audit.py",
+   "to": "os",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/leak_audit.py",
+   "to": "re",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/leak_audit.py",
+   "to": "signal",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/leak_audit.py",
+   "to": "subprocess",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/leak_audit.py",
+   "to": "sys",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/audit_layer.py",
+   "to": "$NVDORACLE_WORK/repo/teacher/leak_audit.py",
+   "how": "import",
+   "line": 29
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/leak_scan.py",
+   "to": "gzip",
+   "how": "import",
+   "line": 29
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/leak_scan.py",
+   "to": "json",
+   "how": "import",
+   "line": 29
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/leak_scan.py",
+   "to": "math",
+   "how": "import",
+   "line": 29
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/leak_scan.py",
+   "to": "os",
+   "how": "import",
+   "line": 29
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/leak_scan.py",
+   "to": "re",
+   "how": "import",
+   "line": 29
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/leak_scan.py",
+   "to": "sys",
+   "how": "import",
+   "line": 29
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/leak_scan.py",
+   "to": "time",
+   "how": "import",
+   "line": 29
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/leak_scan.py",
+   "to": "duckdb",
+   "how": "import",
+   "line": 31
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/audit_layer.py",
+   "to": "$NVDORACLE_WORK/repo/teacher/leak_scan.py",
+   "how": "import",
+   "line": 30
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/audit_layer.py",
+   "to": "$NVDORACLE_WORK/repo/teacher/store/storelib.py",
+   "how": "import",
+   "line": 31
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/audit_layer.py",
+   "to": "glob",
+   "how": "import",
+   "line": 108
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/audit_layer.py",
+   "to": "duckdb",
+   "how": "import",
+   "line": 178
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/chain_store.sh",
+   "to": "$NVDORACLE_WORK/repo/teacher/store/audit_layer.py",
+   "how": "shell",
+   "line": 28
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/view_tools.py",
+   "to": "collections",
+   "how": "import",
+   "line": 8
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/view_tools.py",
+   "to": "gzip",
+   "how": "import",
+   "line": 8
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/view_tools.py",
+   "to": "hashlib",
+   "how": "import",
+   "line": 8
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/view_tools.py",
+   "to": "json",
+   "how": "import",
+   "line": 8
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/view_tools.py",
+   "to": "os",
+   "how": "import",
+   "line": 8
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/view_tools.py",
+   "to": "signal",
+   "how": "import",
+   "line": 8
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/view_tools.py",
+   "to": "subprocess",
+   "how": "import",
+   "line": 8
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/view_tools.py",
+   "to": "sys",
+   "how": "import",
+   "line": 8
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/view_tools.py",
+   "to": "time",
+   "how": "import",
+   "line": 8
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/view_tools.py",
+   "to": "zlib",
+   "how": "import",
+   "line": 8
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/view_tools.py",
+   "to": "multiprocessing",
+   "how": "import",
+   "line": 9
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/view_tools.py",
+   "to": "duckdb",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/view_tools.py",
+   "to": "$NVDORACLE_WORK/repo/teacher/leak_audit.py",
+   "how": "import",
+   "line": 12
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/view_tools.py",
+   "to": "$NVDORACLE_WORK/repo/teacher/store/storelib.py",
+   "how": "import",
+   "line": 13
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/teacher/store/chain_store.sh",
+   "to": "$NVDORACLE_WORK/repo/teacher/store/view_tools.py",
+   "how": "shell",
+   "line": 29
+  }
+ ],
+ "violations": [],
+ "tool_sha8": "339d1124"
+}

@@ -1,0 +1,8 @@
+secfacts wall_8.43_s cpu_8.46+0.48_s
+table wall_14.03_s cpu_55.38+7.14_s
+drift wall_4.74_s cpu_4.47+0.77_s
+kernel wall_14.39_s cpu_14.68+0.22_s
+specfeat wall_7.74_s cpu_7.50+1.24_s
+vectors wall_4.11_s cpu_4.41+0.20_s
+compose wall_5.61_s cpu_5.75+0.36_s
+score2026 wall_48.78_s cpu_196.62+19.61_s

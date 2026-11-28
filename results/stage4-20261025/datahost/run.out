@@ -1,0 +1,28 @@
+new build: corpus <working folder, not published> teacher $NVDORACLE_DATA/teacher/fresh-1025_2105
+views 728043e4-1606cfd6 -> 9d49a51d-72e00c6a
+PASS: 23/23 items match (0 skipped by --skip); 0 reference files unchecked; 2 candidate-only files -> $NVDORACLE_WORK/repo/results/stage4-20261025/datahost/compare_corpus.json
+PASS: 27/27 items match (0 skipped by --skip); 0 reference files unchecked; 0 candidate-only files -> $NVDORACLE_WORK/repo/results/stage4-20261025/datahost/compare_teacher.json
+parse          wall     35.00 ->     33.22   cpu          - ->     766.79   wall ok
+merge          wall     89.00 ->     88.14   cpu          - ->     217.61   wall ok
+builder        wall    190.00 ->    188.79   cpu          - ->    6147.18   wall ok
+cleaner        wall    113.00 ->    110.58   cpu          - ->    1302.32   wall ok
+tiers          wall     15.00 ->     16.00   cpu          - ->          -   wall ok
+outcomes       wall      2.00 ->      1.00   cpu          - ->          -   wall ok
+PASS -> $NVDORACLE_WORK/repo/results/stage4-20261025/datahost/timing_corpus.json
+evidence       wall    134.65 ->    139.59   cpu    2476.74 ->    2396.54   wall ok, cpu ok
+base           wall     37.21 ->     38.30   cpu    1127.94 ->    1135.48   wall ok, cpu ok
+index          wall     18.79 ->     17.76   cpu      28.35 ->      27.35   wall ok, cpu ok
+clean          wall    126.73 ->    128.43   cpu    4182.78 ->    4199.04   wall ok, cpu ok
+mask           wall     22.87 ->     21.41   cpu     712.41 ->     713.86   wall ok, cpu ok
+render         wall     29.64 ->     27.35   cpu     248.17 ->     243.45   wall ok, cpu ok
+audit          wall     37.67 ->     38.19   cpu     826.37 ->     833.56   wall ok, cpu ok
+inventory      wall      1.21 ->      1.14   cpu       6.89 ->       6.76   wall ok, cpu ok
+PASS -> $NVDORACLE_WORK/repo/results/stage4-20261025/datahost/timing_teacher.json
+PASS: 7/7 items match (0 skipped by --skip); 0 reference files unchecked; 0 candidate-only files -> $NVDORACLE_WORK/repo/results/stage4-20261025/datahost/compare_gold_cache.json
+FAIL: 0/2 items match (0 skipped by --skip); 2 reference files unchecked; 0 candidate-only files -> $NVDORACLE_WORK/repo/results/stage4-20261025/datahost/compare_leak_scan.json
+build_all wall_854.46_s cpu_16899.51+1194.20_s maxrss_45246892_KB
+goldcache_old wall_64.47_s cpu_634.97+29.07_s maxrss_3040284_KB
+goldcache_new wall_59.61_s cpu_633.50+27.69_s maxrss_3041260_KB
+leakscan_old wall_132.93_s cpu_599.88+52.33_s maxrss_15532788_KB
+leakscan_new wall_144.46_s cpu_610.74+46.23_s maxrss_15520600_KB
+21:29:59 STAGE4 DATAHOST DONE

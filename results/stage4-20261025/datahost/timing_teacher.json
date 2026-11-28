@@ -1,0 +1,109 @@
+{
+ "pass": true,
+ "abs_tol": 3.0,
+ "rel_tol": 0.05,
+ "stages": [
+  {
+   "stage": "evidence",
+   "ref": {
+    "wall": 134.65,
+    "cpu": 2476.7400000000002
+   },
+   "cand": {
+    "wall": 139.59,
+    "cpu": 2396.54
+   },
+   "verdict": "wall ok, cpu ok"
+  },
+  {
+   "stage": "base",
+   "ref": {
+    "wall": 37.21,
+    "cpu": 1127.94
+   },
+   "cand": {
+    "wall": 38.3,
+    "cpu": 1135.48
+   },
+   "verdict": "wall ok, cpu ok"
+  },
+  {
+   "stage": "index",
+   "ref": {
+    "wall": 18.79,
+    "cpu": 28.35
+   },
+   "cand": {
+    "wall": 17.76,
+    "cpu": 27.35
+   },
+   "verdict": "wall ok, cpu ok"
+  },
+  {
+   "stage": "clean",
+   "ref": {
+    "wall": 126.73,
+    "cpu": 4182.78
+   },
+   "cand": {
+    "wall": 128.43,
+    "cpu": 4199.04
+   },
+   "verdict": "wall ok, cpu ok"
+  },
+  {
+   "stage": "mask",
+   "ref": {
+    "wall": 22.87,
+    "cpu": 712.41
+   },
+   "cand": {
+    "wall": 21.41,
+    "cpu": 713.86
+   },
+   "verdict": "wall ok, cpu ok"
+  },
+  {
+   "stage": "render",
+   "ref": {
+    "wall": 29.64,
+    "cpu": 248.17
+   },
+   "cand": {
+    "wall": 27.35,
+    "cpu": 243.45000000000002
+   },
+   "verdict": "wall ok, cpu ok"
+  },
+  {
+   "stage": "audit",
+   "ref": {
+    "wall": 37.67,
+    "cpu": 826.37
+   },
+   "cand": {
+    "wall": 38.19,
+    "cpu": 833.5600000000001
+   },
+   "verdict": "wall ok, cpu ok"
+  },
+  {
+   "stage": "inventory",
+   "ref": {
+    "wall": 1.21,
+    "cpu": 6.89
+   },
+   "cand": {
+    "wall": 1.14,
+    "cpu": 6.76
+   },
+   "verdict": "wall ok, cpu ok"
+  }
+ ],
+ "ref": [
+  "$NVDORACLE_DATA/teacher/fresh-1025_1632/timings.txt"
+ ],
+ "cand": [
+  "$NVDORACLE_DATA/teacher/fresh-1025_2105/timings.txt"
+ ]
+}

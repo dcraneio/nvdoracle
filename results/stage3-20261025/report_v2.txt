@@ -1,0 +1,7 @@
+== desktop  root $NVDORACLE_WORK/repo  entries: chain.sh, score.sh, pm_rerank.py
+   local files 21 (2879 lines), outside root 0, folders 2
+       1 files     89 lines  $NVDORACLE_WORK/repo/analysis/reranker
+      20 files   2790 lines  $NVDORACLE_WORK/repo/analysis/reranker/gold
+   compiled: -
+   third-party: lightgbm, numpy, scipy, sklearn
+   violations: none

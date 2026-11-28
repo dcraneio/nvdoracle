@@ -1,0 +1,18 @@
+[package]
+name = "blocksplit"
+version = "0.1.0"
+edition = "2021"
+description = "Block splitter + blake2b-64 hashes for the teacher base layer (exact build_base spans()/h8); 2026-10-25"
+
+[lib]
+name = "blocksplit"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = { version = "0.23", features = ["extension-module", "abi3-py38"] }
+blake2 = "0.10"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1

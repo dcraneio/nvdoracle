@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="434.6577pt" height="605.3904pt" viewBox="0 0 434.6577 605.3904" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T22:34:59.110124</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 605.3904 
+L 434.6577 605.3904 
+L 434.6577 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 23.62194 90.0282 
+L 418.37346 90.0282 
+Q 423.3285 90.0282 423.3285 83.3124 
+L 423.3285 36.3018 
+Q 423.3285 29.586 418.37346 29.586 
+L 23.62194 29.586 
+Q 18.6669 29.586 18.6669 36.3018 
+L 18.6669 83.3124 
+Q 18.6669 90.0282 23.62194 90.0282 
+z
+" clip-path="url(#p3ea30d27a5)" style="fill: #faf8f2; stroke: #8a8984; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 220.9977 92.027623 
+Q 220.9977 100.383483 220.9977 107.62131 
+" clip-path="url(#p3ea30d27a5)" style="fill: none; stroke: #52514e; stroke-linecap: round"/>
+    <path d="M 222.9977 103.62131 
+L 220.9977 107.62131 
+L 218.9977 103.62131 
+z
+" clip-path="url(#p3ea30d27a5)" style="fill: #52514e; stroke: #52514e; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 23.62194 172.8564 
+L 418.37346 172.8564 
+Q 423.3285 172.8564 423.3285 166.1406 
+L 423.3285 119.13 
+Q 423.3285 112.4142 418.37346 112.4142 
+L 23.62194 112.4142 
+Q 18.6669 112.4142 18.6669 119.13 
+L 18.6669 166.1406 
+Q 18.6669 172.8564 23.62194 172.8564 
+z
+" clip-path="url(#p3ea30d27a5)" style="fill: #f1f6fd; stroke: #2a78d6; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 220.9977 174.855823 
+Q 220.9977 183.211683 220.9977 190.44951 
+" clip-path="url(#p3ea30d27a5)" style="fill: none; stroke: #52514e; stroke-linecap: round"/>
+    <path d="M 222.9977 186.44951 
+L 220.9977 190.44951 
+L 218.9977 186.44951 
+z
+" clip-path="url(#p3ea30d27a5)" style="fill: #52514e; stroke: #52514e; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 23.62194 255.6846 
+L 418.37346 255.6846 
+Q 423.3285 255.6846 423.3285 248.9688 
+L 423.3285 201.9582 
+Q 423.3285 195.2424 418.37346 195.2424 
+L 23.62194 195.2424 
+Q 18.6669 195.2424 18.6669 201.9582 
+L 18.6669 248.9688 
+Q 18.6669 255.6846 23.62194 255.6846 
+z
+" clip-path="url(#p3ea30d27a5)" style="fill: #faf8f2; stroke: #8a8984; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 220.9977 257.684023 
+Q 220.9977 266.039883 220.9977 273.27771 
+" clip-path="url(#p3ea30d27a5)" style="fill: none; stroke: #52514e; stroke-linecap: round"/>
+    <path d="M 222.9977 269.27771 
+L 220.9977 273.27771 
+L 218.9977 269.27771 
+z
+" clip-path="url(#p3ea30d27a5)" style="fill: #52514e; stroke: #52514e; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 23.62194 338.5128 
+L 418.37346 338.5128 
+Q 423.3285 338.5128 423.3285 331.797 
+L 423.3285 284.7864 
+Q 423.3285 278.0706 418.37346 278.0706 
+L 23.62194 278.0706 
+Q 18.6669 278.0706 18.6669 284.7864 
+L 18.6669 331.797 
+Q 18.6669 338.5128 23.62194 338.5128 
+z
+" clip-path="url(#p3ea30d27a5)" style="fill: #fdf3ee; stroke: #eb6834; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 220.9977 340.512223 
+Q 220.9977 348.868083 220.9977 356.10591 
+" clip-path="url(#p3ea30d27a5)" style="fill: none; stroke: #52514e; stroke-linecap: round"/>
+    <path d="M 222.9977 352.10591 
+L 220.9977 356.10591 
+L 218.9977 352.10591 
+z
+" clip-path="url(#p3ea30d27a5)" style="fill: #52514e; stroke: #52514e; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 23.62194 421.341 
+L 418.37346 421.341 
+Q 423.3285 421.341 423.3285 414.6252 
+L 423.3285 367.6146 
+Q 423.3285 360.8988 418.37346 360.8988 
+L 23.62194 360.8988 
+Q 18.6669 360.8988 18.6669 367.6146 
+L 18.6669 414.6252 
+Q 18.6669 421.341 23.62194 421.341 
+z
+" clip-path="url(#p3ea30d27a5)" style="fill: #fdf3ee; stroke: #eb6834; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 220.9977 423.340423 
+Q 220.9977 431.696283 220.9977 438.93411 
+" clip-path="url(#p3ea30d27a5)" style="fill: none; stroke: #52514e; stroke-linecap: round"/>
+    <path d="M 222.9977 434.93411 
+L 220.9977 438.93411 
+L 218.9977 434.93411 
+z
+" clip-path="url(#p3ea30d27a5)" style="fill: #52514e; stroke: #52514e; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 23.62194 504.1692 
+L 418.37346 504.1692 
+Q 423.3285 504.1692 423.3285 497.4534 
+L 423.3285 450.4428 
+Q 423.3285 443.727 418.37346 443.727 
+L 23.62194 443.727 
+Q 18.6669 443.727 18.6669 450.4428 
+L 18.6669 497.4534 
+Q 18.6669 504.1692 23.62194 504.1692 
+z
+" clip-path="url(#p3ea30d27a5)" style="fill: #eef8f4; stroke: #1baf7a; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 220.9977 506.168623 
+Q 220.9977 514.524483 220.9977 521.76231 
+" clip-path="url(#p3ea30d27a5)" style="fill: none; stroke: #52514e; stroke-linecap: round"/>
+    <path d="M 222.9977 517.76231 
+L 220.9977 521.76231 
+L 218.9977 517.76231 
+z
+" clip-path="url(#p3ea30d27a5)" style="fill: #52514e; stroke: #52514e; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 23.62194 586.9974 
+L 418.37346 586.9974 
+Q 423.3285 586.9974 423.3285 580.2816 
+L 423.3285 533.271 
+Q 423.3285 526.5552 418.37346 526.5552 
+L 23.62194 526.5552 
+Q 18.6669 526.5552 18.6669 533.271 
+L 18.6669 580.2816 
+Q 18.6669 586.9974 23.62194 586.9974 
+z
+" clip-path="url(#p3ea30d27a5)" style="fill: #faf8f2; stroke: #8a8984; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #0b0b0b" x="28.9899" y="44.259694" transform="rotate(-0 28.9899 44.259694)">Input per CVE</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #52514e" transform="translate(28.9899 58.562175)">NVD description; the CNA's vector as of NVD's first scoring, as one line; the fetched reference</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #52514e" transform="translate(28.9899 67.445231)">sections, packed with source labels, 8,192 tokens in all (section 4.5)</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #0b0b0b" x="28.9899" y="127.087894" transform="rotate(-0 28.9899 127.087894)">Stage 1: encoder (section 5.2)</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #52514e" transform="translate(28.9899 141.390375)">ModernBERT-large (395M) with eight heads, one per metric; five cross-fit fold models give every</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #52514e" transform="translate(28.9899 150.273431)">training CVE an out-of-fold prediction, one full model scores new CVEs. Output: eight per-metric</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #52514e" transform="translate(28.9899 159.156487)">probability distributions</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #0b0b0b" x="28.9899" y="209.916094" transform="rotate(-0 28.9899 209.916094)">Candidate vectors (section 5.3)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #52514e" transform="translate(28.9899 224.218575)">per metric, the values with probability &gt;= 0.05 (the top value always); every combination, the</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #52514e" transform="translate(28.9899 233.101631)">32 with the highest joint probability kept. NVD's vector is among them for 90.98% of training</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #52514e" transform="translate(28.9899 241.984687)">CVEs and 89.69% of 2026 CVEs</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #0b0b0b" x="28.9899" y="292.744294" transform="rotate(-0 28.9899 292.744294)">Stage 2: whole-vector reranker (section 5.3)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #52514e" transform="translate(28.9899 307.046775)">LightGBM on CPU, deterministic and cached; one expert per source family (28 + residual); 134</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #52514e" transform="translate(28.9899 315.929831)">columns per candidate. A ranking model picks the vector (label: metrics matching NVD, 0-8); a</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #52514e" transform="translate(28.9899 324.812887)">binary model gives the raw whole-vector confidence</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #0b0b0b" x="28.9899" y="375.572494" transform="rotate(-0 28.9899 375.572494)">Per-metric reranker (section 5.3)</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #52514e" transform="translate(28.9899 389.874975)">one row per CVE, metric and value, 59 columns; a ranking model picks the value and a binary</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #52514e" transform="translate(28.9899 398.758031)">model gives p(value is NVD's); it replaces a metric of the pick when that probability is at</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #52514e" transform="translate(28.9899 407.641087)">least 0.7. The result is the served vector</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #0b0b0b" x="28.9899" y="458.400694" transform="rotate(-0 28.9899 458.400694)">Confidence and 95% lines (section 7)</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #52514e" transform="translate(28.9899 472.703175)">whole-vector confidence = raw confidence x the eight per-metric probabilities; p_exact =</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #52514e" transform="translate(28.9899 481.786481)">isotonic map to the observed exact rate; one 95% line per source family and era, set on training</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #52514e" transform="translate(28.9899 490.669537)">CVEs out of fold (segments under 1,000 CVEs fall back)</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #0b0b0b" x="28.9899" y="541.228894" transform="rotate(-0 28.9899 541.228894)">Output per CVE</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #52514e" transform="translate(28.9899 555.531375)">the served vector with its score and severity, eight per-metric confidences and p_exact;</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #52514e" transform="translate(28.9899 564.614681)">answered when the confidence is at or above its line, otherwise flagged for review (section 2</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #52514e" transform="translate(28.9899 573.497737)">defines answered and accuracy on answered)</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #52514e" x="423.3285" y="13.790175" transform="rotate(-0 423.3285 13.790175)">Training: encoder and reranker on the 138,785 CVEs NVD scored through 2025; the 14,833 scored in 2026 held out</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3ea30d27a5">
+   <rect x="14.5377" y="7.2" width="412.92" height="590.9904"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,4 @@
+MATCH  pm out-of-fold picks
+MATCH  pm 2026 picks
+MATCH  pm summary
+PASS: 3/3 items match (0 skipped by --skip); 0 reference files unchecked; 0 candidate-only files -> $NVDORACLE_WORK/repo/results/stage4-20261025/graded/compare_pm_rerank.json

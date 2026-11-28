@@ -1,0 +1,26 @@
+MATCH  sections facts
+MATCH  table features
+MATCH  table candidates
+MATCH  table summary
+MATCH  drift features
+MATCH  drift info
+MATCH  experts per CVE
+MATCH  experts summary
+MATCH  experts candidate scores
+MATCH  experts curve
+MATCH  experts curve arrays
+MATCH  global stub
+DIFFER kernel classes  [{"key": "/inputs[4]", "ref": "$NVDORACLE_DATA/cache/empty.jsonl.gz", "cand": "<missing>"}]
+MATCH  kernel classes per CVE
+MATCH  spec features
+MATCH  spec features info
+MATCH  spec experts per CVE
+MATCH  spec experts summary
+MATCH  spec experts candidate scores
+MATCH  lines
+MATCH  lines per CVE
+MATCH  pick vectors
+DIFFER pick vectors check  [{"key": "/pick_mismatch", "ref": 14261, "cand": "<missing>"}, {"key": "/runner_mismatch", "ref": 39006, "cand": "<missing>"}]
+MATCH  composed out-of-fold
+MATCH  composed out-of-fold summary
+FAIL: 23/25 items match (0 skipped by --skip); 0 reference files unchecked; 0 candidate-only files -> $NVDORACLE_WORK/repo/results/stage4-20261025/graded/compare_chain.json

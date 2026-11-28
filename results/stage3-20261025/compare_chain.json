@@ -1,0 +1,276 @@
+{
+ "checks": "$NVDORACLE_WORK/repo/tests/compare/ranker_chain.json",
+ "ref": "<working folder, not published>",
+ "cand": "/tmp/rk3/chain",
+ "pass": false,
+ "skipped": [
+  "experts per CVE",
+  "experts summary",
+  "experts candidate scores",
+  "experts curve",
+  "experts curve arrays",
+  "global stub",
+  "spec experts per CVE",
+  "spec experts summary",
+  "spec experts candidate scores",
+  "lines",
+  "lines per CVE"
+ ],
+ "map": [
+  "<working folder, not published>=/tmp/rk3/chain"
+ ],
+ "json_ignore": [
+  "(^|/)seconds$",
+  "_s$",
+  "_utc$",
+  "(^|/)script$",
+  "_sha256$",
+  "^/fit_seconds_by_job/",
+  "^/fit_seconds_sum$"
+ ],
+ "items": [
+  {
+   "name": "sections facts",
+   "path": "sections.secfacts.pkl",
+   "kind": "pickle",
+   "match": true,
+   "how": "loaded",
+   "ignored": [
+    "^/script_sha256$"
+   ],
+   "ref_sha256": "ebe82e503cc40f6d7ba92729a4db46e0342f3653b795f79d2c06d834aceb2c97",
+   "cand_sha256": "ee211025b17f8aeb50a87cde8f283253421f931c4e890ef179167a6d19158ef8"
+  },
+  {
+   "name": "table features",
+   "path": "table/features_one.npz",
+   "kind": "arrays",
+   "match": true,
+   "arrays": 10,
+   "differs": []
+  },
+  {
+   "name": "table candidates",
+   "path": "table/candidates.npy",
+   "kind": "arrays",
+   "match": true,
+   "arrays": 1,
+   "differs": []
+  },
+  {
+   "name": "table summary",
+   "path": "table/summary.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 40,
+   "ignored_keys": [
+    "/runs[]/heldout_sha256",
+    "/runs[]/val_sha256",
+    "/script_sha256",
+    "/seconds"
+   ],
+   "differs": [],
+   "n_differs": 0
+  },
+  {
+   "name": "drift features",
+   "path": "features_drift_one.npz",
+   "kind": "arrays",
+   "match": true,
+   "arrays": 10,
+   "differs": []
+  },
+  {
+   "name": "drift info",
+   "path": "features_drift_one.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 83,
+   "ignored_keys": [
+    "/script_sha256"
+   ],
+   "differs": [],
+   "n_differs": 0
+  },
+  {
+   "name": "experts per CVE",
+   "path": "experts_l1_1000_cves.jsonl.gz",
+   "kind": "lines",
+   "match": null,
+   "skipped": true
+  },
+  {
+   "name": "experts summary",
+   "path": "experts_l1_1000.json",
+   "kind": "json",
+   "match": null,
+   "skipped": true
+  },
+  {
+   "name": "experts candidate scores",
+   "path": "experts_l1_1000_scores.npz",
+   "kind": "arrays",
+   "match": null,
+   "skipped": true
+  },
+  {
+   "name": "experts curve",
+   "path": "experts_l1_1000_curve.json",
+   "kind": "json",
+   "match": null,
+   "skipped": true
+  },
+  {
+   "name": "experts curve arrays",
+   "path": "experts_l1_1000_curve.npz",
+   "kind": "arrays",
+   "match": null,
+   "skipped": true
+  },
+  {
+   "name": "global stub",
+   "path": "global_stub_l1_1000_cves.jsonl.gz",
+   "kind": "lines",
+   "match": null,
+   "skipped": true
+  },
+  {
+   "name": "kernel classes",
+   "path": "kernel_cia_classes_gold.json",
+   "kind": "json",
+   "match": false,
+   "compared_leaves": 540,
+   "ignored_keys": [
+    "/script_sha256"
+   ],
+   "differs": [
+    {
+     "key": "/inputs[4]",
+     "ref": "$NVDORACLE_DATA/cache/empty.jsonl.gz",
+     "cand": "<missing>"
+    }
+   ],
+   "n_differs": 1
+  },
+  {
+   "name": "kernel classes per CVE",
+   "path": "kernel_cia_classes_gold_cves.jsonl.gz",
+   "kind": "lines",
+   "match": true,
+   "sha256": "b9e544e268d58c7f625bc82464b10818955a2905270aacb79fcef006f1d4761f"
+  },
+  {
+   "name": "spec features",
+   "path": "features_drift_spec_one.npz",
+   "kind": "arrays",
+   "match": true,
+   "arrays": 10,
+   "differs": []
+  },
+  {
+   "name": "spec features info",
+   "path": "features_drift_spec_one.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 76,
+   "ignored_keys": [
+    "/script_sha256"
+   ],
+   "differs": [],
+   "n_differs": 0
+  },
+  {
+   "name": "spec experts per CVE",
+   "path": "experts_spec_spec1_cves.jsonl.gz",
+   "kind": "lines",
+   "match": null,
+   "skipped": true
+  },
+  {
+   "name": "spec experts summary",
+   "path": "experts_spec_spec1.json",
+   "kind": "json",
+   "match": null,
+   "skipped": true
+  },
+  {
+   "name": "spec experts candidate scores",
+   "path": "experts_spec_spec1_scores.npz",
+   "kind": "arrays",
+   "match": null,
+   "skipped": true
+  },
+  {
+   "name": "lines",
+   "path": "thresholds_gold.json",
+   "kind": "json",
+   "match": null,
+   "skipped": true
+  },
+  {
+   "name": "lines per CVE",
+   "path": "thresholds_gold_cves.jsonl.gz",
+   "kind": "lines",
+   "match": null,
+   "skipped": true
+  },
+  {
+   "name": "pick vectors",
+   "path": "pick_vectors_cves.jsonl.gz",
+   "kind": "lines",
+   "match": true,
+   "sha256": "e6358e6ffb8b2492855350d894307cb0848af8a72451d6b6c19a07e64c061d27"
+  },
+  {
+   "name": "pick vectors check",
+   "path": "pick_vectors_check.json",
+   "kind": "json",
+   "match": false,
+   "compared_leaves": 4,
+   "ignored_keys": [],
+   "differs": [
+    {
+     "key": "/pick_mismatch",
+     "ref": 0,
+     "cand": "<missing>"
+    },
+    {
+     "key": "/runner_mismatch",
+     "ref": 0,
+     "cand": "<missing>"
+    }
+   ],
+   "n_differs": 2
+  },
+  {
+   "name": "composed out-of-fold",
+   "path": "oof_composed_cves.jsonl.gz",
+   "kind": "lines",
+   "match": true,
+   "sha256": "2d14161989be6f876bb524555d8619bb11101f9932c10b8879abc206d736494f"
+  },
+  {
+   "name": "composed out-of-fold summary",
+   "path": "oof_composed.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 2,
+   "ignored_keys": [
+    "/inputs/$NVDORACLE_DATA/derived/labels-clean-scrubbed-relabel-20260928.jsonl.gz",
+    "/inputs/<working folder, not published>",
+    "/inputs/<working folder, not published>",
+    "/inputs/<working folder, not published>",
+    "/inputs/<working folder, not published>",
+    "/inputs//tmp/rk3/chain/features_drift_one.npz",
+    "/inputs//tmp/rk3/chain/pick_vectors_cves.jsonl.gz",
+    "/script_sha256",
+    "/seconds"
+   ],
+   "differs": [],
+   "n_differs": 0
+  }
+ ],
+ "unchecked_ref_files": [],
+ "candidate_only_files": [],
+ "tool_sha8": "0f55abcc"
+}

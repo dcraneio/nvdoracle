@@ -1,0 +1,7 @@
+parse          wall     35.00 ->     33.22   cpu          - ->     766.79   wall ok
+merge          wall     89.00 ->     88.14   cpu          - ->     217.61   wall ok
+builder        wall    190.00 ->    188.79   cpu          - ->    6147.18   wall ok
+cleaner        wall    113.00 ->    110.58   cpu          - ->    1302.32   wall ok
+tiers          wall     15.00 ->     16.00   cpu          - ->          -   wall ok
+outcomes       wall      2.00 ->      1.00   cpu          - ->          -   wall ok
+PASS -> $NVDORACLE_WORK/repo/results/stage4-20261025/datahost/timing_corpus.json

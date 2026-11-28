@@ -1,0 +1,36 @@
+{
+ "script_sha256": "f3e7a70e308ef19804c1fdcdd4ea50444b330ecefb903023827e9d93f3fff62c",
+ "label": "closeout rebuild 2026-10-10",
+ "old": "$NVDORACLE_DATA/derived/cve-tiers-20261008-rev10-lfapijs-clean.parquet",
+ "new": "<working folder, not published>",
+ "unit": "NVD-labeled CVEs",
+ "tiers_old": {
+  "no_reference_text": 20190,
+  "shared_only": 8410,
+  "thin_specific": 11595,
+  "substantial": 114422
+ },
+ "tiers_new": {
+  "no_reference_text": 11081,
+  "shared_only": 9235,
+  "thin_specific": 13010,
+  "substantial": 121291
+ },
+ "fetch_limited_cves": 10204,
+ "fetch_limited_new_tiers": {
+  "shared_only": 505,
+  "substantial": 2133,
+  "thin_specific": 1274,
+  "no_reference_text": 6292
+ }
+}
+transitions_all (rows old tier, columns new tier)
+  no_reference_text    10985    1387    2364    5454
+  shared_only             64    7839      87     420
+  thin_specific           10       5   10548    1032
+  substantial             22       4      11  114385
+transitions_fetch_limited (rows old tier, columns new tier)
+  no_reference_text     6292     505    1274    2133
+  shared_only              0       0       0       0
+  thin_specific            0       0       0       0
+  substantial              0       0       0       0

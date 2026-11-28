@@ -1,0 +1,120 @@
+{
+ "checks": "$NVDORACLE_WORK/repo/tests/compare/ranker_score.json",
+ "ref": "<working folder, not published>",
+ "cand": "<working folder, not published>",
+ "pass": false,
+ "skipped": [],
+ "map": [
+  "<working folder, not published>=<working folder, not published>"
+ ],
+ "json_ignore": [
+  "(^|/)seconds$",
+  "_s$",
+  "_utc$",
+  "(^|/)script$",
+  "_sha256$",
+  "^/fit_seconds_by_job/",
+  "^/fit_seconds_sum$"
+ ],
+ "items": [
+  {
+   "name": "sections facts",
+   "path": "sections.secfacts.pkl",
+   "kind": "pickle",
+   "match": true,
+   "how": "loaded",
+   "ignored": [
+    "^/script_sha256$"
+   ],
+   "ref_sha256": "ebe82e503cc40f6d7ba92729a4db46e0342f3653b795f79d2c06d834aceb2c97",
+   "cand_sha256": "ee211025b17f8aeb50a87cde8f283253421f931c4e890ef179167a6d19158ef8"
+  },
+  {
+   "name": "gold picks",
+   "path": "gold_cves.jsonl.gz",
+   "kind": "lines",
+   "match": true,
+   "sha256": "147952179208f16f27478d473bd58b1460c713d16a4fc5862f409cbe986987f7"
+  },
+  {
+   "name": "gold summary",
+   "path": "gold.json",
+   "kind": "json",
+   "match": false,
+   "compared_leaves": 9,
+   "ignored_keys": [
+    "/preds_sha256",
+    "/script_sha256",
+    "/seconds"
+   ],
+   "differs": [
+    {
+     "key": "/model_dir",
+     "ref": "<working folder, not published>",
+     "cand": "$NVDORACLE_DATA/models/gold-serve-20261025-graded"
+    }
+   ],
+   "n_differs": 1
+  },
+  {
+   "name": "per-metric picks",
+   "path": "pm_cves.jsonl.gz",
+   "kind": "lines",
+   "match": true,
+   "sha256": "fae25a141c8172f472755568bea571b3399c1969c4d5e7c4afb421328ea2e462"
+  },
+  {
+   "name": "per-metric rows",
+   "path": "pm_rows.npz",
+   "kind": "arrays",
+   "match": true,
+   "arrays": 6,
+   "differs": []
+  },
+  {
+   "name": "per-metric summary",
+   "path": "pm.json",
+   "kind": "json",
+   "match": false,
+   "compared_leaves": 4,
+   "ignored_keys": [
+    "/preds_sha256",
+    "/script_sha256",
+    "/seconds"
+   ],
+   "differs": [
+    {
+     "key": "/model_dir",
+     "ref": "<working folder, not published>",
+     "cand": "$NVDORACLE_DATA/models/pm-serve-20261018-warm"
+    }
+   ],
+   "n_differs": 1
+  },
+  {
+   "name": "arbitrated picks",
+   "path": "arb_cves.jsonl.gz",
+   "kind": "lines",
+   "match": true,
+   "sha256": "34aaa9204ca0f5e8e63a1782cac40a5d0aef7e93126652e49c259c1490d6554d"
+  },
+  {
+   "name": "arbitration summary",
+   "path": "arb.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 18,
+   "ignored_keys": [
+    "/script_sha256"
+   ],
+   "differs": [],
+   "n_differs": 0
+  }
+ ],
+ "unchecked_ref_files": [],
+ "candidate_only_files": [
+  "conf.json",
+  "conf_cves.jsonl.gz"
+ ],
+ "tool_sha8": "8bb260a2"
+}

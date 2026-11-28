@@ -1,0 +1,17 @@
+{
+ "pass": true,
+ "counts": {
+  "outside_repo": 0,
+  "versioned_file": 0,
+  "retired_module": 0,
+  "test_oracle": 0,
+  "sys_path_edit": 0,
+  "dynamic_load": 0,
+  "exec_eval": 0,
+  "reads_source": 0,
+  "hash_assert": 0,
+  "monkey_patch": 0,
+  "unresolved": 0
+ },
+ "violations": []
+}

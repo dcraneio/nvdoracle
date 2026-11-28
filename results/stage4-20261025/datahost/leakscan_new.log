@@ -1,0 +1,62 @@
+21:27:34 >> leakscan_new
+regex classes 46.6 s
+python classes 143.4 s
+{
+"vector_core": [
+0,
+0,
+{}
+],
+"vector_v3": [
+0,
+0,
+{}
+],
+"vector_v2": [
+0,
+0,
+{}
+],
+"vector_v4": [
+0,
+0,
+{}
+],
+"cia_run": [
+0,
+0,
+{}
+],
+"url_encoded_vector": [
+0,
+0,
+{}
+],
+"vector_no_av": [
+0,
+0,
+{}
+],
+"metric_words_3": [
+3,
+3,
+{
+"unsplit": 3
+}
+],
+"vector_lowercase": [
+0,
+0,
+{}
+],
+"nvd_vector": [
+0,
+0,
+{}
+],
+"nvd_score": [
+0,
+0,
+{}
+]
+}

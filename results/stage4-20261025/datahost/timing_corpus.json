@@ -1,0 +1,86 @@
+{
+ "pass": true,
+ "abs_tol": 3.0,
+ "rel_tol": 0.05,
+ "stages": [
+  {
+   "stage": "parse",
+   "ref": {
+    "wall": 35.0,
+    "cpu": null
+   },
+   "cand": {
+    "wall": 33.22,
+    "cpu": 766.79
+   },
+   "verdict": "wall ok"
+  },
+  {
+   "stage": "merge",
+   "ref": {
+    "wall": 89.0,
+    "cpu": null
+   },
+   "cand": {
+    "wall": 88.14,
+    "cpu": 217.61
+   },
+   "verdict": "wall ok"
+  },
+  {
+   "stage": "builder",
+   "ref": {
+    "wall": 190.0,
+    "cpu": null
+   },
+   "cand": {
+    "wall": 188.79,
+    "cpu": 6147.179999999999
+   },
+   "verdict": "wall ok"
+  },
+  {
+   "stage": "cleaner",
+   "ref": {
+    "wall": 113.0,
+    "cpu": null
+   },
+   "cand": {
+    "wall": 110.58,
+    "cpu": 1302.3200000000002
+   },
+   "verdict": "wall ok"
+  },
+  {
+   "stage": "tiers",
+   "ref": {
+    "wall": 15.0,
+    "cpu": null
+   },
+   "cand": {
+    "wall": 16.0,
+    "cpu": null
+   },
+   "verdict": "wall ok"
+  },
+  {
+   "stage": "outcomes",
+   "ref": {
+    "wall": 2.0,
+    "cpu": null
+   },
+   "cand": {
+    "wall": 1.0,
+    "cpu": null
+   },
+   "verdict": "wall ok"
+  }
+ ],
+ "ref": [
+  "<working folder, not published>"
+ ],
+ "cand": [
+  "<working folder, not published>",
+  "<working folder, not published>"
+ ]
+}

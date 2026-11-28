@@ -1,0 +1,494 @@
+{
+ "version": "v1",
+ "zips": {
+  "nvdoracle-models-v1.zip": {
+   "files": [
+    {
+     "name": "models/encoder-gold-20261014-full.safetensors",
+     "bytes": 1583435168,
+     "sha256": "2728215a163b9038f401c19282532eccaeccb0bb899ab0ddbb9bcb698ee6baec"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/README.txt",
+     "bytes": 422,
+     "sha256": "dee9e04e1777e5c490bdfb3966d6c7aa6b2e35c49cbf8b118d09b0954700ba76"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/fit.json",
+     "bytes": 10203,
+     "sha256": "11de9f80356cd42983a12f84f3bafd79a3e766229e82d656468eaf4bb1bf4424"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/pool_tfidf.npz",
+     "bytes": 51339734,
+     "sha256": "26744a17c823904f074ff0e96f43f815a2fc5a8a3533041efeecd02063170597"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/state.pkl",
+     "bytes": 56093271,
+     "sha256": "c19c86835509698ef68b831a8ee458a27f56df319d1d6a708bfb9ac65df9a8d9"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:chrome-cve-admin@google.com_bin.txt",
+     "bytes": 9715723,
+     "sha256": "f1bb154faac74983b39ded099ef4e6d459e3d8b22d8f829c88ca3a39bf60c19b"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:chrome-cve-admin@google.com_rank.txt",
+     "bytes": 10817625,
+     "sha256": "b04d07bd521e1241d64a35c3fe64009783c4f1ca62d4c192fed7f50260d93846"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:ics-cert@hq.dhs.gov_bin.txt",
+     "bytes": 10836375,
+     "sha256": "6dfba49c47c3320c1d5bbad3f69ff6fc8f813a2a14fed379efdb163c70c1bfc8"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:ics-cert@hq.dhs.gov_rank.txt",
+     "bytes": 11390379,
+     "sha256": "373313d8801f014d34acd866e2d3473ac48e3c7adc928d5d68f409649d3a7304"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:jenkinsci-cert@googlegroups.com_bin.txt",
+     "bytes": 9653798,
+     "sha256": "ffe9880b64db6c04e78f6107ee8686c0588950db8b2655d3099e997a6f27b831"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:jenkinsci-cert@googlegroups.com_rank.txt",
+     "bytes": 10888659,
+     "sha256": "d387e58c09b71b04d0419a861d55e69e53123574764114c922246d3844334376"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:mobile.security@samsung.com_bin.txt",
+     "bytes": 8785786,
+     "sha256": "fcefc9143b1d6231babb3b124ea7a899e8745dbf6d460cfaf946affc058074b1"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:mobile.security@samsung.com_rank.txt",
+     "bytes": 9950582,
+     "sha256": "761f34e3c9cb01bca9295fa6b57222ad94e39c5ca7cd8cd7c6b79ea5e72504a4"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:product-security@apple.com_bin.txt",
+     "bytes": 11198549,
+     "sha256": "28bca7af17b74afe839026b87fd6c7aa6f6d8a982c31b85fc6439b510b1e5ad0"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:product-security@apple.com_rank.txt",
+     "bytes": 11375041,
+     "sha256": "8dde8b1849038512a999b3bbf8f51b96b973d9cde372eea322f28a23830463b9"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:product-security@qualcomm.com_bin.txt",
+     "bytes": 7509965,
+     "sha256": "cfc623d051981445bf9425e2d130bdd0b41fa1157c1ade24e53e78d2c881523e"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:product-security@qualcomm.com_rank.txt",
+     "bytes": 8147111,
+     "sha256": "2beceb0ad80f1b6d48e16ee3b9499fa64049eafccf184db401cb0b45cf7341d7"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:productcert@siemens.com_bin.txt",
+     "bytes": 7320330,
+     "sha256": "26a8b0b2e228e5046cf43fa72436cd2de3f67bd9d3251c599e291c92279241f5"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:productcert@siemens.com_rank.txt",
+     "bytes": 7915149,
+     "sha256": "8ae54e80330c0d18b5fcde9db3682151abfde030caa28a4148aff1d6e55fd3f8"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:psirt@adobe.com_bin.txt",
+     "bytes": 9368149,
+     "sha256": "28b472c1d6d2752b96e7840b94880c647c530c28f9092b63ed0e4dc52cb33d75"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:psirt@adobe.com_rank.txt",
+     "bytes": 10291861,
+     "sha256": "5dddf820ea53b9497fa24be01e71e21439b94486d7c06bbf8772e3b4ecae18cc"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:psirt@cisco.com_bin.txt",
+     "bytes": 11041635,
+     "sha256": "429704cd0c7bce5d73983764b0512cf40c58395b64324f055463fbbcdc40ff6f"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:psirt@cisco.com_rank.txt",
+     "bytes": 11391716,
+     "sha256": "6876bc84051aff0152a8c532e47ec6ca4a28039c2b879a3e33ea087cd08bf446"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:psirt@huawei.com_bin.txt",
+     "bytes": 10000187,
+     "sha256": "8a283a325418267a3303e9871b475ce523d25030956e4a0fabb8f30efe0a866e"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:psirt@huawei.com_rank.txt",
+     "bytes": 11145428,
+     "sha256": "64f5c60e723473302920bad7dc05c04ce48b0bcd44dbb5bd389877e6824c914f"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:psirt@us.ibm.com_bin.txt",
+     "bytes": 11183895,
+     "sha256": "8d73642562952d8684266eb545e6d8cbec7fd5ee119a98e677ffafd20600f97e"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:psirt@us.ibm.com_rank.txt",
+     "bytes": 11377990,
+     "sha256": "07567df69b3743d1dc4e2a3bea9138c938ab7e3eba26049d7613fef99bc1dc4a"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:secalert@redhat.com_bin.txt",
+     "bytes": 11258591,
+     "sha256": "828c4f757c75ed75923948590cfdc12a78f77bb0d871e2535505641254109d36"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:secalert@redhat.com_rank.txt",
+     "bytes": 11367736,
+     "sha256": "39d1a8c96785bed463cf8f1f96358d70264eb36f5a003b0ef5153c522cbd0fa2"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:secalert_us@oracle.com_bin.txt",
+     "bytes": 5244324,
+     "sha256": "0429a3b1881ed9fac6e17bab94cf236f442ce8fa2c397504eb05a4a22dc89222"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:secalert_us@oracle.com_rank.txt",
+     "bytes": 5829187,
+     "sha256": "6227fb2774301623d39fe58a5879a13994a73729029dfb4e2ee417bf3804c43a"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:secure@intel.com_bin.txt",
+     "bytes": 6174573,
+     "sha256": "191c4e1a8d9901dadce5f25134986000dbc5d7bad92f9856fa803652ac44dfaf"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:secure@intel.com_rank.txt",
+     "bytes": 6580174,
+     "sha256": "48ce3cb1b55ef5b5b8a123d1cbf1f0bc1a837babc8392af7354ac4ba445a43f4"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:secure@microsoft.com_bin.txt",
+     "bytes": 11233348,
+     "sha256": "9ee6d8aebc9e3bfa5ef23cb1b4f5c36cec6f308b8b1a2eefdd96b3c8769c24e8"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:secure@microsoft.com_rank.txt",
+     "bytes": 11384935,
+     "sha256": "ed74fbc0a3f57694df38bc92d8c1db8ae994d5f254cf2890248ca3b197077066"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:security@android.com_bin.txt",
+     "bytes": 10752183,
+     "sha256": "a314b72295ca59b85a82c382064d33f9c129b318476782cc415c0c994bf95177"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:security@android.com_rank.txt",
+     "bytes": 11400781,
+     "sha256": "8350a1c8ae1526ee544ead3287cd740a60657ca43aab664e67631334601ef18a"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:security@apache.org_bin.txt",
+     "bytes": 8854812,
+     "sha256": "9ab20befe26deebfcb024b171efdcfc252ad0b4964d874b620f6b73007f13a64"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:security@apache.org_rank.txt",
+     "bytes": 10052994,
+     "sha256": "cf47423c194b8940c126cdbbb54f8b4311cee2058ff6d2aacd44bae875bd2224"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:security@huntr.dev_bin.txt",
+     "bytes": 10939278,
+     "sha256": "e9ed6e166d5aa71efed9433b5da01a20dec02f1ee89915471e342257a6a2d7ff"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:security@huntr.dev_rank.txt",
+     "bytes": 11381389,
+     "sha256": "02d2627a43246857fc3746fb024fba601fae5316db2cfcbb809dd481446d74de"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:security_alert@emc.com_bin.txt",
+     "bytes": 7771882,
+     "sha256": "af56b089fc9e348401dd305e6b56f80a02701f918a1305caf191e2c7c13632bd"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:security_alert@emc.com_rank.txt",
+     "bytes": 8429212,
+     "sha256": "7c851062dfb7a71aec6d4ef246e3ffe25acee29a62fc61b37b189c6cf1cb2c6e"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:talos-cna@cisco.com_bin.txt",
+     "bytes": 10714357,
+     "sha256": "4f3e79173773e94f8da23f85c233fce0829ce8971675838c475abc0b0936c949"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:talos-cna@cisco.com_rank.txt",
+     "bytes": 11413239,
+     "sha256": "3a70e4944218ef81aaa818c477842856db4bf7c9498cfc8ed8c9b8e1ca563370"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:vultures@jpcert.or.jp_bin.txt",
+     "bytes": 6585343,
+     "sha256": "e005f1e921d12494c6f5577aa00e5b53f19fc2cdc3c99f81340b0e2ff8a16af5"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:vultures@jpcert.or.jp_rank.txt",
+     "bytes": 7156460,
+     "sha256": "1f32495c3faa76f4edfffd164ee01408e187f0e1488b38453e9ee1a58c8f2f19"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:zdi-disclosures@trendmicro.com_bin.txt",
+     "bytes": 8945249,
+     "sha256": "e5983fa2a4be089022bb94cc3cdb81be9df76c8977bac36811f3ca7bddb6d1e1"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/a:zdi-disclosures@trendmicro.com_rank.txt",
+     "bytes": 9631073,
+     "sha256": "82a3c6d961f7324ebda1b58774349833898d5e8ff98d96697eb5e7649e6d8898"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/github_bin.txt",
+     "bytes": 11279202,
+     "sha256": "09453cc643889373efb27410cdcda33db20d07781906169f33e29d58adc817ed"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/github_rank.txt",
+     "bytes": 11357753,
+     "sha256": "91fa23fbec1a92f3549da9cac957583427e4b20322e7de6ba940644fc2f965dc"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/kernel_bin.txt",
+     "bytes": 11257512,
+     "sha256": "3efe126d027898a1884f9f8fb34b44e2b17567ee336466aad4efc8a506370756"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/kernel_rank.txt",
+     "bytes": 11363106,
+     "sha256": "c298c6d2d411961193f953aa53923b3e0228d730377e952888d1c755d1a03381"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/kernel_spec_bin.txt",
+     "bytes": 11263226,
+     "sha256": "ba39b2facfe1d012eeea0721fa095db5745889b857d75bdd71fe4b4d94cb633c"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/kernel_spec_rank.txt",
+     "bytes": 11370270,
+     "sha256": "241016194bc86c628fff4ed4d085b0a551064bd91b55e55d193ddd565ae45e15"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/mitre_bin.txt",
+     "bytes": 11321282,
+     "sha256": "bb58acdc7dd42083fb1381595763cb0b34da9fd91ab477f90fc816353ccb60e9"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/mitre_rank.txt",
+     "bytes": 11397052,
+     "sha256": "86ac04924139e1f0c3977ab41c13c198013d6a629e3acf2ee402e6c2fb83472e"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/residual_bin.txt",
+     "bytes": 11316266,
+     "sha256": "e61c66b89b0eefd241389ecb86cc16c935673302b7d6b120a3e883c3acf1b516"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/residual_rank.txt",
+     "bytes": 11399120,
+     "sha256": "2786bf76db21d50a940fc185a7600c1101dbc5030617bcf3a2e15a49ec2498ec"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/vuldb_bin.txt",
+     "bytes": 11274078,
+     "sha256": "8af7387fbb062a280a104277952c5239fa36a2891574401d44b0c16a6a0029c1"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/vuldb_rank.txt",
+     "bytes": 11355943,
+     "sha256": "3e106e839044f68f4fbb83b2800df08f28372eaa018326b036274a9e5822517e"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/wordpress_bin.txt",
+     "bytes": 11275616,
+     "sha256": "5b9b7fcb44c5adaaf3768cb492153717187809062a2b21c6d71036870e6d8b71"
+    },
+    {
+     "name": "models/gold-serve-20261025-graded/models/wordpress_rank.txt",
+     "bytes": 11357013,
+     "sha256": "68cd85b43bc21e5380d81fe379014508857405f16e4597b114861362e60493b8"
+    },
+    {
+     "name": "models/pm-serve-20261018-warm/fit.json",
+     "bytes": 1329,
+     "sha256": "86bc1bcfd29029945548c60d8ddfa1d3ea63f0c44be32d16f628a14eb71bdbda"
+    },
+    {
+     "name": "models/pm-serve-20261018-warm/pool_tfidf.npz",
+     "bytes": 51339734,
+     "sha256": "26744a17c823904f074ff0e96f43f815a2fc5a8a3533041efeecd02063170597"
+    },
+    {
+     "name": "models/pm-serve-20261018-warm/state.pkl",
+     "bytes": 97058465,
+     "sha256": "7181b8996b51e220073859c2a01248b8c0563c79f5d5581167c9aeaeea45c211"
+    },
+    {
+     "name": "models/pm-serve-20261018-warm/models/pm_AC_bin.txt",
+     "bytes": 11207975,
+     "sha256": "0ad75cfad8c861336694f73ba7dcfda84fb0161f25b3cada169c43ecc0aa5f0e"
+    },
+    {
+     "name": "models/pm-serve-20261018-warm/models/pm_AC_rank.txt",
+     "bytes": 11323310,
+     "sha256": "9fc68541c8a086a8a31f18bd17dff3547cf3842a160c17158a73f700c5a3a8ac"
+    },
+    {
+     "name": "models/pm-serve-20261018-warm/models/pm_AV_bin.txt",
+     "bytes": 11206994,
+     "sha256": "afdf4dd8342bf183e4fea85ac2892fecff5b17b841121b2a74005edb9d58ba22"
+    },
+    {
+     "name": "models/pm-serve-20261018-warm/models/pm_AV_rank.txt",
+     "bytes": 11271457,
+     "sha256": "0d3b571e30bcc5756a1fb0bbf7191de71811fb036e75707bc1745743258b3071"
+    },
+    {
+     "name": "models/pm-serve-20261018-warm/models/pm_A_bin.txt",
+     "bytes": 11212590,
+     "sha256": "4995139196790e4d656d0e236337d36518845718509d70b167df5a7108464ef5"
+    },
+    {
+     "name": "models/pm-serve-20261018-warm/models/pm_A_rank.txt",
+     "bytes": 11238128,
+     "sha256": "fd25d3c9ea5f0239550b4f0a189cd19bbd3cb564808694b81fc8278a2b984249"
+    },
+    {
+     "name": "models/pm-serve-20261018-warm/models/pm_C_bin.txt",
+     "bytes": 11215535,
+     "sha256": "d2a0f584b25099ba8dff81ee1108acf7907d502233efb105a30b82480893c28d"
+    },
+    {
+     "name": "models/pm-serve-20261018-warm/models/pm_C_rank.txt",
+     "bytes": 11235535,
+     "sha256": "34538d01acf7b6f6ab1ef299d60f7974ff645845659957472c60e73e2e253630"
+    },
+    {
+     "name": "models/pm-serve-20261018-warm/models/pm_I_bin.txt",
+     "bytes": 11213740,
+     "sha256": "1d3da3b54a34f1c3c000f5a6a8b2060fc699326a0cbd374ce0af025303a17827"
+    },
+    {
+     "name": "models/pm-serve-20261018-warm/models/pm_I_rank.txt",
+     "bytes": 11233945,
+     "sha256": "0674598da621a2e5c90025f038349a0820cd529dc5603624f19184861081b3a9"
+    },
+    {
+     "name": "models/pm-serve-20261018-warm/models/pm_PR_bin.txt",
+     "bytes": 11227115,
+     "sha256": "5688723e2af780e2cbf72afa3ea4e6023cc9fc5f9155294e24e85fba4898db3d"
+    },
+    {
+     "name": "models/pm-serve-20261018-warm/models/pm_PR_rank.txt",
+     "bytes": 11242067,
+     "sha256": "94c262883af7fb9720e3ebfa5c33646a7d4bf5a110617bfbc19e406c74d50f4b"
+    },
+    {
+     "name": "models/pm-serve-20261018-warm/models/pm_S_bin.txt",
+     "bytes": 11202028,
+     "sha256": "e5a3229ff2e3a3779e5737cb6b2dab625b354c5a6791e5539c6a2410acd29e26"
+    },
+    {
+     "name": "models/pm-serve-20261018-warm/models/pm_S_rank.txt",
+     "bytes": 11354809,
+     "sha256": "4df2c8a3af0dca2bce9ade7df9622d503830a440f25046129ba56a962fc654cf"
+    },
+    {
+     "name": "models/pm-serve-20261018-warm/models/pm_UI_bin.txt",
+     "bytes": 11198545,
+     "sha256": "e2bfb038324bb6ef49edcb547230f042fe7138edcf99a9a60f325b579d2a6c20"
+    },
+    {
+     "name": "models/pm-serve-20261018-warm/models/pm_UI_rank.txt",
+     "bytes": 11281381,
+     "sha256": "c6d08672c7ab3804c9e9567aa93b46378dae51ad2b1d3ef0e463cfcc0bd8a2a7"
+    },
+    {
+     "name": "models/confidence-20261025-graded/lines.json",
+     "bytes": 201474,
+     "sha256": "01358e62c7786cc51ac7ae1895039663b5b6052a796c9dd1929f16e149c15798"
+    }
+   ],
+   "sha256": "eb55742062c3c7220f8da4e38fffa1bef90ef1200fab5f5418c78201b3ff08c2",
+   "bytes": 2602356596
+  },
+  "nvdoracle-corpus-20261014-gold.zip": {
+   "files": [
+    {
+     "name": "release/corpus-20261014-gold/README.md",
+     "bytes": 3948,
+     "sha256": "3950fad2633c89e44df77f5dd778b1131cd9701d67ba6de589013374dac17fbb"
+    },
+    {
+     "name": "release/corpus-20261014-gold/manifest.json",
+     "bytes": 5030,
+     "sha256": "24e6e3b6f1b7a25422e113e6b4541048ddfd37291effdb28e6773019774d8b78"
+    },
+    {
+     "name": "release/corpus-20261014-gold/pointers.parquet",
+     "bytes": 29731567,
+     "sha256": "ef08e3c7cd0002a45d5d6ccc92ab5fd5422e85794c14649db08833bc3d661164"
+    },
+    {
+     "name": "release/corpus-20261014-gold/text.parquet",
+     "bytes": 151045370,
+     "sha256": "acc9e04bff5cf5906433608fbc37bf986666fb7f39f4761d42fb80adce86d905"
+    },
+    {
+     "name": "release/corpus-20261014-gold/LICENSES/CC-BY-4.0.txt",
+     "bytes": 18656,
+     "sha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94"
+    },
+    {
+     "name": "release/corpus-20261014-gold/LICENSES/CVE-ToU.txt",
+     "bytes": 1157,
+     "sha256": "3379dd8a1c752201c917269eeeda7b943fd57ac014903695afaaf79c3664c6c8"
+    },
+    {
+     "name": "release/corpus-20261014-gold/LICENSES/GPL-2.0.txt",
+     "bytes": 18092,
+     "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+    },
+    {
+     "name": "release/corpus-20261014-gold/LICENSES/Wordfence-Intelligence-Terms.txt",
+     "bytes": 7024,
+     "sha256": "a52a0954e8453ecc4ad3c1402fcb72de8322df8bf07321a4161bbd3148d03ab0"
+    }
+   ],
+   "sha256": "99c69f593debece3a43090a0df2086d95e98aac7ee81841c8be98ee1c2a8edcc",
+   "bytes": 180832244
+  },
+  "nvdoracle-scored-20260926.zip": {
+   "files": [
+    {
+     "name": "scored-20260926/CARD.md",
+     "bytes": 2602,
+     "sha256": "b7365b0340cfe94285af095c29859fbe3725ab70b406967a62b33fb324e0dda3"
+    },
+    {
+     "name": "scored-20260926/manifest.json",
+     "bytes": 1339,
+     "sha256": "1b2b33ce4784c5a757857a5271eb2ae5db918cfaeb9876f45f4e60a41ba6321a"
+    },
+    {
+     "name": "scored-20260926/scored.parquet",
+     "bytes": 31329159,
+     "sha256": "0745ffdc91b8afadf80b9f23ddf0228a815a5e08db2da15f2d4d5a2d141d0aeb"
+    }
+   ],
+   "sha256": "5ee7f25ecd926ee86f45652282c51c0d6a55501e6fa26b09eaf6a84858c2fdaf",
+   "bytes": 31333514
+  }
+ },
+ "script_sha256": "e92bf3920e06f7d6daeceb4f6acd20cea3ed7435dd4233ed2987f351471d247e"
+}

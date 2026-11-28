@@ -1,0 +1,554 @@
+{
+ "script": "analysis/reranker/gold/pm_rerank.py",
+ "script_sha256": "8f7033342d5d5e2c09bcdd27bfcbc1c81d9ef69b6ecadc7ca6320835f49fbc83",
+ "columns": [
+  "p",
+  "logp",
+  "rank",
+  "gap_top",
+  "is_top",
+  "entropy",
+  "ctx_pmax_AV",
+  "ctx_pmax_AC",
+  "ctx_pmax_PR",
+  "ctx_pmax_UI",
+  "ctx_pmax_S",
+  "ctx_pmax_C",
+  "ctx_pmax_I",
+  "ctx_pmax_A",
+  "ctx_top_AV",
+  "ctx_top_AC",
+  "ctx_top_PR",
+  "ctx_top_UI",
+  "ctx_top_S",
+  "ctx_top_C",
+  "ctx_top_I",
+  "ctx_top_A",
+  "cna_has",
+  "cna_eq",
+  "nn_vote",
+  "nn0_eq",
+  "pnn_eq",
+  "product_share",
+  "product_logn",
+  "assigner_share",
+  "assigner_logn",
+  "assigner_cwe_share",
+  "assigner_cwe_logn",
+  "rec_product_share",
+  "rec_product_logn",
+  "rec_product_drift",
+  "rec_assigner_share",
+  "rec_assigner_logn",
+  "rec_assigner_drift",
+  "rec_assigner_cwe_share",
+  "rec_assigner_cwe_logn",
+  "rec_assigner_cwe_drift",
+  "win_assigner_share",
+  "win_assigner_logn",
+  "win_assigner_cwe_share",
+  "win_assigner_cwe_logn",
+  "acc_logn",
+  "acc_rate",
+  "acc_adj",
+  "kern_share",
+  "kern_logn",
+  "desc_len",
+  "nsec",
+  "nn_sim0",
+  "pnn_sim",
+  "pub_year",
+  "cat_src",
+  "cat_cwe",
+  "cat_fam"
+ ],
+ "params": {
+  "n_estimators": 800,
+  "learning_rate": 0.03,
+  "num_leaves": 127,
+  "min_child_samples": 100,
+  "colsample_bytree": 0.8,
+  "subsample": 0.7,
+  "subsample_freq": 1,
+  "reg_lambda": 1.0,
+  "random_state": 20261002,
+  "verbose": -1,
+  "n_jobs": 6,
+  "deterministic": true,
+  "force_col_wise": true
+ },
+ "pmin": 0.05,
+ "rec_year": "2025",
+ "recency_halflife_years": 2.0,
+ "inputs": {
+  "$NVDORACLE_DATA/derived/labels-clean-scrubbed-relabel-20260928.jsonl.gz": "62f2b5da5087854de166c88d4c8584836d2f9be1aa2318002b80bdc76346e093",
+  "$NVDORACLE_DATA/derived/meta-20260926.jsonl.gz": "2b79e1519a2c0bb3b7387103e7334b46c3af911635ae74fddb8adb933e8309aa",
+  "$NVDORACLE_DATA/derived/cna-asof-nvd-20260928.jsonl.gz": "29369dd82d557932b79b130d4f49eeec7f2e0e0568bcc882c597476b3d43271f",
+  "$NVDORACLE_DATA/derived/gold-20261014/split-gold-20261014.json": "e3fe0631accfb3bb1b4ea8a8e246795fe4fcf8cd85985c779746278af0a3d5a6",
+  "<working folder, not published>": "8d6fa5e3688223306bbd7a58e443bbc0971a2b355f1a483708f03813788a3ede",
+  "<working folder, not published>": "1be6c89e1b733bc153c347c0f073425963b0bd17458954e496f5fd656464a7cd",
+  "$NVDORACLE_WORK/runs/gold-20261014-test/final/best_fp32/val_preds.jsonl.gz": "bad267703d95bc830c5a206bd6ef77f4b6f3ecef0b7eebdb10a7b66171df0366",
+  "<working folder, not published>": "270c66550cd61e7e53faee0aeb9e5bbdf1aa88127e72456ef0b64f8cc7f28bcb",
+  "<working folder, not published>": "0b0a0eb4c04c930a7882d73b09f9f1e548562fe0ab6d8f51ac6aedab17e69ba6"
+ },
+ "runs": "$NVDORACLE_WORK/runs/gold-20261014-fold0,$NVDORACLE_WORK/runs/gold-20261014-fold1,$NVDORACLE_WORK/runs/gold-20261014-fold2,$NVDORACLE_WORK/runs/gold-20261014-fold3,$NVDORACLE_WORK/runs/gold-20261014-fold4",
+ "precision": "bf16",
+ "rows": {
+  "train": 1419266,
+  "test": 157191
+ },
+ "oof_2025": {
+  "cves": 23204,
+  "per_metric": {
+   "AV": {
+    "pm_rerank": {
+     "acc": 0.9763,
+     "coverage_at_0.95": 1.0,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.0012
+    },
+    "head": {
+     "acc": 0.9729,
+     "coverage_at_0.95": 1.0,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.0019
+    },
+    "gold_reranker_pick_acc": 0.9745
+   },
+   "AC": {
+    "pm_rerank": {
+     "acc": 0.9814,
+     "coverage_at_0.95": 1.0,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.0012
+    },
+    "head": {
+     "acc": 0.9801,
+     "coverage_at_0.95": 1.0,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.0016
+    },
+    "gold_reranker_pick_acc": 0.9799
+   },
+   "PR": {
+    "pm_rerank": {
+     "acc": 0.9194,
+     "coverage_at_0.95": 0.9262,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.0116
+    },
+    "head": {
+     "acc": 0.8954,
+     "coverage_at_0.95": 0.8501,
+     "coverage_at_0.90": 0.9903,
+     "aurc": 0.0184
+    },
+    "gold_reranker_pick_acc": 0.9147
+   },
+   "UI": {
+    "pm_rerank": {
+     "acc": 0.9788,
+     "coverage_at_0.95": 1.0,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.0013
+    },
+    "head": {
+     "acc": 0.975,
+     "coverage_at_0.95": 1.0,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.0015
+    },
+    "gold_reranker_pick_acc": 0.9767
+   },
+   "S": {
+    "pm_rerank": {
+     "acc": 0.9819,
+     "coverage_at_0.95": 1.0,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.001
+    },
+    "head": {
+     "acc": 0.9803,
+     "coverage_at_0.95": 1.0,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.0014
+    },
+    "gold_reranker_pick_acc": 0.9802
+   },
+   "C": {
+    "pm_rerank": {
+     "acc": 0.9194,
+     "coverage_at_0.95": 0.9271,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.0128
+    },
+    "head": {
+     "acc": 0.9122,
+     "coverage_at_0.95": 0.8956,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.0183
+    },
+    "gold_reranker_pick_acc": 0.9168
+   },
+   "I": {
+    "pm_rerank": {
+     "acc": 0.9234,
+     "coverage_at_0.95": 0.9409,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.011
+    },
+    "head": {
+     "acc": 0.9139,
+     "coverage_at_0.95": 0.9036,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.0166
+    },
+    "gold_reranker_pick_acc": 0.9218
+   },
+   "A": {
+    "pm_rerank": {
+     "acc": 0.9417,
+     "coverage_at_0.95": 0.9856,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.0063
+    },
+    "head": {
+     "acc": 0.9342,
+     "coverage_at_0.95": 0.9626,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.01
+    },
+    "gold_reranker_pick_acc": 0.9382
+   }
+  },
+  "composed": {
+   "pm_composed_confidence": {
+    "acc": 0.7513,
+    "coverage_at_0.95": 0.5285,
+    "coverage_at_0.90": 0.7104,
+    "aurc": 0.069
+   },
+   "gold_reranker_own_confidence": {
+    "acc": 0.7598,
+    "coverage_at_0.95": 0.5243,
+    "coverage_at_0.90": 0.7035,
+    "aurc": 0.0696
+   },
+   "all8_answered_share": 0.8268,
+   "exact_on_all8": 0.8409,
+   "per_metric_lines": {
+    "AV": 0.0075,
+    "AC": 0.2332,
+    "PR": 0.6409,
+    "UI": 0.0308,
+    "S": 0.0237,
+    "C": 0.6834,
+    "I": 0.6454,
+    "A": 0.4529
+   }
+  }
+ },
+ "oof_all": {
+  "cves": 138785,
+  "per_metric": {
+   "AV": {
+    "pm_rerank": {
+     "acc": 0.9508,
+     "coverage_at_0.95": 1.0,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.0052
+    },
+    "head": {
+     "acc": 0.9361,
+     "coverage_at_0.95": 0.9676,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.009
+    },
+    "gold_reranker_pick_acc": 0.9454
+   },
+   "AC": {
+    "pm_rerank": {
+     "acc": 0.9782,
+     "coverage_at_0.95": 1.0,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.0023
+    },
+    "head": {
+     "acc": 0.9766,
+     "coverage_at_0.95": 1.0,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.003
+    },
+    "gold_reranker_pick_acc": 0.9775
+   },
+   "PR": {
+    "pm_rerank": {
+     "acc": 0.8897,
+     "coverage_at_0.95": 0.8275,
+     "coverage_at_0.90": 0.9814,
+     "aurc": 0.0231
+    },
+    "head": {
+     "acc": 0.8719,
+     "coverage_at_0.95": 0.7294,
+     "coverage_at_0.90": 0.924,
+     "aurc": 0.0338
+    },
+    "gold_reranker_pick_acc": 0.8863
+   },
+   "UI": {
+    "pm_rerank": {
+     "acc": 0.9624,
+     "coverage_at_0.95": 1.0,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.0042
+    },
+    "head": {
+     "acc": 0.9563,
+     "coverage_at_0.95": 1.0,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.0057
+    },
+    "gold_reranker_pick_acc": 0.9609
+   },
+   "S": {
+    "pm_rerank": {
+     "acc": 0.9743,
+     "coverage_at_0.95": 1.0,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.0026
+    },
+    "head": {
+     "acc": 0.971,
+     "coverage_at_0.95": 1.0,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.0042
+    },
+    "gold_reranker_pick_acc": 0.9727
+   },
+   "C": {
+    "pm_rerank": {
+     "acc": 0.9075,
+     "coverage_at_0.95": 0.895,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.0157
+    },
+    "head": {
+     "acc": 0.9007,
+     "coverage_at_0.95": 0.8562,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.0206
+    },
+    "gold_reranker_pick_acc": 0.9063
+   },
+   "I": {
+    "pm_rerank": {
+     "acc": 0.9147,
+     "coverage_at_0.95": 0.9173,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.0136
+    },
+    "head": {
+     "acc": 0.9071,
+     "coverage_at_0.95": 0.883,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.0182
+    },
+    "gold_reranker_pick_acc": 0.9128
+   },
+   "A": {
+    "pm_rerank": {
+     "acc": 0.9257,
+     "coverage_at_0.95": 0.9461,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.0109
+    },
+    "head": {
+     "acc": 0.922,
+     "coverage_at_0.95": 0.9275,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.0141
+    },
+    "gold_reranker_pick_acc": 0.9241
+   }
+  },
+  "composed": {
+   "pm_composed_confidence": {
+    "acc": 0.6859,
+    "coverage_at_0.95": 0.3793,
+    "coverage_at_0.90": 0.5594,
+    "aurc": 0.1069
+   },
+   "gold_reranker_own_confidence": {
+    "acc": 0.6992,
+    "coverage_at_0.95": 0.3477,
+    "coverage_at_0.90": 0.5411,
+    "aurc": 0.1088
+   },
+   "all8_answered_share": 0.6953,
+   "exact_on_all8": 0.8282,
+   "per_metric_lines": {
+    "AV": 0.0033,
+    "AC": 0.0352,
+    "PR": 0.7711,
+    "UI": 0.0241,
+    "S": 0.0036,
+    "C": 0.6939,
+    "I": 0.656,
+    "A": 0.6208
+   }
+  }
+ },
+ "test_2026": {
+  "cves": 14833,
+  "per_metric": {
+   "AV": {
+    "pm_rerank": {
+     "acc": 0.9494,
+     "coverage_at_0.95": 0.9993,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.0054
+    },
+    "head": {
+     "acc": 0.951,
+     "coverage_at_0.95": 1.0,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.0059
+    },
+    "gold_reranker_pick_acc": 0.9487
+   },
+   "AC": {
+    "pm_rerank": {
+     "acc": 0.9646,
+     "coverage_at_0.95": 1.0,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.0052
+    },
+    "head": {
+     "acc": 0.9654,
+     "coverage_at_0.95": 1.0,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.0056
+    },
+    "gold_reranker_pick_acc": 0.961
+   },
+   "PR": {
+    "pm_rerank": {
+     "acc": 0.8776,
+     "coverage_at_0.95": 0.7788,
+     "coverage_at_0.90": 0.951,
+     "aurc": 0.0289
+    },
+    "head": {
+     "acc": 0.8772,
+     "coverage_at_0.95": 0.7767,
+     "coverage_at_0.90": 0.9455,
+     "aurc": 0.0303
+    },
+    "gold_reranker_pick_acc": 0.8735
+   },
+   "UI": {
+    "pm_rerank": {
+     "acc": 0.9471,
+     "coverage_at_0.95": 0.9931,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.0077
+    },
+    "head": {
+     "acc": 0.942,
+     "coverage_at_0.95": 0.9824,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.0077
+    },
+    "gold_reranker_pick_acc": 0.9421
+   },
+   "S": {
+    "pm_rerank": {
+     "acc": 0.9529,
+     "coverage_at_0.95": 1.0,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.0066
+    },
+    "head": {
+     "acc": 0.9538,
+     "coverage_at_0.95": 1.0,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.0066
+    },
+    "gold_reranker_pick_acc": 0.9537
+   },
+   "C": {
+    "pm_rerank": {
+     "acc": 0.865,
+     "coverage_at_0.95": 0.7274,
+     "coverage_at_0.90": 0.9169,
+     "aurc": 0.0345
+    },
+    "head": {
+     "acc": 0.8665,
+     "coverage_at_0.95": 0.7313,
+     "coverage_at_0.90": 0.911,
+     "aurc": 0.0353
+    },
+    "gold_reranker_pick_acc": 0.8606
+   },
+   "I": {
+    "pm_rerank": {
+     "acc": 0.8727,
+     "coverage_at_0.95": 0.7488,
+     "coverage_at_0.90": 0.9393,
+     "aurc": 0.0317
+    },
+    "head": {
+     "acc": 0.8753,
+     "coverage_at_0.95": 0.761,
+     "coverage_at_0.90": 0.9405,
+     "aurc": 0.0307
+    },
+    "gold_reranker_pick_acc": 0.8704
+   },
+   "A": {
+    "pm_rerank": {
+     "acc": 0.8987,
+     "coverage_at_0.95": 0.8594,
+     "coverage_at_0.90": 0.9981,
+     "aurc": 0.0198
+    },
+    "head": {
+     "acc": 0.9001,
+     "coverage_at_0.95": 0.859,
+     "coverage_at_0.90": 1.0,
+     "aurc": 0.0196
+    },
+    "gold_reranker_pick_acc": 0.8939
+   }
+  },
+  "composed": {
+   "pm_composed_confidence": {
+    "acc": 0.5828,
+    "coverage_at_0.95": 0.0671,
+    "coverage_at_0.90": 0.2637,
+    "aurc": 0.1963
+   },
+   "gold_reranker_own_confidence": {
+    "acc": 0.5888,
+    "coverage_at_0.95": 0.0798,
+    "coverage_at_0.90": 0.2625,
+    "aurc": 0.1976
+   },
+   "all8_answered_share": 0.4741,
+   "exact_on_all8": 0.7931,
+   "per_metric_lines": {
+    "AV": 0.2706,
+    "AC": 0.2794,
+    "PR": 0.8152,
+    "UI": 0.4596,
+    "S": 0.2418,
+    "C": 0.8479,
+    "I": 0.8455,
+    "A": 0.7742
+   }
+  }
+ },
+ "seconds": 367
+}

@@ -1,0 +1,24 @@
+MATCH  parse-merge line store
+MATCH  closeout parse extra CVEs
+MATCH  closeout parse summary
+MATCH  merge summary
+MATCH  builder skips
+MATCH  cleaned sections
+MATCH  cleaned sections, duplicates
+MATCH  cleaned sections, dropped
+MATCH  cleaner summary
+MATCH  backlog ids
+MATCH  legacy ids
+MATCH  backlog split
+MATCH  legacy split
+MATCH  tiers
+MATCH  tiers summary
+MATCH  tiers, backlog
+MATCH  tiers summary, backlog
+MATCH  tiers, legacy
+MATCH  tiers summary, legacy
+MATCH  outcome per CVE
+MATCH  outcome
+MATCH  outcome vs 1010 per CVE
+MATCH  outcome vs 1010
+PASS: 23/23 items match (0 skipped by --skip); 0 reference files unchecked; 2 candidate-only files -> $NVDORACLE_WORK/repo/results/stage4-20261025/datahost/compare_corpus.json

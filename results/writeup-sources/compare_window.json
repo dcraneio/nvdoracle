@@ -1,0 +1,54 @@
+{
+ "calendar_arb": {
+  "exact": 0.5932717589159306,
+  "answered": 0.2439830108541765,
+  "answered_n": 3619,
+  "accuracy_on_answered": 0.9052224371373307,
+  "coverage_at_0.95": 0.07975460122699386,
+  "coverage_at_0.90": 0.26245533607496796,
+  "vs_calendar_arb": {
+   "gains": 0,
+   "losses": 0,
+   "z": 0.0
+  }
+ },
+ "calendar": {
+  "exact": 0.5888222207240612,
+  "answered": 0.2439830108541765,
+  "answered_n": 3619,
+  "accuracy_on_answered": 0.9052224371373307,
+  "coverage_at_0.95": 0.07975460122699386,
+  "coverage_at_0.90": 0.26245533607496796,
+  "vs_calendar_arb": {
+   "gains": 129,
+   "losses": 195,
+   "z": -3.667
+  }
+ },
+ "recent": {
+  "exact": 0.5915189105373154,
+  "answered": 0.26353401200026966,
+  "answered_n": 3909,
+  "accuracy_on_answered": 0.9040675364543361,
+  "coverage_at_0.95": 0.06775433155801254,
+  "coverage_at_0.90": 0.28369176835434506,
+  "vs_calendar_arb": {
+   "gains": 287,
+   "losses": 313,
+   "z": -1.061
+  }
+ },
+ "recent_arb": {
+  "exact": 0.5942830175959011,
+  "answered": 0.26353401200026966,
+  "answered_n": 3909,
+  "accuracy_on_answered": 0.9040675364543361,
+  "coverage_at_0.95": 0.06775433155801254,
+  "coverage_at_0.90": 0.28369176835434506,
+  "vs_calendar_arb": {
+   "gains": 163,
+   "losses": 148,
+   "z": 0.851
+  }
+ }
+}

@@ -1,0 +1,22 @@
+[package]
+name = "maskrs"
+version = "0.1.0"
+edition = "2021"
+description = "Teacher-view CVSS masker kernel (teacher/masker.py): Python-sre-semantics regex engine, the masker driver and residual pass; 2026-10-25"
+
+[lib]
+name = "maskrs"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = { version = "0.23", features = ["extension-module", "abi3-py38"] }
+serde_json = "1"
+regex = "1"
+aho-corasick = "1"
+memchr = "2"
+stacker = "0.1"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1

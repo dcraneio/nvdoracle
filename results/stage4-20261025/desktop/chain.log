@@ -1,0 +1,23 @@
+# cpu_layout: measured profile: 2026-10-24 desktop, fold-0 expert jobs, pinned 4x6 SMT -12.47% vs unpinned 3x8
+fit layout: RR_PIN=l3 RR_PIN_SMT=1 RR_PIN_SPLIT=2 RR_PROCS=4 RR_JOBS=6 RR_BIG=4x6 RR_SMALL=4x6 OMP_NUM_THREADS=6
+2026-10-25T21:05:14-0400 >> secfacts
+2026-10-25T21:05:23-0400 << secfacts 9 s | stage cache STORED secfacts 459d9f7010d78423 1 files, ran 8.4 s
+2026-10-25T21:05:23-0400 >> table
+2026-10-25T21:06:30-0400 << table 67 s | stage cache STORED table 753ad68ec1526fd1 3 files, ran 66.7 s
+2026-10-25T21:06:30-0400 >> drift
+2026-10-25T21:06:36-0400 << drift 6 s | stage cache STORED drift ad8afbfe9c780495 2 files, ran 4.6 s
+2026-10-25T21:06:36-0400 >> experts
+2026-10-25T21:23:57-0400 << experts 1041 s | stage cache STORED experts c26fbda65cfe8003 6 files, ran 1040.8 s
+2026-10-25T21:23:57-0400 >> kernel
+2026-10-25T21:24:12-0400 << kernel 15 s | stage cache STORED kernel_classes e5777f92d1fb91d4 2 files, ran 14.1 s
+2026-10-25T21:24:12-0400 >> specfeat
+2026-10-25T21:24:20-0400 << specfeat 8 s | stage cache STORED spec_features 324c6af6a0a2e774 2 files, ran 7.6 s
+2026-10-25T21:24:20-0400 >> spec
+2026-10-25T21:25:32-0400 << spec 72 s | stage cache STORED spec d3b45914f1012d7b 3 files, ran 71.3 s
+2026-10-25T21:25:32-0400 >> lines
+2026-10-25T21:25:36-0400 << lines 4 s | stage cache STORED lines 9a5a5d1b6be27447 2 files, ran 4.3 s
+2026-10-25T21:25:36-0400 >> vectors
+2026-10-25T21:25:40-0400 << vectors 4 s | stage cache STORED pick_vectors d14cfc4731423809 2 files, ran 4.1 s
+2026-10-25T21:25:40-0400 >> compose
+2026-10-25T21:25:46-0400 << compose 6 s | stage cache STORED compose_oof e6e93cd65632931c 2 files, ran 5.6 s
+2026-10-25T21:25:46-0400 CHAIN DONE total 1232 s

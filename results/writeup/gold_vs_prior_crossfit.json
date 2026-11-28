@@ -1,0 +1,454 @@
+{
+ "script": "gold_vs_prior_crossfit.py",
+ "v2_heldout": 115581,
+ "gold_heldout": 138785,
+ "common_with_label": 115581,
+ "v2_own_gold_differs_from_labels": 0,
+ "gold_own_gold_differs_from_labels": 0,
+ "all": {
+  "exact": {
+   "v2_pct": 62.31,
+   "gold_pct": 63.72,
+   "diff_points": 1.41,
+   "gold_gains": 6843,
+   "gold_losses": 5215,
+   "net": 1628
+  },
+  "AV": {
+   "v2_pct": 92.25,
+   "gold_pct": 92.87,
+   "diff_points": 0.62,
+   "gold_gains": 2295,
+   "gold_losses": 1580,
+   "net": 715
+  },
+  "AC": {
+   "v2_pct": 97.54,
+   "gold_pct": 97.59,
+   "diff_points": 0.04,
+   "gold_gains": 367,
+   "gold_losses": 316,
+   "net": 51
+  },
+  "PR": {
+   "v2_pct": 85.94,
+   "gold_pct": 86.72,
+   "diff_points": 0.78,
+   "gold_gains": 3484,
+   "gold_losses": 2588,
+   "net": 896
+  },
+  "UI": {
+   "v2_pct": 95.12,
+   "gold_pct": 95.26,
+   "diff_points": 0.14,
+   "gold_gains": 1172,
+   "gold_losses": 1012,
+   "net": 160
+  },
+  "S": {
+   "v2_pct": 96.88,
+   "gold_pct": 96.92,
+   "diff_points": 0.04,
+   "gold_gains": 491,
+   "gold_losses": 441,
+   "net": 50
+  },
+  "C": {
+   "v2_pct": 89.44,
+   "gold_pct": 89.84,
+   "diff_points": 0.4,
+   "gold_gains": 2498,
+   "gold_losses": 2040,
+   "net": 458
+  },
+  "I": {
+   "v2_pct": 90.18,
+   "gold_pct": 90.58,
+   "diff_points": 0.4,
+   "gold_gains": 2489,
+   "gold_losses": 2031,
+   "net": 458
+  },
+  "A": {
+   "v2_pct": 91.7,
+   "gold_pct": 91.95,
+   "diff_points": 0.25,
+   "gold_gains": 1864,
+   "gold_losses": 1575,
+   "net": 289
+  }
+ },
+ "by_v2_fold": {
+  "0": {
+   "exact": {
+    "v2_pct": 63.49,
+    "gold_pct": 64.82,
+    "diff_points": 1.33,
+    "gold_gains": 1401,
+    "gold_losses": 1093,
+    "net": 308
+   },
+   "AV": {
+    "v2_pct": 92.53,
+    "gold_pct": 93.29,
+    "diff_points": 0.75,
+    "gold_gains": 480,
+    "gold_losses": 306,
+    "net": 174
+   },
+   "AC": {
+    "v2_pct": 97.63,
+    "gold_pct": 97.73,
+    "diff_points": 0.1,
+    "gold_gains": 82,
+    "gold_losses": 58,
+    "net": 24
+   },
+   "PR": {
+    "v2_pct": 86.51,
+    "gold_pct": 87.16,
+    "diff_points": 0.64,
+    "gold_gains": 681,
+    "gold_losses": 532,
+    "net": 149
+   },
+   "UI": {
+    "v2_pct": 95.34,
+    "gold_pct": 95.43,
+    "diff_points": 0.09,
+    "gold_gains": 185,
+    "gold_losses": 165,
+    "net": 20
+   },
+   "S": {
+    "v2_pct": 97.47,
+    "gold_pct": 97.4,
+    "diff_points": -0.07,
+    "gold_gains": 88,
+    "gold_losses": 104,
+    "net": -16
+   },
+   "C": {
+    "v2_pct": 89.68,
+    "gold_pct": 90.1,
+    "diff_points": 0.42,
+    "gold_gains": 538,
+    "gold_losses": 441,
+    "net": 97
+   },
+   "I": {
+    "v2_pct": 90.5,
+    "gold_pct": 90.63,
+    "diff_points": 0.13,
+    "gold_gains": 484,
+    "gold_losses": 454,
+    "net": 30
+   },
+   "A": {
+    "v2_pct": 91.79,
+    "gold_pct": 91.97,
+    "diff_points": 0.18,
+    "gold_gains": 365,
+    "gold_losses": 324,
+    "net": 41
+   }
+  },
+  "1": {
+   "exact": {
+    "v2_pct": 62.06,
+    "gold_pct": 63.98,
+    "diff_points": 1.93,
+    "gold_gains": 1441,
+    "gold_losses": 996,
+    "net": 445
+   },
+   "AV": {
+    "v2_pct": 92.01,
+    "gold_pct": 92.83,
+    "diff_points": 0.82,
+    "gold_gains": 525,
+    "gold_losses": 336,
+    "net": 189
+   },
+   "AC": {
+    "v2_pct": 97.62,
+    "gold_pct": 97.6,
+    "diff_points": -0.02,
+    "gold_gains": 64,
+    "gold_losses": 69,
+    "net": -5
+   },
+   "PR": {
+    "v2_pct": 85.57,
+    "gold_pct": 86.53,
+    "diff_points": 0.96,
+    "gold_gains": 749,
+    "gold_losses": 526,
+    "net": 223
+   },
+   "UI": {
+    "v2_pct": 95.15,
+    "gold_pct": 95.35,
+    "diff_points": 0.2,
+    "gold_gains": 249,
+    "gold_losses": 203,
+    "net": 46
+   },
+   "S": {
+    "v2_pct": 96.78,
+    "gold_pct": 96.84,
+    "diff_points": 0.06,
+    "gold_gains": 97,
+    "gold_losses": 84,
+    "net": 13
+   },
+   "C": {
+    "v2_pct": 89.32,
+    "gold_pct": 90.04,
+    "diff_points": 0.72,
+    "gold_gains": 506,
+    "gold_losses": 340,
+    "net": 166
+   },
+   "I": {
+    "v2_pct": 90.34,
+    "gold_pct": 90.97,
+    "diff_points": 0.63,
+    "gold_gains": 530,
+    "gold_losses": 384,
+    "net": 146
+   },
+   "A": {
+    "v2_pct": 91.35,
+    "gold_pct": 91.87,
+    "diff_points": 0.52,
+    "gold_gains": 392,
+    "gold_losses": 271,
+    "net": 121
+   }
+  },
+  "2": {
+   "exact": {
+    "v2_pct": 60.76,
+    "gold_pct": 62.52,
+    "diff_points": 1.76,
+    "gold_gains": 1379,
+    "gold_losses": 972,
+    "net": 407
+   },
+   "AV": {
+    "v2_pct": 92.22,
+    "gold_pct": 92.72,
+    "diff_points": 0.49,
+    "gold_gains": 421,
+    "gold_losses": 307,
+    "net": 114
+   },
+   "AC": {
+    "v2_pct": 97.43,
+    "gold_pct": 97.4,
+    "diff_points": -0.03,
+    "gold_gains": 63,
+    "gold_losses": 71,
+    "net": -8
+   },
+   "PR": {
+    "v2_pct": 85.46,
+    "gold_pct": 86.32,
+    "diff_points": 0.86,
+    "gold_gains": 694,
+    "gold_losses": 496,
+    "net": 198
+   },
+   "UI": {
+    "v2_pct": 95.12,
+    "gold_pct": 95.42,
+    "diff_points": 0.3,
+    "gold_gains": 254,
+    "gold_losses": 184,
+    "net": 70
+   },
+   "S": {
+    "v2_pct": 96.69,
+    "gold_pct": 96.75,
+    "diff_points": 0.06,
+    "gold_gains": 98,
+    "gold_losses": 83,
+    "net": 15
+   },
+   "C": {
+    "v2_pct": 89.36,
+    "gold_pct": 89.44,
+    "diff_points": 0.08,
+    "gold_gains": 483,
+    "gold_losses": 464,
+    "net": 19
+   },
+   "I": {
+    "v2_pct": 89.47,
+    "gold_pct": 89.79,
+    "diff_points": 0.31,
+    "gold_gains": 526,
+    "gold_losses": 454,
+    "net": 72
+   },
+   "A": {
+    "v2_pct": 91.52,
+    "gold_pct": 91.59,
+    "diff_points": 0.06,
+    "gold_gains": 356,
+    "gold_losses": 341,
+    "net": 15
+   }
+  },
+  "3": {
+   "exact": {
+    "v2_pct": 62.86,
+    "gold_pct": 63.48,
+    "diff_points": 0.62,
+    "gold_gains": 1280,
+    "gold_losses": 1137,
+    "net": 143
+   },
+   "AV": {
+    "v2_pct": 92.29,
+    "gold_pct": 92.89,
+    "diff_points": 0.6,
+    "gold_gains": 454,
+    "gold_losses": 315,
+    "net": 139
+   },
+   "AC": {
+    "v2_pct": 97.37,
+    "gold_pct": 97.5,
+    "diff_points": 0.13,
+    "gold_gains": 85,
+    "gold_losses": 55,
+    "net": 30
+   },
+   "PR": {
+    "v2_pct": 86.6,
+    "gold_pct": 87.13,
+    "diff_points": 0.53,
+    "gold_gains": 655,
+    "gold_losses": 532,
+    "net": 123
+   },
+   "UI": {
+    "v2_pct": 94.96,
+    "gold_pct": 94.78,
+    "diff_points": -0.18,
+    "gold_gains": 243,
+    "gold_losses": 284,
+    "net": -41
+   },
+   "S": {
+    "v2_pct": 96.79,
+    "gold_pct": 96.87,
+    "diff_points": 0.08,
+    "gold_gains": 109,
+    "gold_losses": 91,
+    "net": 18
+   },
+   "C": {
+    "v2_pct": 89.5,
+    "gold_pct": 89.65,
+    "diff_points": 0.16,
+    "gold_gains": 453,
+    "gold_losses": 417,
+    "net": 36
+   },
+   "I": {
+    "v2_pct": 90.34,
+    "gold_pct": 90.67,
+    "diff_points": 0.33,
+    "gold_gains": 454,
+    "gold_losses": 378,
+    "net": 76
+   },
+   "A": {
+    "v2_pct": 91.69,
+    "gold_pct": 91.87,
+    "diff_points": 0.18,
+    "gold_gains": 356,
+    "gold_losses": 315,
+    "net": 41
+   }
+  },
+  "4": {
+   "exact": {
+    "v2_pct": 62.37,
+    "gold_pct": 63.78,
+    "diff_points": 1.41,
+    "gold_gains": 1342,
+    "gold_losses": 1017,
+    "net": 325
+   },
+   "AV": {
+    "v2_pct": 92.19,
+    "gold_pct": 92.62,
+    "diff_points": 0.43,
+    "gold_gains": 415,
+    "gold_losses": 316,
+    "net": 99
+   },
+   "AC": {
+    "v2_pct": 97.66,
+    "gold_pct": 97.7,
+    "diff_points": 0.04,
+    "gold_gains": 73,
+    "gold_losses": 63,
+    "net": 10
+   },
+   "PR": {
+    "v2_pct": 85.57,
+    "gold_pct": 86.45,
+    "diff_points": 0.88,
+    "gold_gains": 705,
+    "gold_losses": 502,
+    "net": 203
+   },
+   "UI": {
+    "v2_pct": 95.03,
+    "gold_pct": 95.31,
+    "diff_points": 0.28,
+    "gold_gains": 241,
+    "gold_losses": 176,
+    "net": 65
+   },
+   "S": {
+    "v2_pct": 96.65,
+    "gold_pct": 96.73,
+    "diff_points": 0.09,
+    "gold_gains": 99,
+    "gold_losses": 79,
+    "net": 20
+   },
+   "C": {
+    "v2_pct": 89.36,
+    "gold_pct": 89.96,
+    "diff_points": 0.61,
+    "gold_gains": 518,
+    "gold_losses": 378,
+    "net": 140
+   },
+   "I": {
+    "v2_pct": 90.27,
+    "gold_pct": 90.85,
+    "diff_points": 0.58,
+    "gold_gains": 495,
+    "gold_losses": 361,
+    "net": 134
+   },
+   "A": {
+    "v2_pct": 92.17,
+    "gold_pct": 92.48,
+    "diff_points": 0.31,
+    "gold_gains": 395,
+    "gold_losses": 324,
+    "net": 71
+   }
+  }
+ }
+}

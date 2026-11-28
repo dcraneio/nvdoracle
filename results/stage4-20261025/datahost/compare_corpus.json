@@ -1,0 +1,541 @@
+{
+ "checks": "$NVDORACLE_WORK/repo/tests/compare/corpus.json",
+ "ref": "<working folder, not published>",
+ "cand": "<working folder, not published>",
+ "pass": true,
+ "skipped": [],
+ "map": [
+  "1025_1632=1025_2105",
+  "728043e4=9d49a51d",
+  "1606cfd6=72e00c6a"
+ ],
+ "json_ignore": [
+  "(^|/)seconds$",
+  "_s$",
+  "/phase_s/",
+  "_utc$",
+  "sha256_8$",
+  "/cache_key$",
+  "/kernel$",
+  "/built_by$",
+  "^/masker$",
+  "(^|/)script$",
+  "_sha256$",
+  "/masker_key$",
+  "/blocksplit$"
+ ],
+ "items": [
+  {
+   "name": "parse-merge line store",
+   "path": "parsed-merged",
+   "kind": "table",
+   "match": true,
+   "ref": {
+    "columns": [
+     [
+      "line",
+      "VARCHAR"
+     ],
+     [
+      "row",
+      "BIGINT"
+     ]
+    ],
+    "rows": 447481,
+    "content": "4124031150845660605042260",
+    "ordered": "4128816662742523330423562",
+    "parts": 54
+   },
+   "cand": {
+    "columns": [
+     [
+      "line",
+      "VARCHAR"
+     ],
+     [
+      "row",
+      "BIGINT"
+     ]
+    ],
+    "rows": 447481,
+    "content": "4124031150845660605042260",
+    "ordered": "4128816662742523330423562",
+    "parts": 54
+   },
+   "differs": []
+  },
+  {
+   "name": "closeout parse extra CVEs",
+   "path": "parsed-closeout.jsonl.zst.cve_extra.jsonl",
+   "kind": "lines",
+   "match": true,
+   "sha256": "f4c7a876f52c597acab316b41bfb5036d298e152923c87981ba3ebafa159f232"
+  },
+  {
+   "name": "closeout parse summary",
+   "path": "parsed-closeout.jsonl.zst.summary.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 71,
+   "ignored_keys": [
+    "/script_sha256",
+    "/seconds"
+   ],
+   "differs": [],
+   "n_differs": 0
+  },
+  {
+   "name": "merge summary",
+   "path": "merge_summary.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 7,
+   "ignored_keys": [
+    "/script_sha256"
+   ],
+   "differs": [],
+   "n_differs": 0
+  },
+  {
+   "name": "builder skips",
+   "path": "skips.jsonl.gz",
+   "kind": "lines",
+   "match": true,
+   "sha256": "887a2e456d97050ec824c884a803281ed21043451f432b1d64f099463088fea5"
+  },
+  {
+   "name": "cleaned sections",
+   "path": "sections-clean.jsonl.gz",
+   "kind": "lines",
+   "match": true,
+   "sha256": "c814c655966dd349b65e5017b5a89316508833a576ba598640e93f90e661e172"
+  },
+  {
+   "name": "cleaned sections, duplicates",
+   "path": "sections-clean-dups.jsonl.gz",
+   "kind": "lines",
+   "match": true,
+   "sha256": "ea571dcfd294641a33788df14d205f8d79952a2d03e4f670797293bfa65561e9"
+  },
+  {
+   "name": "cleaned sections, dropped",
+   "path": "sections-clean.dropped.jsonl.gz",
+   "kind": "lines",
+   "match": true,
+   "sha256": "3336ebe9ea0d6b5f29c00a2259610e8205f71c324ef200e46bcedb50d513245e"
+  },
+  {
+   "name": "cleaner summary",
+   "path": "sections-clean.summary.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 68,
+   "ignored_keys": [
+    "/near_duplicates/by_stage/kernel",
+    "/script_sha256",
+    "/seconds"
+   ],
+   "differs": [],
+   "n_differs": 0
+  },
+  {
+   "name": "backlog ids",
+   "path": "backlog-ids.jsonl.gz",
+   "kind": "lines",
+   "match": true,
+   "sha256": "e3cb2a6460e7ec9e1a035df35dc549bde6b024cbb4a6c498a11c76408ecc97ea"
+  },
+  {
+   "name": "legacy ids",
+   "path": "legacy-ids.jsonl.gz",
+   "kind": "lines",
+   "match": true,
+   "sha256": "f92454b7579130328f36c93aa169371953243c837243bb8be0cb191305d93b44"
+  },
+  {
+   "name": "backlog split",
+   "path": "backlog-split.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 1,
+   "ignored_keys": [],
+   "differs": [],
+   "n_differs": 0
+  },
+  {
+   "name": "legacy split",
+   "path": "legacy-split.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 1,
+   "ignored_keys": [],
+   "differs": [],
+   "n_differs": 0
+  },
+  {
+   "name": "tiers",
+   "path": "tiers.parquet",
+   "kind": "table",
+   "match": true,
+   "ref": {
+    "columns": [
+     [
+      "cve",
+      "VARCHAR"
+     ],
+     [
+      "shared_chars",
+      "BIGINT"
+     ],
+     [
+      "specific_chars",
+      "BIGINT"
+     ],
+     [
+      "split",
+      "VARCHAR"
+     ],
+     [
+      "tier",
+      "VARCHAR"
+     ]
+    ],
+    "rows": 154617,
+    "content": "1425775407161300349927036",
+    "ordered": "1427361430785070467320306",
+    "parts": 1
+   },
+   "cand": {
+    "columns": [
+     [
+      "cve",
+      "VARCHAR"
+     ],
+     [
+      "shared_chars",
+      "BIGINT"
+     ],
+     [
+      "specific_chars",
+      "BIGINT"
+     ],
+     [
+      "split",
+      "VARCHAR"
+     ],
+     [
+      "tier",
+      "VARCHAR"
+     ]
+    ],
+    "rows": 154617,
+    "content": "1425775407161300349927036",
+    "ordered": "1427361430785070467320306",
+    "parts": 1
+   },
+   "differs": []
+  },
+  {
+   "name": "tiers summary",
+   "path": "tiers.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 23512,
+   "ignored_keys": [
+    "/script_sha256"
+   ],
+   "differs": [],
+   "n_differs": 0
+  },
+  {
+   "name": "tiers, backlog",
+   "path": "tiers-backlog.parquet",
+   "kind": "table",
+   "match": true,
+   "ref": {
+    "columns": [
+     [
+      "cve",
+      "VARCHAR"
+     ],
+     [
+      "shared_chars",
+      "BIGINT"
+     ],
+     [
+      "specific_chars",
+      "BIGINT"
+     ],
+     [
+      "split",
+      "VARCHAR"
+     ],
+     [
+      "tier",
+      "VARCHAR"
+     ]
+    ],
+    "rows": 108742,
+    "content": "1003038979475342474580153",
+    "ordered": "1003950769189362765276918",
+    "parts": 1
+   },
+   "cand": {
+    "columns": [
+     [
+      "cve",
+      "VARCHAR"
+     ],
+     [
+      "shared_chars",
+      "BIGINT"
+     ],
+     [
+      "specific_chars",
+      "BIGINT"
+     ],
+     [
+      "split",
+      "VARCHAR"
+     ],
+     [
+      "tier",
+      "VARCHAR"
+     ]
+    ],
+    "rows": 108742,
+    "content": "1003038979475342474580153",
+    "ordered": "1003950769189362765276918",
+    "parts": 1
+   },
+   "differs": []
+  },
+  {
+   "name": "tiers summary, backlog",
+   "path": "tiers-backlog.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 33,
+   "ignored_keys": [
+    "/script_sha256"
+   ],
+   "differs": [],
+   "n_differs": 0
+  },
+  {
+   "name": "tiers, legacy",
+   "path": "tiers-legacy.parquet",
+   "kind": "table",
+   "match": true,
+   "ref": {
+    "columns": [
+     [
+      "cve",
+      "VARCHAR"
+     ],
+     [
+      "shared_chars",
+      "BIGINT"
+     ],
+     [
+      "specific_chars",
+      "BIGINT"
+     ],
+     [
+      "split",
+      "VARCHAR"
+     ],
+     [
+      "tier",
+      "VARCHAR"
+     ]
+    ],
+    "rows": 116614,
+    "content": "1077156385203817947745904",
+    "ordered": "1075231136836723618354744",
+    "parts": 1
+   },
+   "cand": {
+    "columns": [
+     [
+      "cve",
+      "VARCHAR"
+     ],
+     [
+      "shared_chars",
+      "BIGINT"
+     ],
+     [
+      "specific_chars",
+      "BIGINT"
+     ],
+     [
+      "split",
+      "VARCHAR"
+     ],
+     [
+      "tier",
+      "VARCHAR"
+     ]
+    ],
+    "rows": 116614,
+    "content": "1077156385203817947745904",
+    "ordered": "1075231136836723618354744",
+    "parts": 1
+   },
+   "differs": []
+  },
+  {
+   "name": "tiers summary, legacy",
+   "path": "tiers-legacy.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 33,
+   "ignored_keys": [
+    "/script_sha256"
+   ],
+   "differs": [],
+   "n_differs": 0
+  },
+  {
+   "name": "outcome per CVE",
+   "path": "outcome.json.cves.parquet",
+   "kind": "table",
+   "match": true,
+   "ref": {
+    "columns": [
+     [
+      "cve",
+      "VARCHAR"
+     ],
+     [
+      "fetch_limited",
+      "BOOLEAN"
+     ],
+     [
+      "new_tier",
+      "VARCHAR"
+     ],
+     [
+      "old_tier",
+      "VARCHAR"
+     ]
+    ],
+    "rows": 154617,
+    "content": "1423976378383744835017984",
+    "ordered": "1426008380806902675384723",
+    "parts": 1
+   },
+   "cand": {
+    "columns": [
+     [
+      "cve",
+      "VARCHAR"
+     ],
+     [
+      "fetch_limited",
+      "BOOLEAN"
+     ],
+     [
+      "new_tier",
+      "VARCHAR"
+     ],
+     [
+      "old_tier",
+      "VARCHAR"
+     ]
+    ],
+    "rows": 154617,
+    "content": "1423976378383744835017984",
+    "ordered": "1426008380806902675384723",
+    "parts": 1
+   },
+   "differs": []
+  },
+  {
+   "name": "outcome",
+   "path": "outcome.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 49,
+   "ignored_keys": [
+    "/script_sha256"
+   ],
+   "differs": [],
+   "n_differs": 0
+  },
+  {
+   "name": "outcome vs 1010 per CVE",
+   "path": "outcome-vs-1010.json.cves.parquet",
+   "kind": "table",
+   "match": true,
+   "ref": {
+    "columns": [
+     [
+      "cve",
+      "VARCHAR"
+     ],
+     [
+      "fetch_limited",
+      "BOOLEAN"
+     ],
+     [
+      "new_tier",
+      "VARCHAR"
+     ],
+     [
+      "old_tier",
+      "VARCHAR"
+     ]
+    ],
+    "rows": 154617,
+    "content": "1423102766390222884412312",
+    "ordered": "1425918025230866064806719",
+    "parts": 1
+   },
+   "cand": {
+    "columns": [
+     [
+      "cve",
+      "VARCHAR"
+     ],
+     [
+      "fetch_limited",
+      "BOOLEAN"
+     ],
+     [
+      "new_tier",
+      "VARCHAR"
+     ],
+     [
+      "old_tier",
+      "VARCHAR"
+     ]
+    ],
+    "rows": 154617,
+    "content": "1423102766390222884412312",
+    "ordered": "1425918025230866064806719",
+    "parts": 1
+   },
+   "differs": []
+  },
+  {
+   "name": "outcome vs 1010",
+   "path": "outcome-vs-1010.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 49,
+   "ignored_keys": [
+    "/script_sha256"
+   ],
+   "differs": [],
+   "n_differs": 0
+  }
+ ],
+ "unchecked_ref_files": [],
+ "candidate_only_files": [
+  "sections.summary.json",
+  "stage_times.txt"
+ ],
+ "tool_sha8": "4ce9aa67"
+}

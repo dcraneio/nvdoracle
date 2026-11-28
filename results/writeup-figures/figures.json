@@ -1,0 +1,578 @@
+{
+ "figures": {
+  "fig_cartography": {
+   "bins": 60,
+   "cves": 138785,
+   "regions": {
+    "ambiguous": {
+     "locked_answered": 0.1775,
+     "oof_pick_right": 0.3614
+    },
+    "easy": {
+     "locked_answered": 0.683,
+     "oof_pick_right": 0.9882
+    },
+    "hard": {
+     "locked_answered": 0.072,
+     "oof_pick_right": 0.1652
+    },
+    "middle": {
+     "locked_answered": 0.2364,
+     "oof_pick_right": 0.7987
+    }
+   },
+   "source_sha256": "83985be4812d806a5268eaabfb2ad166851396bfd7941e8db22731844bc406e3",
+   "terciles": {
+    "conf": [
+     0.02767,
+     1.22589
+    ],
+    "var": [
+     0.27443,
+     0.70582
+    ]
+   },
+   "x_range": [
+    -6.0,
+    2.0
+   ],
+   "y_range": [
+    0.0,
+    2.5
+   ]
+  },
+  "fig_confidence_per_metric": {
+   "2025-scored, lines set on CVEs scored through 2024": {
+    "accuracy_on_answered_pct": {
+     "A": 96.0,
+     "AC": 98.18,
+     "AV": 98.02,
+     "C": 95.06,
+     "I": 95.3,
+     "PR": 97.18,
+     "S": 98.25,
+     "UI": 98.16,
+     "whole": 95.14
+    },
+    "answered_pct": {
+     "A": 95.41,
+     "AC": 99.9,
+     "AV": 99.25,
+     "C": 90.4,
+     "I": 91.51,
+     "PR": 81.95,
+     "S": 99.88,
+     "UI": 99.28,
+     "whole": 50.72
+    }
+   },
+   "2026 test, lines set on training CVEs": {
+    "accuracy_on_answered_pct": {
+     "A": 93.84,
+     "AC": 96.55,
+     "AV": 95.31,
+     "C": 92.91,
+     "I": 92.47,
+     "PR": 94.94,
+     "S": 95.47,
+     "UI": 95.24,
+     "whole": 90.95
+    },
+    "answered_pct": {
+     "A": 89.68,
+     "AC": 99.78,
+     "AV": 99.43,
+     "C": 81.63,
+     "I": 84.82,
+     "PR": 77.6,
+     "S": 99.9,
+     "UI": 98.25,
+     "whole": 26.58
+    }
+   },
+   "Training, in sample (lines set here)": {
+    "accuracy_on_answered_pct": {
+     "A": 95.49,
+     "AC": 97.95,
+     "AV": 96.36,
+     "C": 95.2,
+     "I": 95.21,
+     "PR": 95.68,
+     "S": 97.66,
+     "UI": 96.77,
+     "whole": 95.06
+    },
+    "answered_pct": {
+     "A": 92.83,
+     "AC": 99.76,
+     "AV": 97.07,
+     "C": 88.02,
+     "I": 90.56,
+     "PR": 78.54,
+     "S": 99.49,
+     "UI": 98.47,
+     "whole": 37.25
+    }
+   }
+  },
+  "fig_corpus_tiers": {
+   "tiers": {
+    "no_reference_text": {
+     "2026-10-08 parse fixes, API pulls": 20190.0,
+     "2026-10-10 refetch + closeout": 11081.0,
+     "2026-10-13 + Exploit-DB slice": 7070.0,
+     "2026-10-13 final rebuild": 7175.0
+    },
+    "shared_only": {
+     "2026-10-08 parse fixes, API pulls": 8410.0,
+     "2026-10-10 refetch + closeout": 9235.0,
+     "2026-10-13 + Exploit-DB slice": 9560.0,
+     "2026-10-13 final rebuild": 9624.0
+    },
+    "substantial": {
+     "2026-10-08 parse fixes, API pulls": 114422.0,
+     "2026-10-10 refetch + closeout": 121291.0,
+     "2026-10-13 + Exploit-DB slice": 124675.0,
+     "2026-10-13 final rebuild": 124422.0
+    },
+    "thin_specific": {
+     "2026-10-08 parse fixes, API pulls": 11595.0,
+     "2026-10-10 refetch + closeout": 13010.0,
+     "2026-10-13 + Exploit-DB slice": 13312.0,
+     "2026-10-13 final rebuild": 13396.0
+    }
+   },
+   "total": 154617
+  },
+  "fig_era_shift": {
+   "answered_by_month_2026": {
+    "2026-01": 36.63,
+    "2026-02": 29.54,
+    "2026-03": 21.55,
+    "2026-04": 19.88,
+    "2026-05": 27.639999999999997,
+    "2026-06": 23.32,
+    "2026-07": 20.73,
+    "2026-08": 16.259999999999998,
+    "2026-09": 14.81
+   },
+   "cna_whole_vector_kept": {
+    "2024": 28.64,
+    "2025": 15.040000000000001,
+    "2026": 6.529999999999999
+   },
+   "cves_by_month": {
+    "2026-01": 1832,
+    "2026-02": 2241,
+    "2026-03": 2487,
+    "2026-04": 1947,
+    "2026-05": 1610,
+    "2026-06": 1505,
+    "2026-07": 1317,
+    "2026-08": 892,
+    "2026-09": 999
+   },
+   "nvd_self_agreement_ge05": {
+    "2024": 75.44,
+    "2025": 74.48,
+    "2026": 66.52
+   },
+   "pick_exact_by_month_2026": {
+    "2026-01": 63.75999999999999,
+    "2026-02": 61.94,
+    "2026-03": 58.379999999999995,
+    "2026-04": 54.03,
+    "2026-05": 65.22,
+    "2026-06": 56.35,
+    "2026-07": 58.540000000000006,
+    "2026-08": 56.84,
+    "2026-09": 49.75
+   },
+   "rows_by_quarter": {
+    "2020-Q1": 36,
+    "2020-Q2": 23,
+    "2020-Q3": 19,
+    "2020-Q4": 32,
+    "2021-Q1": 49,
+    "2021-Q2": 78,
+    "2021-Q3": 87,
+    "2021-Q4": 137,
+    "2022-Q1": 131,
+    "2022-Q2": 223,
+    "2022-Q3": 270,
+    "2022-Q4": 195,
+    "2023-Q1": 263,
+    "2023-Q2": 375,
+    "2023-Q3": 461,
+    "2023-Q4": 649,
+    "2024-Q1": 542,
+    "2024-Q2": 45,
+    "2024-Q3": 402,
+    "2024-Q4": 256,
+    "2025-Q1": 568,
+    "2025-Q2": 201,
+    "2025-Q3": 382,
+    "2025-Q4": 515,
+    "2026-Q1": 755,
+    "2026-Q2": 826,
+    "2026-Q3": 736,
+    "2026-Q4": 312
+   },
+   "worst_case_by_quarter": {
+    "2020-Q1": 61.1,
+    "2020-Q2": 47.8,
+    "2020-Q3": 52.6,
+    "2020-Q4": 78.1,
+    "2021-Q1": 63.3,
+    "2021-Q2": 52.6,
+    "2021-Q3": 48.3,
+    "2021-Q4": 58.4,
+    "2022-Q1": 64.9,
+    "2022-Q2": 57.8,
+    "2022-Q3": 67.4,
+    "2022-Q4": 70.3,
+    "2023-Q1": 61.2,
+    "2023-Q2": 58.1,
+    "2023-Q3": 62.0,
+    "2023-Q4": 58.4,
+    "2024-Q1": 62.9,
+    "2024-Q2": 75.6,
+    "2024-Q3": 55.7,
+    "2024-Q4": 52.7,
+    "2025-Q1": 62.9,
+    "2025-Q2": 69.7,
+    "2025-Q3": 72.0,
+    "2025-Q4": 50.9,
+    "2026-Q1": 58.7,
+    "2026-Q2": 70.0,
+    "2026-Q3": 73.9,
+    "2026-Q4": 75.0
+   }
+  },
+  "fig_nvd_self_agreement": {
+   "exact_vs_threshold": {
+    ">=0.50": 68.58999999999999,
+    ">=0.60": 76.14999999999999,
+    ">=0.70": 80.87,
+    ">=0.80": 83.8,
+    ">=0.90": 89.53999999999999,
+    ">=0.95": 90.93
+   },
+   "identical_text_pct": 80.72,
+   "pairs": {
+    ">=0.50": 1553745,
+    ">=0.60": 690608,
+    ">=0.70": 254675,
+    ">=0.80": 68887,
+    ">=0.90": 16075,
+    ">=0.95": 6043
+   },
+   "per_metric_ge05": {
+    "A": 90.96,
+    "AC": 99.14,
+    "AV": 94.1,
+    "C": 94.41000000000001,
+    "I": 90.77,
+    "PR": 83.07,
+    "S": 98.75,
+    "UI": 96.83
+   },
+   "per_metric_ge07": {
+    "A": 95.28999999999999,
+    "AC": 99.5,
+    "AV": 95.19999999999999,
+    "C": 93.74,
+    "I": 95.53,
+    "PR": 93.55,
+    "S": 99.45,
+    "UI": 98.26
+   },
+   "upper_bound_pct": 94.87
+  },
+  "fig_per_metric_accuracy": {
+   "2025-scored CVEs (23,204)": {
+    "encoder": {
+     "A": 93.42,
+     "AC": 98.00999999999999,
+     "AV": 97.28999999999999,
+     "C": 91.22,
+     "I": 91.39,
+     "PR": 89.53999999999999,
+     "S": 98.03,
+     "UI": 97.5
+    },
+    "served": {
+     "A": 94.2338,
+     "AC": 98.1253,
+     "AV": 97.647,
+     "C": 91.9798,
+     "I": 92.5832,
+     "PR": 91.9367,
+     "S": 98.2072,
+     "UI": 97.9271
+    }
+   },
+   "2026 test (14,833)": {
+    "encoder": {
+     "A": 90.01,
+     "AC": 96.54,
+     "AV": 95.1,
+     "C": 86.65,
+     "I": 87.53,
+     "PR": 87.72,
+     "S": 95.38,
+     "UI": 94.19999999999999
+    },
+    "served": {
+     "A": 90.1706,
+     "AC": 96.5078,
+     "AV": 95.1594,
+     "C": 86.9952,
+     "I": 87.4941,
+     "PR": 87.5346,
+     "S": 95.4291,
+     "UI": 94.6875
+    }
+   },
+   "Training CVEs, out of fold (138,785)": {
+    "encoder": {
+     "A": 92.2,
+     "AC": 97.66,
+     "AV": 93.61,
+     "C": 90.07,
+     "I": 90.71000000000001,
+     "PR": 87.19,
+     "S": 97.1,
+     "UI": 95.63000000000001
+    },
+    "served": {
+     "A": 92.7874,
+     "AC": 97.8614,
+     "AV": 95.1227,
+     "C": 90.976,
+     "I": 91.7124,
+     "PR": 89.1213,
+     "S": 97.4507,
+     "UI": 96.3296
+    }
+   }
+  },
+  "fig_pipeline": {
+   "note": "diagram; no plotted data"
+  },
+  "fig_reader_test": {
+   "always_silent_pct": 40.136054421768705,
+   "readers": [
+    {
+     "accuracy_pct": 32.99,
+     "api": false,
+     "reader": "Qwen3-30B-A3B",
+     "silent_when_key_states": 4,
+     "stated_when_key_silent": 115
+    },
+    {
+     "accuracy_pct": 33.33,
+     "api": false,
+     "reader": "Granite 4 32B-A9B",
+     "silent_when_key_states": 25,
+     "stated_when_key_silent": 98
+    },
+    {
+     "accuracy_pct": 37.76,
+     "api": false,
+     "reader": "gpt-oss-20b, low reasoning",
+     "silent_when_key_states": 29,
+     "stated_when_key_silent": 91
+    },
+    {
+     "accuracy_pct": 41.160000000000004,
+     "api": false,
+     "reader": "Devstral-Small-2 24B",
+     "silent_when_key_states": 7,
+     "stated_when_key_silent": 93
+    },
+    {
+     "accuracy_pct": 45.92,
+     "api": false,
+     "reader": "Nemotron 3.5 Lightning 30B-A3B",
+     "silent_when_key_states": 90,
+     "stated_when_key_silent": 10
+    },
+    {
+     "accuracy_pct": 50.68,
+     "api": false,
+     "reader": "gpt-oss-120b, low reasoning",
+     "silent_when_key_states": 32,
+     "stated_when_key_silent": 58
+    },
+    {
+     "accuracy_pct": 73.47,
+     "api": true,
+     "reader": "Claude Haiku 5.5",
+     "silent_when_key_states": 41,
+     "stated_when_key_silent": 21
+    },
+    {
+     "accuracy_pct": 80.61,
+     "api": true,
+     "reader": "Claude Opus 5.5",
+     "silent_when_key_states": 34,
+     "stated_when_key_silent": 5
+    }
+   ]
+  },
+  "fig_unscored": {
+   "cves": {
+    "2010-2015": 33291,
+    "2016": 5682,
+    "2017": 12963,
+    "2018": 14759,
+    "2019": 8267,
+    "2020": 229,
+    "2021": 1092,
+    "2022": 1616,
+    "2023": 2042,
+    "2024": 16664,
+    "2025": 31390,
+    "2026": 57933,
+    "<2010": 39428
+   },
+   "groups": [
+    "<2010",
+    "2010-2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "hard_four_answered_pct": {
+    "A": [
+     91.98,
+     92.8,
+     93.37,
+     91.93,
+     90.52,
+     90.15,
+     95.63,
+     98.44,
+     99.44,
+     99.46,
+     95.64,
+     95.15,
+     93.89
+    ],
+    "C": [
+     89.97,
+     89.6,
+     89.21,
+     88.36,
+     87.45,
+     84.83,
+     93.45,
+     97.71,
+     99.26,
+     98.97,
+     93.78,
+     92.59,
+     86.89
+    ],
+    "I": [
+     92.85,
+     93.93,
+     92.96,
+     91.46,
+     89.5,
+     88.79,
+     94.76,
+     98.53,
+     99.57,
+     99.8,
+     94.53,
+     93.83,
+     89.81
+    ],
+    "PR": [
+     94.06,
+     89.23,
+     88.84,
+     83.42,
+     78.15,
+     76.65,
+     97.38,
+     96.52,
+     87.93,
+     87.12,
+     83.43,
+     84.19,
+     86.1
+    ]
+   },
+   "mean_p_exact_pct": {
+    "2010-2015": 70.99,
+    "2016": 62.5,
+    "2017": 65.58,
+    "2018": 64.96,
+    "2019": 65.7,
+    "2020": 90.43,
+    "2021": 90.61,
+    "2022": 85.24,
+    "2023": 85.45,
+    "2024": 74.55,
+    "2025": 74.81,
+    "2026": 70.57,
+    "<2010": 77.47
+   },
+   "whole_answered_pct": {
+    "2010-2015": 29.6,
+    "2016": 24.69,
+    "2017": 21.1,
+    "2018": 22.81,
+    "2019": 26.64,
+    "2020": 82.1,
+    "2021": 81.32,
+    "2022": 68.63,
+    "2023": 70.47,
+    "2024": 47.97,
+    "2025": 50.12,
+    "2026": 40.85,
+    "<2010": 36.2
+   }
+  }
+ },
+ "inputs": {
+  "results/ceiling-20260926/references.json": "6e2c3f2327ef191d0c4d5dd7de5de5c357f252b3c2703f592b5e4275fd18dc86",
+  "results/ceiling-20260926/similarity.json": "5b3478f7e94f8dc896b666cf3aab054a6fd0f98b33477833d4f2d3db21cc4e46",
+  "results/recency-20261025/conf_base.json": "d52343daaef87175bc8716861cc0f8c41fa7f81d412e033d75b0d83a433fa7d5",
+  "results/unscored-20261026/report.json": "d0658b80582e396789508889b0051a638fe0e3d4a232708264ffbfeabcfc457d",
+  "results/writeup-figures/inputs/cartography_gold.json": "026f8525026813aa8bbf297810cce5867bc0a62cda90a59b7afa72047b118344",
+  "results/writeup-figures/inputs/cartography_hist.json": "6621346f04bc41bdff67c503e9f213d198b9df67329a171105b45988acb9a875",
+  "results/writeup-figures/inputs/closeout_outcome.log": "3240f3d8191a8a4963449cf6aa938b5cdc70171b4a6b4356b12389e10c5d60f7",
+  "results/writeup-figures/inputs/conf_oof.json": "ae7a8b68c505dc7fe404faf7abbd32a8bcee75fdd011d6a8569f086cce555a67",
+  "results/writeup-figures/inputs/consolidation_outcome.log": "806aab75636dca443cdeb4adca3430492eb0cdb9b04892f9d5720a82dc089cf4",
+  "results/writeup-figures/inputs/cvmap_worstcase.json": "e5b0d83e68768ea56e5abc5ec2ad95690ed264f8d08f906ae5a38237fcb19a4e",
+  "results/writeup-figures/inputs/reader_scores/devstral-small-2-24b-awq-full.json": "43861195da92607bdd2c37551fc62a3f9e6e31dcc24c652bbb1ca479ecddd0d3",
+  "results/writeup-figures/inputs/reader_scores/gpt-oss-120b-low-full.json": "389c79836df50741e45aab6971cc167adbd33b9d6125f96ffbbcc8572b05ff11",
+  "results/writeup-figures/inputs/reader_scores/gpt-oss-20b-low-full.json": "913469f7be39166d56ea5b207f6179870cab992dfcc722456cf3d5b352178058",
+  "results/writeup-figures/inputs/reader_scores/granite4-32b-a9b-h-full.json": "b9aa6909ccbe2eaf7b499d47d4bcddd0ef05faf92548a21e5c1cf76e3ba3364d",
+  "results/writeup-figures/inputs/reader_scores/haiku-5-5.json": "b325d24f8450ae1db6707b7d6a2d0cbe106322933780a497fd9b14797c697a17",
+  "results/writeup-figures/inputs/reader_scores/nemotron-lightning-30b-a3b-q4_0-maxtok16384-full.json": "2a869731beb227a32ab90bcd3d2836d5048cb6dffa88b0084abb86ee37a502bd",
+  "results/writeup-figures/inputs/reader_scores/opus-5-5.json": "399efed811cb9ff571a75ecf57a259922609c40a9339bb937fa0d81a6c489798",
+  "results/writeup-figures/inputs/reader_scores/qwen3-30b-a3b-w4a16-full.json": "179b6b55494c10634e5046a1c611d4b77ac2ddf3f606bedfc01d57b8dc967561",
+  "results/writeup-figures/inputs/tiers_exploitdb.log": "23f14c353a43305a0e6c8cb4c5f81b4763aa3d82bdae814b9d126cf8ff49393b",
+  "results/writeup-figures/inputs/tiers_wayback.log": "a70957d3d2509b8588297d63ba0ea4b2cf85320e14534c29656e60aa7fa486bf",
+  "results/writeup/era_check.json": "90c0070b87b97c81f24a013f4437cf61c967cd4813bc495c8ac5b196664e3240",
+  "results/writeup/per_metric_curves.json": "45e42ec3dbc5e358aef2082275554745081792b4d380590375c432be2fbb6f77",
+  "results/writeup/ranklabel2026_compare.json": "8085e213498c8b0bedfe5bbc6469f00e6ce1ca1eca6b2a3498d9e900c68d5870",
+  "results/writeup/ranklabel_compare.json": "9d6e79e706e7027c2b829095e8f994024a2f61eefb7bf9a2f84eccd88a8c86e9",
+  "results/writeup/shift_analysis.json": "590f5d02d1b98747e95e016c9688fb8a26422e5d8ed21a364bc9b02fe531f3de"
+ },
+ "script_sha256": "13c568a08b6ce8e8f9ed5467af537294a8c62b6fd75fdf85a0ab427707495918",
+ "seconds": 2.84
+}

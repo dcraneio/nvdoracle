@@ -1,0 +1,102 @@
+{
+ "script_sha256": "4cf7c2bf6a1b278467bb1e0b0ffc46495dec0341eb6ebce827e61f38e7b57972",
+ "inputs": [
+  "conflict_audit_units.jsonl.gz",
+  "<working folder, not published>"
+ ],
+ "by_class": {
+  "undecidable": {
+   "units": 4994,
+   "with_refs_either_cve": 4841,
+   "with_refs_both": 4772,
+   "addressed_in_refs": 2107,
+   "addressed_share": 0.4219
+  },
+  "all": {
+   "units": 7695,
+   "with_refs_either_cve": 7427,
+   "with_refs_both": 7262,
+   "addressed_in_refs": 4268,
+   "addressed_share": 0.5546
+  },
+  "stated": {
+   "units": 2187,
+   "with_refs_either_cve": 2085,
+   "with_refs_both": 2030,
+   "addressed_in_refs": 1802,
+   "addressed_share": 0.824
+  },
+  "era_drift": {
+   "units": 309,
+   "with_refs_either_cve": 298,
+   "with_refs_both": 259,
+   "addressed_in_refs": 194,
+   "addressed_share": 0.6278
+  },
+  "first_rule": {
+   "units": 205,
+   "with_refs_either_cve": 203,
+   "with_refs_both": 201,
+   "addressed_in_refs": 165,
+   "addressed_share": 0.8049
+  }
+ },
+ "undecidable_by_metric": {
+  "AV": {
+   "units": 461,
+   "with_refs_either_cve": 451,
+   "with_refs_both": 441,
+   "addressed_in_refs": 189,
+   "addressed_share": 0.41
+  },
+  "AC": {
+   "units": 375,
+   "with_refs_either_cve": 362,
+   "with_refs_both": 357,
+   "addressed_in_refs": 67,
+   "addressed_share": 0.1787
+  },
+  "PR": {
+   "units": 1084,
+   "with_refs_either_cve": 1015,
+   "with_refs_both": 995,
+   "addressed_in_refs": 514,
+   "addressed_share": 0.4742
+  },
+  "UI": {
+   "units": 560,
+   "with_refs_either_cve": 553,
+   "with_refs_both": 550,
+   "addressed_in_refs": 214,
+   "addressed_share": 0.3821
+  },
+  "S": {
+   "units": 246,
+   "with_refs_either_cve": 243,
+   "with_refs_both": 234,
+   "addressed_in_refs": 96,
+   "addressed_share": 0.3902
+  },
+  "C": {
+   "units": 766,
+   "with_refs_either_cve": 749,
+   "with_refs_both": 742,
+   "addressed_in_refs": 406,
+   "addressed_share": 0.53
+  },
+  "I": {
+   "units": 811,
+   "with_refs_either_cve": 795,
+   "with_refs_both": 787,
+   "addressed_in_refs": 287,
+   "addressed_share": 0.3539
+  },
+  "A": {
+   "units": 691,
+   "with_refs_either_cve": 673,
+   "with_refs_both": 666,
+   "addressed_in_refs": 334,
+   "addressed_share": 0.4834
+  }
+ }
+}

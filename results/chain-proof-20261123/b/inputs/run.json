@@ -1,0 +1,38 @@
+{
+ "command": {
+  "stage": "prepare",
+  "pull": "$NVDORACLE_DATA/nvd/nvd-cves-20260926"
+ },
+ "start_utc": "2026-11-23T14:34:02Z",
+ "settings": {
+  "RR_PIN": "l3",
+  "RR_PIN_SMT": "1",
+  "RR_PIN_SPLIT": "2",
+  "RR_PROCS": "4",
+  "RR_JOBS": "6",
+  "RR_BIG": "4x6",
+  "RR_SMALL": "4x6",
+  "OMP_NUM_THREADS": "6"
+ },
+ "machine": {
+  "cpus": 24,
+  "physical_cores": 12,
+  "cpu_model": "AMD Ryzen 9 5900X 12-Core Processor",
+  "mem_available_gb": 61.5,
+  "layout": "pinned: 4 workers x 6 threads"
+ },
+ "python": "3.12.3",
+ "steps": [
+  {
+   "name": "build",
+   "seconds": 8.0,
+   "exit": 0
+  },
+  {
+   "name": "meta",
+   "seconds": 17.8,
+   "exit": 0
+  }
+ ],
+ "end_utc": "2026-11-23T14:34:28Z"
+}

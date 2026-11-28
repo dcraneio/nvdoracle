@@ -1,0 +1,48 @@
+{"rows": 1079072, "rows_parsed_in_full": 370817, "cves_with_product": 234127, "cves_with_sections": 338497, "kernel_cves": 17839, "wordfence_cves": 37783, "seconds": 8.5}
+stage cache STORED secfacts 67280244019bcb4a 1 files, ran 8.6 s
+3 s scoring 14833 cves
+18 s rows (143936, 170)
+{
+ "script_sha256": "7d8f90a5c90b706c6f1207b6aeca7b4131678630ec984ef3d1291cfe299a1c6e",
+ "model_dir": "<working folder, not published>",
+ "fit": "2026-10-25T15:22:45.364816Z",
+ "window": "recent",
+ "preds": "$NVDORACLE_WORK/runs/gold-20261014-test/final/best_fp32/val_preds.jsonl.gz",
+ "preds_sha256": "bad267703d95bc830c5a206bd6ef77f4b6f3ecef0b7eebdb10a7b66171df0366",
+ "cves": 14833,
+ "answered": 0.2636,
+ "labeled": 14833,
+ "pick_exact": 0.5906,
+ "accuracy_on_answered": 0.9041,
+ "seconds": 21
+}
+stage cache STORED gold_score ff3c6cab8147e982 2 files, ran 21.9 s
+11 s neighbours 14833
+12 s rows (157191, 59)
+16 s scored 14833
+stage cache STORED pm_score 90f6d28621cf2066 3 files, ran 16.3 s
+{
+ "script_sha256": "71ddf6476eaf1951e3b37ed8d5f095398b3c7e75b5ed17b739f9fdc6df2111c2",
+ "gold_score": "<working folder, not published>",
+ "pm_score": "<working folder, not published>",
+ "X": 0.7,
+ "cves": 14833,
+ "vectors_changed": 454,
+ "metrics_changed": {
+  "A": 59,
+  "UI": 74,
+  "I": 52,
+  "C": 51,
+  "AV": 59,
+  "AC": 71,
+  "PR": 62,
+  "S": 38
+ },
+ "answered": 0.26360142924560104,
+ "labeled": 14833,
+ "exact": 0.5952942762758714,
+ "exact_gold_pick": 0.5906424863480079,
+ "accuracy_on_answered": 0.9040920716112532
+}
+stage cache STORED arb 13de34cdf7afcd12 2 files, ran 0.6 s
+wrote <working folder, not published>

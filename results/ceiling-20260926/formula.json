@@ -1,0 +1,14 @@
+{
+ "generated_utc": "2026-09-26T16:00:50Z",
+ "script_sha256": "0308b21363a45c1614aae50ebbff7c691512cd063e1865bf16f0d7e32e7ba351",
+ "cvss31_sha256": "6b1ca79c0cda393b26a281c642bd4b1de61ac06e1def56159705286bc416ba94",
+ "input": "data/derived/labels-20260926.jsonl.gz",
+ "input_sha256": "c4b0d5db1367e87e7e618b4899125a021fbe408459f381228be4b3dcc0eaa591",
+ "labeled": 154617,
+ "score_mismatch": 0,
+ "severity_band_mismatch_vs_nvd_score": 0,
+ "vector_prefix": {
+  "CVSS:3.1": 154617
+ },
+ "examples": []
+}

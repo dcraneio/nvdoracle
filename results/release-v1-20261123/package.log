@@ -1,0 +1,8 @@
+writing nvdoracle-models-v1.zip 83 files
+writing nvdoracle-corpus-20261014-gold.zip 8 files
+writing nvdoracle-scored-20260926.zip 3 files
+{
+ "nvdoracle-models-v1.zip": 2602356596,
+ "nvdoracle-corpus-20261014-gold.zip": 180832244,
+ "nvdoracle-scored-20260926.zip": 31333514
+}

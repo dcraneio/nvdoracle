@@ -1,0 +1,39 @@
+{
+ "cves": 14833,
+ "only_with": 0,
+ "only_without": 0,
+ "exact": {
+  "with_sections": {
+   "correct": 8658,
+   "pct": 58.3699
+  },
+  "without_sections": {
+   "correct": 8112,
+   "pct": 54.6889
+  },
+  "lost_without_sections": 1241,
+  "gained_without_sections": 695
+ },
+ "per_metric": {
+  "with_sections": {
+   "AV": 95.0853,
+   "AC": 96.5348,
+   "PR": 87.7638,
+   "UI": 94.1886,
+   "S": 95.3819,
+   "C": 86.6244,
+   "I": 87.5008,
+   "A": 90.0357
+  },
+  "without_sections": {
+   "AV": 94.6134,
+   "AC": 95.8875,
+   "PR": 85.9098,
+   "UI": 94.0133,
+   "S": 95.0111,
+   "C": 85.0266,
+   "I": 85.775,
+   "A": 89.1054
+  }
+ }
+}

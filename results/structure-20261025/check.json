@@ -1,0 +1,1460 @@
+{
+ "pass": false,
+ "counts": {
+  "outside_repo": 50,
+  "versioned_file": 30,
+  "retired_module": 4,
+  "test_oracle": 0,
+  "sys_path_edit": 46,
+  "dynamic_load": 5,
+  "exec_eval": 5,
+  "reads_source": 30,
+  "hash_assert": 20,
+  "monkey_patch": 8,
+  "unresolved": 8
+ },
+ "violations": [
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "build_all_r3.sh",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "closeout_parse_r2.py",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 24,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 24,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.expanduser('$NVDORACLE_WORK/refetch'))",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 24,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, RP)",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 24,
+   "rule": "unresolved",
+   "detail": "sys.path entry RP",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "datahost"
+  },
+  {
+   "file": "$NVDORACLE_WORK/refetch/refetch_common.py",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "$NVDORACLE_WORK/refetch/refetch_common.py",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 77,
+   "rule": "unresolved",
+   "detail": "import refs_parse",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 121,
+   "rule": "monkey_patch",
+   "detail": "rc.ROOT = ...",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 160,
+   "rule": "unresolved",
+   "detail": "import refs_parse",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 209,
+   "rule": "reads_source",
+   "detail": "open(__file__, 'rb')",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "merge_parsed_r3.py",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 17,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 125,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 69,
+   "rule": "reads_source",
+   "detail": "open(__file__, 'rb')",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "refs_sections_rev10t.py",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 24,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 25,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.expanduser('<working folder, not published>'))",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 67,
+   "rule": "reads_source",
+   "detail": "open(os.path.expanduser('<working folder, not published>'))",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 68,
+   "rule": "exec_eval",
+   "detail": "eval(src.split('RULES = ', 1)[1].split('\\n]\\n', 1)[0] + '\\n]', {'re': re})",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 71,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.expanduser('<working folder, not published>'))",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "clean_sections_rev4s.py",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 31,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 193,
+   "rule": "reads_source",
+   "detail": "open(__file__, 'rb')",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "cve_tiers_inventory_r2.py",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 16,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 73,
+   "rule": "reads_source",
+   "detail": "open(__file__, 'rb')",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "refetch_outcome_r2.py",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 31,
+   "rule": "reads_source",
+   "detail": "open(__file__, 'rb')",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "chain_fresh_r8.sh",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "mask_vectors_r5.py",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 7,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.expanduser('<working folder, not published>'))",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 9,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, M4)",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "mask_vectors_r4.py",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 11,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, PX)",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "mask_vectors_r3.py",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 11,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, R2)",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 11,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, PX)",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "mask_vectors_r2.py",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 15,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, T)",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 17,
+   "rule": "retired_module",
+   "detail": "cvss_scan",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 19,
+   "rule": "hash_assert",
+   "detail": "hashlib.sha256(open(_v1.__file__, 'rb').read()).hexdigest()[:8] == V1_SHA8",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 19,
+   "rule": "reads_source",
+   "detail": "open(_v1.__file__, 'rb')",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 20,
+   "rule": "hash_assert",
+   "detail": "cvss_scan.source_fingerprint() == SCAN_FP",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 13,
+   "rule": "retired_module",
+   "detail": "pyrx",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 13,
+   "rule": "retired_module",
+   "detail": "rustre",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 17,
+   "rule": "retired_module",
+   "detail": "pyrx",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 16,
+   "rule": "hash_assert",
+   "detail": "_sha8(_r2.__file__) == R2_SHA8",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 17,
+   "rule": "hash_assert",
+   "detail": "pyrx.source_fingerprint() == PYRX_FP",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 18,
+   "rule": "hash_assert",
+   "detail": "_sha8(rustre.__file__) == RUSTRE_SHA8",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 22,
+   "rule": "monkey_patch",
+   "detail": "_v1.VEC = ...",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 13,
+   "rule": "unresolved",
+   "detail": "import fastre",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 15,
+   "rule": "hash_assert",
+   "detail": "hashlib.sha256(open(_r3.__file__, 'rb').read()).hexdigest()[:8] == R3_SHA8",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 15,
+   "rule": "reads_source",
+   "detail": "open(_r3.__file__, 'rb')",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 31,
+   "rule": "monkey_patch",
+   "detail": "_v1.mask_spans = ...",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 15,
+   "rule": "reads_source",
+   "detail": "open(v1.__file__)",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 11,
+   "rule": "hash_assert",
+   "detail": "_sha8(maskrs_py._r4.__file__) == R4_SHA8",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 12,
+   "rule": "hash_assert",
+   "detail": "maskrs_py.fingerprint() == KERNEL_FP",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 13,
+   "rule": "hash_assert",
+   "detail": "_sha8(maskrs_py.__file__) == MASKRS_PY_SHA8",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "build_evidence_r3.py",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 12,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, HERE)",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "build_evidence_r2.py",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 22,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, HERE)",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 23,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(1, os.path.expanduser('<working folder, not published>'))",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 66,
+   "rule": "reads_source",
+   "detail": "open(os.path.abspath(__file__), 'rb')",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 49,
+   "rule": "monkey_patch",
+   "detail": "e2.BOILER = ...",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 79,
+   "rule": "monkey_patch",
+   "detail": "e2.IDX = ...",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 82,
+   "rule": "monkey_patch",
+   "detail": "e2.SPLIT_OF = ...",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 158,
+   "rule": "monkey_patch",
+   "detail": "e2.CVE_DOCS = ...",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "build_base_r4.py",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 21,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.expanduser('<working folder, not published>'))",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 24,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.expanduser('<working folder, not published>'))",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 25,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.expanduser('<working folder, not published>'))",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 26,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.expanduser('<working folder, not published>'))",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 31,
+   "rule": "reads_source",
+   "detail": "open(blocksplit.__file__, 'rb')",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 184,
+   "rule": "reads_source",
+   "detail": "open(__file__, 'rb')",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "build_index_r2.py",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 44,
+   "rule": "dynamic_load",
+   "detail": "__import__('hashlib')",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 44,
+   "rule": "reads_source",
+   "detail": "open(__file__, 'rb')",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 54,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "clean_layer_r3.py",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 20,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, HERE)",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 20,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.join(HERE, '..'))",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 20,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 22,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.expanduser('<working folder, not published>'))",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "mask_layer_r2.py",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 8,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, TS)",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 18,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, d)",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 18,
+   "rule": "unresolved",
+   "detail": "sys.path entry d",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 19,
+   "rule": "dynamic_load",
+   "detail": "importlib.util.spec_from_file_location('masker', path)",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 19,
+   "rule": "unresolved",
+   "detail": "loaded by path path",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 13,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, HERE)",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "audit_merged_r4.py",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 18,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, H)",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 19,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.expanduser('<working folder, not published>'))",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 19,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.expanduser('<working folder, not published>'))",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 11,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, T)",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 16,
+   "rule": "reads_source",
+   "detail": "open(LS_PATH)",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "leak_scan_r1.py",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 30,
+   "rule": "monkey_patch",
+   "detail": "sys.argv = ...",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 18,
+   "rule": "exec_eval",
+   "detail": "exec(_src[_src.index('S = r\"\\\\s*\"'):_src.index('if STRONG_ONLY:\\n    CLASSES')], _ns)",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 19,
+   "rule": "exec_eval",
+   "detail": "exec(_src[_src.index('SEP = r\"'):_src.index('def q(p)')], _ns)",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 26,
+   "rule": "exec_eval",
+   "detail": "exec(_s[_s.index('W = {\"AV\"'):_s.index('nv = {}')], _ns)",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 27,
+   "rule": "exec_eval",
+   "detail": "exec(_s[_s.index('ANCH = re.compile'):_s.index('cand = ')], _ns)",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 196,
+   "rule": "reads_source",
+   "detail": "open(la.__file__, 'rb')",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 197,
+   "rule": "reads_source",
+   "detail": "open(__file__, 'rb')",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 13,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, HERE)",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 13,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.join(HERE, '..'))",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 16,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 110,
+   "rule": "reads_source",
+   "detail": "open(__file__, 'rb')",
+   "host": "datahost"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "run_chain_r3.sh",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 31,
+   "rule": "dynamic_load",
+   "detail": "__import__(m)",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "secfacts_r1.py",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 89,
+   "rule": "reads_source",
+   "detail": "open(__file__, 'rb')",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 34,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 232,
+   "rule": "hash_assert",
+   "detail": "X.shape[1] == len(names)",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 239,
+   "rule": "hash_assert",
+   "detail": "X.ndim == 2 and X.shape[1] == len(names)",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 250,
+   "rule": "hash_assert",
+   "detail": "CANDS.shape == (len(yt), 8)",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 259,
+   "rule": "reads_source",
+   "detail": "open(__file__, 'rb')",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 312,
+   "rule": "reads_source",
+   "detail": "open(__file__, 'rb')",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "rerank_drift_features_r2.py",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 67,
+   "rule": "hash_assert",
+   "detail": "CAND.shape == (len(y), 8)",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 139,
+   "rule": "reads_source",
+   "detail": "open(__file__, 'rb')",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 50,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 117,
+   "rule": "reads_source",
+   "detail": "open(os.path.abspath(__file__), 'rb')",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 233,
+   "rule": "reads_source",
+   "detail": "open(__file__, 'rb')",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "kernel_cia_classes_r2.py",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 21,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 120,
+   "rule": "reads_source",
+   "detail": "open(__file__, 'rb')",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "rerank_spec_features_r2.py",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 25,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 144,
+   "rule": "hash_assert",
+   "detail": "CAND.shape == (len(y), 8)",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 169,
+   "rule": "reads_source",
+   "detail": "open(__file__, 'rb')",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 29,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 87,
+   "rule": "reads_source",
+   "detail": "open(os.path.abspath(__file__), 'rb')",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 193,
+   "rule": "reads_source",
+   "detail": "open(__file__, 'rb')",
+   "host": "desktop"
+  },
+  {
+   "file": "$NVDORACLE_WORK/code/419e2ad/analysis/reranker/rerank_thresholds.py",
+   "line": 74,
+   "rule": "reads_source",
+   "detail": "open(__file__, 'rb')",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "pick_vectors_r2.py",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 21,
+   "rule": "hash_assert",
+   "detail": "CAND.shape == (len(g), 8)",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "compose_oof_r2.py",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 12,
+   "rule": "dynamic_load",
+   "detail": "importlib.util.spec_from_file_location('rerank_serve', SERVE)",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 12,
+   "rule": "unresolved",
+   "detail": "loaded by path SERVE",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 169,
+   "rule": "hash_assert",
+   "detail": "X.shape[1] == len(NAMES)",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "serve_score_r5.sh",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "pm_rerank_r1p.py",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 35,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 257,
+   "rule": "hash_assert",
+   "detail": "X.shape[1] == len(COLS)",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 280,
+   "rule": "hash_assert",
+   "detail": "out[0].shape[1] == len(COLS)",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 39,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 205,
+   "rule": "hash_assert",
+   "detail": "X.shape[1] == len(NAMES)",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 267,
+   "rule": "reads_source",
+   "detail": "open(os.path.abspath(__file__), 'rb')",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "pm_serve_r3p.py",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 30,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 43,
+   "rule": "dynamic_load",
+   "detail": "importlib.util.spec_from_file_location('pm_rerank_r1', path)",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 43,
+   "rule": "unresolved",
+   "detail": "loaded by path path",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 44,
+   "rule": "hash_assert",
+   "detail": "sha(path).startswith('18053b04')",
+   "host": "desktop"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 55,
+   "rule": "reads_source",
+   "detail": "open(os.path.abspath(__file__), 'rb')",
+   "host": "desktop"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "pass": false,
+ "abs_tol": 3.0,
+ "rel_tol": 0.05,
+ "stages": [
+  {
+   "stage": "goldcache",
+   "ref": {
+    "wall": 64.47,
+    "cpu": 664.0400000000001
+   },
+   "cand": {
+    "wall": 59.61,
+    "cpu": 661.19
+   },
+   "verdict": "wall ok, cpu ok"
+  },
+  {
+   "stage": "leakscan",
+   "ref": {
+    "wall": 132.93,
+    "cpu": 652.21
+   },
+   "cand": {
+    "wall": 144.46,
+    "cpu": 656.97
+   },
+   "verdict": "wall SLOWER, cpu ok"
+  }
+ ],
+ "ref": [
+  "/tmp/ref.txt"
+ ],
+ "cand": [
+  "/tmp/cand.txt"
+ ]
+}

@@ -1,0 +1,11 @@
+{'script': 'gold_vs_prior_crossfit.py', 'v2_heldout': 115581, 'gold_heldout': 138785, 'common_with_label': 115581, 'v2_own_gold_differs_from_labels': 0, 'gold_own_gold_differs_from_labels': 0}
+exact v2 62.31  gold 63.72  diff +1.41  net +1628 (+6843/-5215)
+AV    v2 92.25  gold 92.87  diff +0.62  net +715 (+2295/-1580)
+AC    v2 97.54  gold 97.59  diff +0.04  net +51 (+367/-316)
+PR    v2 85.94  gold 86.72  diff +0.78  net +896 (+3484/-2588)
+UI    v2 95.12  gold 95.26  diff +0.14  net +160 (+1172/-1012)
+S     v2 96.88  gold 96.92  diff +0.04  net +50 (+491/-441)
+C     v2 89.44  gold 89.84  diff +0.40  net +458 (+2498/-2040)
+I     v2 90.18  gold 90.58  diff +0.40  net +458 (+2489/-2031)
+A     v2 91.7  gold 91.95  diff +0.25  net +289 (+1864/-1575)
+exact by v2 fold: {'0': 1.33, '1': 1.93, '2': 1.76, '3': 0.62, '4': 1.41}

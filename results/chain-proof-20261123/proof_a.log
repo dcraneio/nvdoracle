@@ -1,0 +1,63 @@
+== (a) predict
+2026-11-23T14:36:18Z
+# cpu_layout: measured profile: 2026-10-24 desktop, fold-0 expert jobs, pinned 4x6 SMT -12.47% vs unpinned 3x8
+machine: {"cpus": 24, "physical_cores": 12, "cpu_model": "AMD Ryzen 9 5900X 12-Core Processor", "mem_available_gb": 58.8, "layout": "pinned: 4 workers x 6 threads"}
+wrote $PROOF/a/preds.jsonl.gz (14833 CVEs)
+== (a) score --no-text
+2026-11-23T14:37:10Z
+# cpu_layout: measured profile: 2026-10-24 desktop, fold-0 expert jobs, pinned 4x6 SMT -12.47% vs unpinned 3x8
+machine: {"cpus": 24, "physical_cores": 12, "cpu_model": "AMD Ryzen 9 5900X 12-Core Processor", "mem_available_gb": 61.4, "layout": "pinned: 4 workers x 6 threads"}
+[2026-11-23T14:37:10Z] secfacts
+{"rows": 0, "rows_parsed_in_full": 0, "cves_with_product": 0, "cves_with_sections": 0, "kernel_cves": 0, "wordfence_cves": 0, "seconds": 0.0}
+[2026-11-23T14:37:10Z] kernel
+{"kernel_cves": 2650, "out": "$PROOF/a/score/kernel_classes_cves.jsonl.gz"}
+[2026-11-23T14:37:11Z] gold
+2 s scoring 14833 cves
+11 s rows (165910, 170)
+{
+ "script_sha256": "ecaab4451b5125ff5be66951d6cf05869eb966f75dd4b61c8c90514e9a5514ae",
+ "model_dir": "$NVDORACLE_DATA/models/gold-serve-20261025-graded",
+ "fit": "2026-10-25T15:22:45.364816Z",
+ "window": "recent",
+ "preds": "$PROOF/a/preds.jsonl.gz",
+ "preds_sha256": "100c4901c414e2e86d39759ed4dac0f319bc9ded61e417811e078efc85c99361",
+ "cves": 14833,
+ "answered": 0.2211,
+ "labeled": 14833,
+ "pick_exact": 0.5648,
+ "accuracy_on_answered": 0.8902,
+ "seconds": 16
+}
+[2026-11-23T14:37:27Z] pm
+2 s neighbours from the gold stage 14833
+3 s rows (162195, 59)
+7 s scored 14833
+[2026-11-23T14:37:34Z] arb
+{
+ "script_sha256": "c068a8fcc0b6a28432df6019493f30fe7feb67ba3c3babe26ceecb7a0238b2be",
+ "gold_score": "$PROOF/a/score/gold_cves.jsonl.gz",
+ "pm_score": "$PROOF/a/score/pm_cves.jsonl.gz",
+ "X": 0.7,
+ "cves": 14833,
+ "vectors_changed": 315,
+ "metrics_changed": {
+  "S": 40,
+  "A": 58,
+  "UI": 38,
+  "I": 34,
+  "AC": 51,
+  "C": 30,
+  "PR": 36,
+  "AV": 36
+ },
+ "answered": 0.22106114744151553,
+ "labeled": 14833,
+ "exact": 0.5645520124047732,
+ "exact_gold_pick": 0.5647542641407672,
+ "accuracy_on_answered": 0.8905154010369015
+}
+[2026-11-23T14:37:34Z] confidence
+1 s confidence: {"whole": {"answered": 3240, "answered_pct": 21.84, "precision_pct": 88.95}}
+wrote $PROOF/a/score/arb_cves.jsonl.gz (picks) and $PROOF/a/score/conf_cves.jsonl.gz (confidence, answers)
+2026-11-23T14:37:36Z
+DONE

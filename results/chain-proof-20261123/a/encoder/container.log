@@ -1,0 +1,66 @@
+W1123 14:36:20.808000 1 torch/distributed/run.py:874] 
+W1123 14:36:20.808000 1 torch/distributed/run.py:874] *****************************************
+W1123 14:36:20.808000 1 torch/distributed/run.py:874] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W1123 14:36:20.808000 1 torch/distributed/run.py:874] *****************************************
+[2026-11-23T14:36:23Z] run start rank=0 world=2 out=$PROOF/a/encoder/run
+[2026-11-23T14:36:23Z] run start rank=1 world=2 out=$PROOF/a/encoder/run
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 9583.63it/s]
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s][transformers] [1mModernBertModel LOAD REPORT[0m from: $HF_HOME/hub/models--answerdotai--ModernBERT-large/snapshots/45bb4654a4d5aaff24dd11d4781fa46d39bf8c13
+Key               | Status     |  | 
+------------------+------------+--+-
+head.dense.weight | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+head.norm.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 10641.31it/s]
+[transformers] [1mModernBertModel LOAD REPORT[0m from: $HF_HOME/hub/models--answerdotai--ModernBERT-large/snapshots/45bb4654a4d5aaff24dd11d4781fa46d39bf8c13
+Key               | Status     |  | 
+------------------+------------+--+-
+head.norm.weight  | UNEXPECTED |  | 
+head.dense.weight | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+cves with a CNA line: 6627
+cves with a CNA line: 6627
+tokens: cache built ($PROOF/a/encoder/tokcache/full_ids_ea122211d8d4e956535cb630.pkl)
+tokens: cache built ($PROOF/a/encoder/tokcache/full_ids_ea122211d8d4e956535cb630.pkl)
+data: {"train": 0, "val": 14833, "ctivsp": 0} truncated: {"val": 0}
+load_info: {"missing_keys": [], "unexpected_keys": ["decoder.bias", "head.dense.weight", "head.norm.weight"], "mismatched_keys": [], "error_msgs": [], "grad_checkpointing": "transformers", "pre_head_loaded_from_checkpoint": ["head.dense.weight", "head.norm.weight"]}
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 10536.74it/s]
+
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 10016.32it/s]
+[transformers] [1mModernBertModel LOAD REPORT[0m from: $HF_HOME/hub/models--answerdotai--ModernBERT-large/snapshots/45bb4654a4d5aaff24dd11d4781fa46d39bf8c13
+Key               | Status     |  | 
+------------------+------------+--+-
+head.norm.weight  | UNEXPECTED |  | 
+head.dense.weight | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[transformers] [1mModernBertModel LOAD REPORT[0m from: $HF_HOME/hub/models--answerdotai--ModernBERT-large/snapshots/45bb4654a4d5aaff24dd11d4781fa46d39bf8c13
+Key               | Status     |  | 
+------------------+------------+--+-
+head.dense.weight | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+head.norm.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[2026-11-23T14:36:43Z] [rank 1] scoring 7416 rows (bf16), 1203438 tokens
+[2026-11-23T14:36:44Z] [rank 0] scoring 7417 rows (bf16), 1173862 tokens
+[2026-11-23T14:37:05Z] [rank 0] scoring 7417 rows (bf16): done in 20s
+[2026-11-23T14:37:05Z] [rank 1] scoring 7416 rows (bf16): done in 22s
+[2026-11-23T14:37:08Z] bf16 scores written: {"val": 0.5468886941279579}
+[2026-11-23T14:37:08Z] done: {"end_utc": "2026-11-23T14:36:42Z", "wall_seconds": 18.3, "steps": 0, "best_eval_bf16": {"step": null, "tag": "score_only", "val_exact_vector_acc": null, "precision": "none"}, "nonfinite_losses": 0, "post_training_timing": {"bf16_rescore": {"seconds": 24.1, "cves": 14833, "ranks": 2}}, "kept_checkpoint": {"tag": "score_only", "weights_sha256": "2728215a163b9038f401c19282532eccaeccb0bb899ab0ddbb9bcb698ee6baec"}, "best_bf16": {"val": 0.5468886941279579}, "prometheus_window_utc": ["2026-11-23T14:36:23Z", "2026-11-23T14:37:08Z"], "prometheus_pull": {"gpu": {"series": 175}, "node_cpu_mem": {"series

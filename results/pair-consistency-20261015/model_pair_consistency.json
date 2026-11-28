@@ -1,0 +1,337 @@
+{
+ "inputs": {
+  "script_sha256": "68f0a70195d43fa5a61ba3f6b4ccace1ab020bb8f9928f1e81041fc481c3d485",
+  "labels": "62f2b5da5087854de166c88d4c8584836d2f9be1aa2318002b80bdc76346e093",
+  "meta": "2b79e1519a2c0bb3b7387103e7334b46c3af911635ae74fddb8adb933e8309aa",
+  "cna_asof": "29369dd82d557932b79b130d4f49eeec7f2e0e0568bcc882c597476b3d43271f",
+  "split": "f8689394ba1f5ce457fed75854be2368350db0121d77aa1458328a8063ebb143",
+  "force_first_cves": "6b567a913d07e698906a5147a8a15eeddfcad83d4a42bd0ee743592c5fe1e8d7",
+  "sim": 0.95,
+  "topk": 5,
+  "runs": [
+   {
+    "run": "$NVDORACLE_WORK/runs/gold-20261014-fold0",
+    "heldout_sha256": "9b382dcb98918a5e1f163ec142423dca7ee0a8fbca14430919638e4312e1068f"
+   },
+   {
+    "run": "$NVDORACLE_WORK/runs/gold-20261014-fold1",
+    "heldout_sha256": "122c9a483f0cb720fb76001e4eeee09fcfa2123a1196d0aa2b8328488bdffb84"
+   },
+   {
+    "run": "$NVDORACLE_WORK/runs/gold-20261014-fold2",
+    "heldout_sha256": "23d8791af4deb61b37684af910db55c49d7213b109dfabe251702a37e0b59779"
+   },
+   {
+    "run": "$NVDORACLE_WORK/runs/gold-20261014-fold3",
+    "heldout_sha256": "72d99477983da9833435d6877d59d9eb6426c7f536f6c421ffa1c8afdc017e7a"
+   },
+   {
+    "run": "$NVDORACLE_WORK/runs/gold-20261014-fold4",
+    "heldout_sha256": "ba0d1d8c05d520bafa16a13237b29681599d3198e21f07c34a437d04df4f87e6"
+   }
+  ]
+ },
+ "unit": "pairs",
+ "cves": 138785,
+ "all_pairs": {
+  "label": "all near-identical pairs",
+  "pairs": 28929,
+  "nvd": {
+   "pairs": 28929,
+   "agree": 0.8593
+  },
+  "locked": {
+   "pairs": 28929,
+   "agree": 0.8914
+  },
+  "encoder_oof": {
+   "pairs": 28929,
+   "agree": 0.8872
+  },
+  "disagreeing_metric_counts": {
+   "nvd": {
+    "PR": 1926,
+    "I": 1338,
+    "C": 1214,
+    "A": 1036,
+    "AV": 723,
+    "UI": 718,
+    "AC": 384,
+    "S": 356
+   },
+   "locked": {
+    "PR": 1507,
+    "I": 1001,
+    "C": 936,
+    "A": 745,
+    "AV": 499,
+    "UI": 424,
+    "S": 249,
+    "AC": 189
+   },
+   "encoder_oof": {
+    "PR": 1391,
+    "I": 837,
+    "C": 806,
+    "A": 664,
+    "AV": 512,
+    "UI": 438,
+    "AC": 207,
+    "S": 196
+   }
+  }
+ },
+ "identical_text": {
+  "label": "sim == 1.0",
+  "pairs": 20987,
+  "nvd": {
+   "pairs": 20987,
+   "agree": 0.8751
+  },
+  "locked": {
+   "pairs": 20987,
+   "agree": 0.9076
+  },
+  "encoder_oof": {
+   "pairs": 20987,
+   "agree": 0.9012
+  },
+  "disagreeing_metric_counts": {
+   "nvd": {
+    "PR": 1167,
+    "I": 899,
+    "C": 765,
+    "A": 717,
+    "AV": 523,
+    "UI": 494,
+    "AC": 295,
+    "S": 221
+   },
+   "locked": {
+    "PR": 872,
+    "I": 633,
+    "C": 575,
+    "A": 490,
+    "AV": 356,
+    "UI": 235,
+    "S": 149,
+    "AC": 133
+   },
+   "encoder_oof": {
+    "PR": 796,
+    "I": 513,
+    "C": 482,
+    "A": 453,
+    "AV": 393,
+    "UI": 255,
+    "AC": 140,
+    "S": 93
+   }
+  }
+ },
+ "nvd_agrees": {
+  "label": "pairs where NVD gave the same vector",
+  "pairs": 24858,
+  "nvd": {
+   "pairs": 24858,
+   "agree": 1.0
+  },
+  "locked": {
+   "pairs": 24858,
+   "agree": 0.9632
+  },
+  "encoder_oof": {
+   "pairs": 24858,
+   "agree": 0.9527
+  },
+  "disagreeing_metric_counts": {
+   "nvd": {},
+   "locked": {
+    "PR": 413,
+    "I": 234,
+    "AV": 203,
+    "C": 201,
+    "A": 200,
+    "UI": 110,
+    "S": 44,
+    "AC": 26
+   },
+   "encoder_oof": {
+    "PR": 463,
+    "AV": 229,
+    "I": 218,
+    "C": 197,
+    "A": 179,
+    "UI": 122,
+    "AC": 34,
+    "S": 24
+   }
+  }
+ },
+ "nvd_conflicts": {
+  "label": "pairs where NVD gave different vectors",
+  "pairs": 4071,
+  "nvd": {
+   "pairs": 4071,
+   "agree": 0.0
+  },
+  "locked": {
+   "pairs": 4071,
+   "agree": 0.453
+  },
+  "encoder_oof": {
+   "pairs": 4071,
+   "agree": 0.4871
+  },
+  "disagreeing_metric_counts": {
+   "nvd": {
+    "PR": 1926,
+    "I": 1338,
+    "C": 1214,
+    "A": 1036,
+    "AV": 723,
+    "UI": 718,
+    "AC": 384,
+    "S": 356
+   },
+   "locked": {
+    "PR": 1094,
+    "I": 767,
+    "C": 735,
+    "A": 545,
+    "UI": 314,
+    "AV": 296,
+    "S": 205,
+    "AC": 163
+   },
+   "encoder_oof": {
+    "PR": 928,
+    "I": 619,
+    "C": 609,
+    "A": 485,
+    "UI": 316,
+    "AV": 283,
+    "AC": 173,
+    "S": 172
+   }
+  }
+ },
+ "both_answered": {
+  "label": "pairs the locked system answered on both sides",
+  "pairs": 16531,
+  "nvd": {
+   "pairs": 16531,
+   "agree": 0.9675
+  },
+  "locked": {
+   "pairs": 16531,
+   "agree": 0.9773
+  },
+  "encoder_oof": {
+   "pairs": 16531,
+   "agree": 0.9652
+  },
+  "disagreeing_metric_counts": {
+   "nvd": {
+    "PR": 263,
+    "C": 105,
+    "I": 78,
+    "UI": 75,
+    "AC": 58,
+    "A": 53,
+    "AV": 48,
+    "S": 19
+   },
+   "locked": {
+    "PR": 210,
+    "C": 62,
+    "I": 54,
+    "AC": 51,
+    "A": 36,
+    "UI": 32,
+    "AV": 19,
+    "S": 14
+   },
+   "encoder_oof": {
+    "PR": 275,
+    "C": 116,
+    "UI": 79,
+    "AV": 61,
+    "AC": 54,
+    "I": 51,
+    "A": 27,
+    "S": 17
+   }
+  }
+ },
+ "both_answered_nvd_conflicts": {
+  "label": "answered both sides, NVD conflicting",
+  "pairs": 538,
+  "nvd": {
+   "pairs": 538,
+   "agree": 0.0
+  },
+  "locked": {
+   "pairs": 538,
+   "agree": 0.3197
+  },
+  "encoder_oof": {
+   "pairs": 538,
+   "agree": 0.3587
+  },
+  "disagreeing_metric_counts": {
+   "nvd": {
+    "PR": 263,
+    "C": 105,
+    "I": 78,
+    "UI": 75,
+    "AC": 58,
+    "A": 53,
+    "AV": 48,
+    "S": 19
+   },
+   "locked": {
+    "PR": 204,
+    "C": 60,
+    "I": 52,
+    "AC": 51,
+    "A": 34,
+    "UI": 31,
+    "AV": 18,
+    "S": 13
+   },
+   "encoder_oof": {
+    "PR": 200,
+    "AC": 53,
+    "C": 52,
+    "I": 45,
+    "UI": 31,
+    "A": 25,
+    "S": 13,
+    "AV": 6
+   }
+  }
+ },
+ "locked_on_nvd_conflicts": {
+  "pairs": 4071,
+  "model_agrees_with_itself": 0.453,
+  "per_side_pick_counts_(2_per_pair)": {
+   "lower": 2828,
+   "neither": 1860,
+   "higher": 3454
+  },
+  "when_model_consistent_which_nvd_side": {
+   "higher": 912,
+   "lower": 633,
+   "neither": 299
+  },
+  "matches_one_nvd_side_both_cves": 1545
+ },
+ "nvd_x_locked": {
+  "nvdAgree_lockedAgree": 23944,
+  "nvdConflict_lockedConflict": 2227,
+  "nvdAgree_lockedConflict": 914,
+  "nvdConflict_lockedAgree": 1844
+ },
+ "seconds": 359.6
+}

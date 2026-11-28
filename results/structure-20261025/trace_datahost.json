@@ -1,0 +1,3970 @@
+{
+ "host": "datahost",
+ "root": "<working folder, not published>",
+ "python": "3.12.3",
+ "entries": [
+  "<working folder, not published>",
+  "<working folder, not published>"
+ ],
+ "nodes": {
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "shell",
+   "name": null,
+   "sha8": "741a79b5",
+   "lines": 24,
+   "inside_root": false
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "shell",
+   "name": null,
+   "sha8": "5d2aea79",
+   "lines": 13,
+   "inside_root": false
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "shell",
+   "name": null,
+   "sha8": "1dbf9fc1",
+   "lines": 69,
+   "inside_root": false
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "6d10bce5",
+   "lines": 218,
+   "inside_root": false
+  },
+  "collections": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "collections",
+   "origin": null
+  },
+  "glob": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "glob",
+   "origin": null
+  },
+  "gzip": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "gzip",
+   "origin": null
+  },
+  "hashlib": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "hashlib",
+   "origin": null
+  },
+  "json": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "json",
+   "origin": null
+  },
+  "multiprocessing": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "multiprocessing",
+   "origin": null
+  },
+  "os": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "os",
+   "origin": null
+  },
+  "re": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "re",
+   "origin": null
+  },
+  "signal": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "signal",
+   "origin": null
+  },
+  "sys": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "sys",
+   "origin": null
+  },
+  "time": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "time",
+   "origin": null
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "1cc316f8",
+   "lines": 89,
+   "inside_root": false
+  },
+  "io": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "io",
+   "origin": null
+  },
+  "shutil": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "shutil",
+   "origin": null
+  },
+  "subprocess": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "subprocess",
+   "origin": null
+  },
+  "zstandard": {
+   "path": null,
+   "kind": "third_party",
+   "name": "zstandard",
+   "origin": "$NVDORACLE_WORK/venv/lib/python3.12/site-packages/zstandard/__init__.py"
+  },
+  "$NVDORACLE_WORK/refetch/refetch_common.py": {
+   "path": "$NVDORACLE_WORK/refetch/refetch_common.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "037cd85e",
+   "lines": 161,
+   "inside_root": false
+  },
+  "urllib": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "urllib",
+   "origin": null
+  },
+  "pypdfium2": {
+   "path": null,
+   "kind": "third_party",
+   "name": "pypdfium2",
+   "origin": "$NVDORACLE_WORK/venv/lib/python3.12/site-packages/pypdfium2/__init__.py"
+  },
+  "refs_parse": {
+   "path": null,
+   "kind": "missing",
+   "name": "refs_parse",
+   "origin": null
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "881e284d",
+   "lines": 70,
+   "inside_root": false
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "1cc316f8",
+   "lines": 89,
+   "inside_root": false
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "0154ec34",
+   "lines": 155,
+   "inside_root": false
+  },
+  "pyarrow": {
+   "path": null,
+   "kind": "third_party",
+   "name": "pyarrow",
+   "origin": "$NVDORACLE_WORK/venv/lib/python3.12/site-packages/pyarrow/__init__.py"
+  },
+  "concurrent": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "concurrent",
+   "origin": null
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "af8c0a9b",
+   "lines": 278,
+   "inside_root": false
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "00557450",
+   "lines": 27,
+   "inside_root": false
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "dabf1b28",
+   "lines": 10,
+   "inside_root": false
+  },
+  "contextlib": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "contextlib",
+   "origin": null
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "47caa995",
+   "lines": 266,
+   "inside_root": false
+  },
+  "argparse": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "argparse",
+   "origin": null
+  },
+  "numpy": {
+   "path": null,
+   "kind": "third_party",
+   "name": "numpy",
+   "origin": "$NVDORACLE_WORK/venv/lib/python3.12/site-packages/numpy/__init__.py"
+  },
+  "tokenizers": {
+   "path": null,
+   "kind": "third_party",
+   "name": "tokenizers",
+   "origin": "$NVDORACLE_WORK/venv/lib/python3.12/site-packages/tokenizers/__init__.py"
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "984d6001",
+   "lines": 87,
+   "inside_root": false
+  },
+  "duckdb": {
+   "path": null,
+   "kind": "third_party",
+   "name": "duckdb",
+   "origin": "$NVDORACLE_WORK/venv/lib/python3.12/site-packages/duckdb/__init__.py"
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "28eebe65",
+   "lines": 52,
+   "inside_root": false
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "shell",
+   "name": null,
+   "sha8": "d0e3f112",
+   "lines": 27,
+   "inside_root": false
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "1606cfd6",
+   "lines": 15,
+   "inside_root": false
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "8cf1d6e2",
+   "lines": 164,
+   "inside_root": false
+  },
+  "pickle": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "pickle",
+   "origin": null
+  },
+  "unicodedata": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "unicodedata",
+   "origin": null
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "04c0fa7e",
+   "lines": 32,
+   "inside_root": false
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "6e53528c",
+   "lines": 23,
+   "inside_root": false
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "479cd801",
+   "lines": 43,
+   "inside_root": false
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "98321dec",
+   "lines": 485,
+   "inside_root": true
+  },
+  "bisect": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "bisect",
+   "origin": null
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "4970e49a",
+   "lines": 191,
+   "inside_root": true
+  },
+  "sre_parse": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "sre_parse",
+   "origin": null
+  },
+  "sre_constants": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "sre_constants",
+   "origin": null
+  },
+  "re2": {
+   "path": null,
+   "kind": "third_party",
+   "name": "re2",
+   "origin": "$NVDORACLE_WORK/venv/lib/python3.12/site-packages/re2/__init__.py"
+  },
+  "cvss_scan": {
+   "path": null,
+   "kind": "compiled",
+   "name": "cvss_scan",
+   "origin": "$NVDORACLE_WORK/venv/lib/python3.12/site-packages/cvss_scan/__init__.py"
+  },
+  "pyrx": {
+   "path": null,
+   "kind": "compiled",
+   "name": "pyrx",
+   "origin": "$NVDORACLE_WORK/venv/lib/python3.12/site-packages/pyrx/__init__.py"
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "1852ba94",
+   "lines": 359,
+   "inside_root": false
+  },
+  "fastre": {
+   "path": null,
+   "kind": "missing",
+   "name": "fastre",
+   "origin": null
+  },
+  "maskrs": {
+   "path": null,
+   "kind": "compiled",
+   "name": "maskrs",
+   "origin": "$NVDORACLE_WORK/venv/lib/python3.12/site-packages/maskrs/__init__.py"
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "b87e5572",
+   "lines": 205,
+   "inside_root": false
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "09102cdf",
+   "lines": 365,
+   "inside_root": false
+  },
+  "threading": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "threading",
+   "origin": null
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "d81a45fd",
+   "lines": 269,
+   "inside_root": true
+  },
+  "ast": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "ast",
+   "origin": null
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "efeef5b3",
+   "lines": 74,
+   "inside_root": true
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "ab1b2c06",
+   "lines": 190,
+   "inside_root": false
+  },
+  "orjson": {
+   "path": null,
+   "kind": "third_party",
+   "name": "orjson",
+   "origin": "$NVDORACLE_WORK/venv/lib/python3.12/site-packages/orjson/__init__.py"
+  },
+  "blocksplit": {
+   "path": null,
+   "kind": "compiled",
+   "name": "blocksplit",
+   "origin": "$NVDORACLE_WORK/venv/lib/python3.12/site-packages/blocksplit/__init__.py"
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "c7e0aaec",
+   "lines": 36,
+   "inside_root": false
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "0864fba6",
+   "lines": 79,
+   "inside_root": true
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "7322d6ff",
+   "lines": 46,
+   "inside_root": false
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "728043e4",
+   "lines": 825,
+   "inside_root": true
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "3552a240",
+   "lines": 170,
+   "inside_root": false
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "7e348f32",
+   "lines": 95,
+   "inside_root": false
+  },
+  "importlib": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "importlib",
+   "origin": null
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "98db6dad",
+   "lines": 58,
+   "inside_root": true
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "0b492fb2",
+   "lines": 228,
+   "inside_root": false
+  },
+  "math": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "math",
+   "origin": null
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "89f897b8",
+   "lines": 116,
+   "inside_root": false
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "ff549dc3",
+   "lines": 161,
+   "inside_root": true
+  },
+  "leakscan": {
+   "path": null,
+   "kind": "compiled",
+   "name": "leakscan",
+   "origin": "$NVDORACLE_WORK/venv/lib/python3.12/site-packages/leakscan/__init__.py"
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "f651a88b",
+   "lines": 135,
+   "inside_root": false
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "9fc9b826",
+   "lines": 163,
+   "inside_root": true
+  },
+  "zlib": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "zlib",
+   "origin": null
+  },
+  "<working folder, not published>": {
+   "path": "<working folder, not published>",
+   "kind": "python",
+   "name": null,
+   "sha8": "7006a0f1",
+   "lines": 111,
+   "inside_root": false
+  },
+  "gc": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "gc",
+   "origin": null
+  }
+ },
+ "edges": [
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "shell",
+   "line": 17
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "collections",
+   "how": "import",
+   "line": 21
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "glob",
+   "how": "import",
+   "line": 21
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "gzip",
+   "how": "import",
+   "line": 21
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "hashlib",
+   "how": "import",
+   "line": 21
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "json",
+   "how": "import",
+   "line": 21
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "multiprocessing",
+   "how": "import",
+   "line": 21
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "os",
+   "how": "import",
+   "line": 21
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "re",
+   "how": "import",
+   "line": 21
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "signal",
+   "how": "import",
+   "line": 21
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "sys",
+   "how": "import",
+   "line": 21
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "time",
+   "how": "import",
+   "line": 21
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "gzip",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "io",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "os",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "shutil",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "subprocess",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "zstandard",
+   "how": "import",
+   "line": 78
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "zstandard",
+   "how": "import",
+   "line": 87
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 25
+  },
+  {
+   "from": "$NVDORACLE_WORK/refetch/refetch_common.py",
+   "to": "glob",
+   "how": "import",
+   "line": 27
+  },
+  {
+   "from": "$NVDORACLE_WORK/refetch/refetch_common.py",
+   "to": "json",
+   "how": "import",
+   "line": 27
+  },
+  {
+   "from": "$NVDORACLE_WORK/refetch/refetch_common.py",
+   "to": "os",
+   "how": "import",
+   "line": 27
+  },
+  {
+   "from": "$NVDORACLE_WORK/refetch/refetch_common.py",
+   "to": "urllib",
+   "how": "import",
+   "line": 76
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "$NVDORACLE_WORK/refetch/refetch_common.py",
+   "how": "import",
+   "line": 26
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "pypdfium2",
+   "how": "import",
+   "line": 59
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "refs_parse",
+   "how": "import",
+   "line": 77
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "refs_parse",
+   "how": "import",
+   "line": 160
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "reads_source",
+   "line": 209
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "shell",
+   "line": 26
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "gzip",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "json",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "sys",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "hashlib",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "os",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "re",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "urllib",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "gzip",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "io",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "os",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "shutil",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "subprocess",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "zstandard",
+   "how": "import",
+   "line": 78
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "zstandard",
+   "how": "import",
+   "line": 87
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 17
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "hashlib",
+   "how": "import",
+   "line": 9
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "json",
+   "how": "import",
+   "line": 9
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "os",
+   "how": "import",
+   "line": 9
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "sys",
+   "how": "import",
+   "line": 9
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "pyarrow",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "pyarrow",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "concurrent",
+   "how": "import",
+   "line": 42
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "shutil",
+   "how": "import",
+   "line": 72
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 125
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 17
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "reads_source",
+   "line": 69
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "shell",
+   "line": 28
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "collections",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "gzip",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "hashlib",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "json",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "os",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "re",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "sys",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "time",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 24
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 25
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "multiprocessing",
+   "how": "import",
+   "line": 27
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "collections",
+   "how": "import",
+   "line": 4
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "gzip",
+   "how": "import",
+   "line": 4
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "json",
+   "how": "import",
+   "line": 4
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "os",
+   "how": "import",
+   "line": 4
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "re",
+   "how": "import",
+   "line": 4
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "reads_source",
+   "line": 67
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "re",
+   "how": "import",
+   "line": 4
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 71
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "contextlib",
+   "how": "import",
+   "line": 130
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "glob",
+   "how": "import",
+   "line": 267
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "shell",
+   "line": 29
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "argparse",
+   "how": "import",
+   "line": 29
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "collections",
+   "how": "import",
+   "line": 29
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "gzip",
+   "how": "import",
+   "line": 29
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "hashlib",
+   "how": "import",
+   "line": 29
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "json",
+   "how": "import",
+   "line": 29
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "multiprocessing",
+   "how": "import",
+   "line": 29
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "os",
+   "how": "import",
+   "line": 29
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "re",
+   "how": "import",
+   "line": 29
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "signal",
+   "how": "import",
+   "line": 29
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "sys",
+   "how": "import",
+   "line": 29
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "time",
+   "how": "import",
+   "line": 29
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "numpy",
+   "how": "import",
+   "line": 30
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 31
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "urllib",
+   "how": "import",
+   "line": 42
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "reads_source",
+   "line": 193
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "tokenizers",
+   "how": "import",
+   "line": 210
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "shell",
+   "line": 30
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "collections",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "gzip",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "hashlib",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "json",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "sys",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "duckdb",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "os",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "pyarrow",
+   "how": "import",
+   "line": 17
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "reads_source",
+   "line": 73
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "shell",
+   "line": 50
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "shell",
+   "line": 51
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "shell",
+   "line": 52
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "collections",
+   "how": "import",
+   "line": 11
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "hashlib",
+   "how": "import",
+   "line": 11
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "json",
+   "how": "import",
+   "line": 11
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "sys",
+   "how": "import",
+   "line": 11
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "duckdb",
+   "how": "import",
+   "line": 12
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "pyarrow",
+   "how": "import",
+   "line": 13
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "reads_source",
+   "line": 31
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "shell",
+   "line": 56
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "shell",
+   "line": 57
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "shell",
+   "line": 19
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "hashlib",
+   "how": "import",
+   "line": 6
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "os",
+   "how": "import",
+   "line": 6
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "sys",
+   "how": "import",
+   "line": 6
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "hashlib",
+   "how": "import",
+   "line": 7
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "json",
+   "how": "import",
+   "line": 7
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "os",
+   "how": "import",
+   "line": 7
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "pickle",
+   "how": "import",
+   "line": 7
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "re",
+   "how": "import",
+   "line": 7
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "sys",
+   "how": "import",
+   "line": 7
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "unicodedata",
+   "how": "import",
+   "line": 7
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "re",
+   "how": "import",
+   "line": 8
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "hashlib",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "os",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "sys",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "hashlib",
+   "how": "import",
+   "line": 8
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "os",
+   "how": "import",
+   "line": 8
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "sys",
+   "how": "import",
+   "line": 8
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "hashlib",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "os",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "re",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "sys",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "bisect",
+   "how": "import",
+   "line": 30
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "re",
+   "how": "import",
+   "line": 31
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "re",
+   "how": "import",
+   "line": 18
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "sys",
+   "how": "import",
+   "line": 19
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "re",
+   "how": "import",
+   "line": 22
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "sre_parse",
+   "how": "import",
+   "line": 24
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "sre_constants",
+   "how": "import",
+   "line": 24
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "re2",
+   "how": "import",
+   "line": 26
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 33
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "cvss_scan",
+   "how": "import",
+   "line": 17
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 12
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "pyrx",
+   "how": "import",
+   "line": 13
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "re",
+   "how": "import",
+   "line": 12
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "sys",
+   "how": "import",
+   "line": 12
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "re",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "sre_parse",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "sre_constants",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "pyrx",
+   "how": "import",
+   "line": 17
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 13
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 12
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "fastre",
+   "how": "import",
+   "line": 13
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "maskrs",
+   "how": "import",
+   "line": 11
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "glob",
+   "how": "import",
+   "line": 160
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 8
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "shell",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "argparse",
+   "how": "import",
+   "line": 9
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "glob",
+   "how": "import",
+   "line": 9
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "json",
+   "how": "import",
+   "line": 9
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "os",
+   "how": "import",
+   "line": 9
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "pickle",
+   "how": "import",
+   "line": 9
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "signal",
+   "how": "import",
+   "line": 9
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "sys",
+   "how": "import",
+   "line": 9
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "time",
+   "how": "import",
+   "line": 9
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "collections",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "multiprocessing",
+   "how": "import",
+   "line": 11
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "argparse",
+   "how": "import",
+   "line": 19
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "collections",
+   "how": "import",
+   "line": 19
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "glob",
+   "how": "import",
+   "line": 19
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "gzip",
+   "how": "import",
+   "line": 19
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "hashlib",
+   "how": "import",
+   "line": 19
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "json",
+   "how": "import",
+   "line": 19
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "os",
+   "how": "import",
+   "line": 19
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "pickle",
+   "how": "import",
+   "line": 19
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "signal",
+   "how": "import",
+   "line": 19
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "subprocess",
+   "how": "import",
+   "line": 19
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "sys",
+   "how": "import",
+   "line": 19
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "threading",
+   "how": "import",
+   "line": 19
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "time",
+   "how": "import",
+   "line": 19
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "collections",
+   "how": "import",
+   "line": 20
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "multiprocessing",
+   "how": "import",
+   "line": 21
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 24
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "argparse",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "ast",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "glob",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "gzip",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "hashlib",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "io",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "json",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "os",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "re",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "signal",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "subprocess",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "sys",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "time",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "collections",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 25
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "collections",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "hashlib",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "io",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "json",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "multiprocessing",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "os",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "pickle",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "re",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "signal",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "subprocess",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "sys",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "time",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "reads_source",
+   "line": 66
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 26
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "concurrent",
+   "how": "import",
+   "line": 240
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 13
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "pyarrow",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "pyarrow",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "concurrent",
+   "how": "import",
+   "line": 73
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "shell",
+   "line": 17
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "argparse",
+   "how": "import",
+   "line": 20
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "hashlib",
+   "how": "import",
+   "line": 20
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "json",
+   "how": "import",
+   "line": 20
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "os",
+   "how": "import",
+   "line": 20
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "re",
+   "how": "import",
+   "line": 20
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "shutil",
+   "how": "import",
+   "line": 20
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "signal",
+   "how": "import",
+   "line": 20
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "subprocess",
+   "how": "import",
+   "line": 20
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "sys",
+   "how": "import",
+   "line": 20
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "threading",
+   "how": "import",
+   "line": 20
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "time",
+   "how": "import",
+   "line": 20
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "multiprocessing",
+   "how": "import",
+   "line": 22
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "orjson",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "pyarrow",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "pyarrow",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 24
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "blocksplit",
+   "how": "import",
+   "line": 26
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "hashlib",
+   "how": "import",
+   "line": 4
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "os",
+   "how": "import",
+   "line": 4
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "sys",
+   "how": "import",
+   "line": 4
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "unicodedata",
+   "how": "import",
+   "line": 4
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "blocksplit",
+   "how": "import",
+   "line": 5
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 26
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "hashlib",
+   "how": "import",
+   "line": 2
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "json",
+   "how": "import",
+   "line": 2
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "os",
+   "how": "import",
+   "line": 2
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "signal",
+   "how": "import",
+   "line": 2
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "duckdb",
+   "how": "import",
+   "line": 3
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "pyarrow",
+   "how": "import",
+   "line": 34
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 27
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 121
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 130
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "duckdb",
+   "how": "import",
+   "line": 169
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "reads_source",
+   "line": 184
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "shell",
+   "line": 18
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "argparse",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "glob",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "gzip",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "json",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "os",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "re",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "time",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "duckdb",
+   "how": "import",
+   "line": 11
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "orjson",
+   "how": "import",
+   "line": 11
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "pyarrow",
+   "how": "import",
+   "line": 11
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "pyarrow",
+   "how": "import",
+   "line": 11
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "reads_source",
+   "line": 44
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "shell",
+   "line": 19
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "argparse",
+   "how": "import",
+   "line": 52
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "collections",
+   "how": "import",
+   "line": 52
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "glob",
+   "how": "import",
+   "line": 52
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "gzip",
+   "how": "import",
+   "line": 52
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "hashlib",
+   "how": "import",
+   "line": 52
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "io",
+   "how": "import",
+   "line": 52
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "json",
+   "how": "import",
+   "line": 52
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "multiprocessing",
+   "how": "import",
+   "line": 52
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "os",
+   "how": "import",
+   "line": 52
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "pickle",
+   "how": "import",
+   "line": 52
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "re",
+   "how": "import",
+   "line": 52
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "signal",
+   "how": "import",
+   "line": 52
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "subprocess",
+   "how": "import",
+   "line": 52
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "sys",
+   "how": "import",
+   "line": 52
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "time",
+   "how": "import",
+   "line": 52
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 55
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 56
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "urllib",
+   "how": "import",
+   "line": 340
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "shell",
+   "line": 21
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "argparse",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "collections",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "gzip",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "json",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "os",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "pickle",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "signal",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "subprocess",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "sys",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "time",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "multiprocessing",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "orjson",
+   "how": "import",
+   "line": 17
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "pyarrow",
+   "how": "import",
+   "line": 17
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "pyarrow",
+   "how": "import",
+   "line": 17
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 21
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 24
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 40
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 49
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "duckdb",
+   "how": "import",
+   "line": 151
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "shutil",
+   "how": "import",
+   "line": 156
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "shell",
+   "line": 22
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "argparse",
+   "how": "import",
+   "line": 5
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "hashlib",
+   "how": "import",
+   "line": 5
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "importlib",
+   "how": "import",
+   "line": 5
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "json",
+   "how": "import",
+   "line": 5
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "os",
+   "how": "import",
+   "line": 5
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "sys",
+   "how": "import",
+   "line": 5
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "time",
+   "how": "import",
+   "line": 5
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "multiprocessing",
+   "how": "import",
+   "line": 6
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "pyarrow",
+   "how": "import",
+   "line": 7
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "pyarrow",
+   "how": "import",
+   "line": 7
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 9
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "duckdb",
+   "how": "import",
+   "line": 62
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "shell",
+   "line": 23
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "argparse",
+   "how": "import",
+   "line": 9
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "json",
+   "how": "import",
+   "line": 9
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "os",
+   "how": "import",
+   "line": 9
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "sys",
+   "how": "import",
+   "line": 9
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "time",
+   "how": "import",
+   "line": 9
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "duckdb",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "shell",
+   "line": 24
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "argparse",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "collections",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "gzip",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "hashlib",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "json",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "math",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "os",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "re",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "sys",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "time",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "multiprocessing",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "pyarrow",
+   "how": "import",
+   "line": 17
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "pyarrow",
+   "how": "import",
+   "line": 17
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "collections",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "hashlib",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "os",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "re",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "sys",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "unicodedata",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "collections",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "gzip",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "io",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "json",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "math",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "multiprocessing",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "os",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "re",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "signal",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "subprocess",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "sys",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 12
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "leakscan",
+   "how": "import",
+   "line": 13
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "gzip",
+   "how": "import",
+   "line": 28
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "json",
+   "how": "import",
+   "line": 28
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "math",
+   "how": "import",
+   "line": 28
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "os",
+   "how": "import",
+   "line": 28
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "re",
+   "how": "import",
+   "line": 28
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "sys",
+   "how": "import",
+   "line": 28
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "time",
+   "how": "import",
+   "line": 28
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "duckdb",
+   "how": "import",
+   "line": 29
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "reads_source",
+   "line": 16
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "glob",
+   "how": "import",
+   "line": 97
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 20
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 22
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "duckdb",
+   "how": "import",
+   "line": 82
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "reads_source",
+   "line": 197
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "shell",
+   "line": 25
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "collections",
+   "how": "import",
+   "line": 8
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "gzip",
+   "how": "import",
+   "line": 8
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "hashlib",
+   "how": "import",
+   "line": 8
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "json",
+   "how": "import",
+   "line": 8
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "os",
+   "how": "import",
+   "line": 8
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "signal",
+   "how": "import",
+   "line": 8
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "subprocess",
+   "how": "import",
+   "line": 8
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "sys",
+   "how": "import",
+   "line": 8
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "time",
+   "how": "import",
+   "line": 8
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "zlib",
+   "how": "import",
+   "line": 8
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "multiprocessing",
+   "how": "import",
+   "line": 9
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "duckdb",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 62
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 116
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "shell",
+   "line": 26
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "shell",
+   "line": 21
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "collections",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "hashlib",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "json",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "multiprocessing",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "os",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "signal",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "sys",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "time",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "numpy",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "tokenizers",
+   "how": "import",
+   "line": 51
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "gc",
+   "how": "import",
+   "line": 97
+  },
+  {
+   "from": "<working folder, not published>",
+   "to": "<working folder, not published>",
+   "how": "reads_source",
+   "line": 110
+  }
+ ],
+ "violations": [
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "build_all_r3.sh"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "closeout_parse_r2.py"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 24,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 24,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.expanduser('$NVDORACLE_WORK/refetch'))"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 24,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, RP)"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 24,
+   "rule": "unresolved",
+   "detail": "sys.path entry RP"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>"
+  },
+  {
+   "file": "$NVDORACLE_WORK/refetch/refetch_common.py",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "$NVDORACLE_WORK/refetch/refetch_common.py"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 77,
+   "rule": "unresolved",
+   "detail": "import refs_parse"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 121,
+   "rule": "monkey_patch",
+   "detail": "rc.ROOT = ..."
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 160,
+   "rule": "unresolved",
+   "detail": "import refs_parse"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 209,
+   "rule": "reads_source",
+   "detail": "open(__file__, 'rb')"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "merge_parsed_r3.py"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 17,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 125,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 69,
+   "rule": "reads_source",
+   "detail": "open(__file__, 'rb')"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "refs_sections_rev10t.py"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 24,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 25,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.expanduser('<working folder, not published>'))"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 67,
+   "rule": "reads_source",
+   "detail": "open(os.path.expanduser('<working folder, not published>'))"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 68,
+   "rule": "exec_eval",
+   "detail": "eval(src.split('RULES = ', 1)[1].split('\\n]\\n', 1)[0] + '\\n]', {'re': re})"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 71,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.expanduser('<working folder, not published>'))"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "clean_sections_rev4s.py"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 31,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 193,
+   "rule": "reads_source",
+   "detail": "open(__file__, 'rb')"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "cve_tiers_inventory_r2.py"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 16,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 73,
+   "rule": "reads_source",
+   "detail": "open(__file__, 'rb')"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "refetch_outcome_r2.py"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 31,
+   "rule": "reads_source",
+   "detail": "open(__file__, 'rb')"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "chain_fresh_r8.sh"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "mask_vectors_r5.py"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 7,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.expanduser('<working folder, not published>'))"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 9,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, M4)"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "mask_vectors_r4.py"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 11,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, PX)"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "mask_vectors_r3.py"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 11,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, R2)"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 11,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, PX)"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "mask_vectors_r2.py"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 15,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, T)"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 17,
+   "rule": "retired_module",
+   "detail": "cvss_scan"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 19,
+   "rule": "hash_assert",
+   "detail": "hashlib.sha256(open(_v1.__file__, 'rb').read()).hexdigest()[:8] == V1_SHA8"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 19,
+   "rule": "reads_source",
+   "detail": "open(_v1.__file__, 'rb')"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 20,
+   "rule": "hash_assert",
+   "detail": "cvss_scan.source_fingerprint() == SCAN_FP"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 13,
+   "rule": "retired_module",
+   "detail": "pyrx"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 13,
+   "rule": "retired_module",
+   "detail": "rustre"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 17,
+   "rule": "retired_module",
+   "detail": "pyrx"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 16,
+   "rule": "hash_assert",
+   "detail": "_sha8(_r2.__file__) == R2_SHA8"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 17,
+   "rule": "hash_assert",
+   "detail": "pyrx.source_fingerprint() == PYRX_FP"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 18,
+   "rule": "hash_assert",
+   "detail": "_sha8(rustre.__file__) == RUSTRE_SHA8"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 22,
+   "rule": "monkey_patch",
+   "detail": "_v1.VEC = ..."
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 13,
+   "rule": "unresolved",
+   "detail": "import fastre"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 15,
+   "rule": "hash_assert",
+   "detail": "hashlib.sha256(open(_r3.__file__, 'rb').read()).hexdigest()[:8] == R3_SHA8"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 15,
+   "rule": "reads_source",
+   "detail": "open(_r3.__file__, 'rb')"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 31,
+   "rule": "monkey_patch",
+   "detail": "_v1.mask_spans = ..."
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 15,
+   "rule": "reads_source",
+   "detail": "open(v1.__file__)"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 11,
+   "rule": "hash_assert",
+   "detail": "_sha8(maskrs_py._r4.__file__) == R4_SHA8"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 12,
+   "rule": "hash_assert",
+   "detail": "maskrs_py.fingerprint() == KERNEL_FP"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 13,
+   "rule": "hash_assert",
+   "detail": "_sha8(maskrs_py.__file__) == MASKRS_PY_SHA8"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "build_evidence_r3.py"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 12,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, HERE)"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "build_evidence_r2.py"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 22,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, HERE)"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 23,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(1, os.path.expanduser('<working folder, not published>'))"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 66,
+   "rule": "reads_source",
+   "detail": "open(os.path.abspath(__file__), 'rb')"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 49,
+   "rule": "monkey_patch",
+   "detail": "e2.BOILER = ..."
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 79,
+   "rule": "monkey_patch",
+   "detail": "e2.IDX = ..."
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 82,
+   "rule": "monkey_patch",
+   "detail": "e2.SPLIT_OF = ..."
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 158,
+   "rule": "monkey_patch",
+   "detail": "e2.CVE_DOCS = ..."
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "build_base_r4.py"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 21,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.expanduser('<working folder, not published>'))"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 24,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.expanduser('<working folder, not published>'))"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 25,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.expanduser('<working folder, not published>'))"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 26,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.expanduser('<working folder, not published>'))"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 31,
+   "rule": "reads_source",
+   "detail": "open(blocksplit.__file__, 'rb')"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 184,
+   "rule": "reads_source",
+   "detail": "open(__file__, 'rb')"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "build_index_r2.py"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 44,
+   "rule": "dynamic_load",
+   "detail": "__import__('hashlib')"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 44,
+   "rule": "reads_source",
+   "detail": "open(__file__, 'rb')"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 54,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "clean_layer_r3.py"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 20,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, HERE)"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 20,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.join(HERE, '..'))"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 20,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 22,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.expanduser('<working folder, not published>'))"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "mask_layer_r2.py"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 8,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, TS)"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 18,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, d)"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 18,
+   "rule": "unresolved",
+   "detail": "sys.path entry d"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 19,
+   "rule": "dynamic_load",
+   "detail": "importlib.util.spec_from_file_location('masker', path)"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 19,
+   "rule": "unresolved",
+   "detail": "loaded by path path"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 13,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, HERE)"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "audit_merged_r4.py"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 18,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, H)"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 19,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.expanduser('<working folder, not published>'))"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 19,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.expanduser('<working folder, not published>'))"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 11,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, T)"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 16,
+   "rule": "reads_source",
+   "detail": "open(LS_PATH)"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "versioned_file",
+   "detail": "leak_scan_r1.py"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 30,
+   "rule": "monkey_patch",
+   "detail": "sys.argv = ..."
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 18,
+   "rule": "exec_eval",
+   "detail": "exec(_src[_src.index('S = r\"\\\\s*\"'):_src.index('if STRONG_ONLY:\\n    CLASSES')], _ns)"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 19,
+   "rule": "exec_eval",
+   "detail": "exec(_src[_src.index('SEP = r\"'):_src.index('def q(p)')], _ns)"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 26,
+   "rule": "exec_eval",
+   "detail": "exec(_s[_s.index('W = {\"AV\"'):_s.index('nv = {}')], _ns)"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 27,
+   "rule": "exec_eval",
+   "detail": "exec(_s[_s.index('ANCH = re.compile'):_s.index('cand = ')], _ns)"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 196,
+   "rule": "reads_source",
+   "detail": "open(la.__file__, 'rb')"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 197,
+   "rule": "reads_source",
+   "detail": "open(__file__, 'rb')"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 13,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, HERE)"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 13,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.join(HERE, '..'))"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 0,
+   "rule": "outside_repo",
+   "detail": "<working folder, not published>"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 16,
+   "rule": "sys_path_edit",
+   "detail": "sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))"
+  },
+  {
+   "file": "<working folder, not published>",
+   "line": 110,
+   "rule": "reads_source",
+   "detail": "open(__file__, 'rb')"
+  }
+ ],
+ "tool_sha8": "9ae14b4c"
+}

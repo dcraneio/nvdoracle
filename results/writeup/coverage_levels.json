@@ -1,0 +1,248 @@
+{
+ "script": "analysis/writeup/coverage_levels.py",
+ "script_sha256": "1b0f1e8c874a2bd77e3b303cfd180a7f71897924b4e7c7b4169df92467566d8e",
+ "inputs_sha256": {
+  "oof_composed_cves.jsonl.gz": "1a2562f4100a968b9cdbebab560f355b47ee2cdc7233f6f4b99d387cd71f299a",
+  "pm_oof_cves.jsonl.gz": "8bc980aa6e2e28a0b2ce94976fbcef0fb23b10d03408d7894cd45c53c0aedcbd",
+  "pm_rows_oof.npz": "0538318c1ccac9087e4d9cdb2fce4572ced4671ec0c8e23d4fc866260ea72b52",
+  "lines.json": "01358e62c7786cc51ac7ae1895039663b5b6052a796c9dd1929f16e149c15798",
+  "arb_cves.jsonl.gz": "27a007ce9ddcb67d64069db1e3f018bd16d6ae40816b810e9de3813aa892ed0f",
+  "conf_cves.jsonl.gz": "4bbe1118ceb14d18c772360a3d9264bdd91402e0073876a1f9d9380ce283c48b"
+ },
+ "levels": [
+  0.85,
+  0.9,
+  0.95,
+  0.98,
+  0.99
+ ],
+ "populations": {
+  "training": {
+   "whole p_exact": {
+    "n": 138785,
+    "coverage_at_acc_85_pct": 70.7079,
+    "coverage_at_acc_90_pct": 57.8809,
+    "coverage_at_acc_95_pct": 40.1398,
+    "coverage_at_acc_98_pct": 24.9105,
+    "coverage_at_acc_99_pct": 17.3996
+   },
+   "AV": {
+    "n": 138785,
+    "coverage_at_acc_85_pct": 100.0,
+    "coverage_at_acc_90_pct": 100.0,
+    "coverage_at_acc_95_pct": 100.0,
+    "coverage_at_acc_98_pct": 91.899,
+    "coverage_at_acc_99_pct": 84.0509
+   },
+   "AC": {
+    "n": 138785,
+    "coverage_at_acc_85_pct": 100.0,
+    "coverage_at_acc_90_pct": 100.0,
+    "coverage_at_acc_95_pct": 100.0,
+    "coverage_at_acc_98_pct": 99.7557,
+    "coverage_at_acc_99_pct": 95.341
+   },
+   "PR": {
+    "n": 138785,
+    "coverage_at_acc_85_pct": 100.0,
+    "coverage_at_acc_90_pct": 98.5006,
+    "coverage_at_acc_95_pct": 82.8994,
+    "coverage_at_acc_98_pct": 63.6899,
+    "coverage_at_acc_99_pct": 50.0234
+   },
+   "UI": {
+    "n": 138785,
+    "coverage_at_acc_85_pct": 100.0,
+    "coverage_at_acc_90_pct": 100.0,
+    "coverage_at_acc_95_pct": 100.0,
+    "coverage_at_acc_98_pct": 95.336,
+    "coverage_at_acc_99_pct": 88.5225
+   },
+   "S": {
+    "n": 138785,
+    "coverage_at_acc_85_pct": 100.0,
+    "coverage_at_acc_90_pct": 100.0,
+    "coverage_at_acc_95_pct": 100.0,
+    "coverage_at_acc_98_pct": 99.0186,
+    "coverage_at_acc_99_pct": 94.4879
+   },
+   "C": {
+    "n": 138785,
+    "coverage_at_acc_85_pct": 100.0,
+    "coverage_at_acc_90_pct": 100.0,
+    "coverage_at_acc_95_pct": 89.6423,
+    "coverage_at_acc_98_pct": 74.6572,
+    "coverage_at_acc_99_pct": 63.7482
+   },
+   "I": {
+    "n": 138785,
+    "coverage_at_acc_85_pct": 100.0,
+    "coverage_at_acc_90_pct": 100.0,
+    "coverage_at_acc_95_pct": 91.8882,
+    "coverage_at_acc_98_pct": 77.7008,
+    "coverage_at_acc_99_pct": 66.7723
+   },
+   "A": {
+    "n": 138785,
+    "coverage_at_acc_85_pct": 100.0,
+    "coverage_at_acc_90_pct": 100.0,
+    "coverage_at_acc_95_pct": 94.7847,
+    "coverage_at_acc_98_pct": 81.8302,
+    "coverage_at_acc_99_pct": 71.1777
+   }
+  },
+  "scored_2025": {
+   "whole p_exact": {
+    "n": 23204,
+    "coverage_at_acc_85_pct": 84.1234,
+    "coverage_at_acc_90_pct": 71.6514,
+    "coverage_at_acc_95_pct": 54.4173,
+    "coverage_at_acc_98_pct": 37.7349,
+    "coverage_at_acc_99_pct": 28.3356
+   },
+   "AV": {
+    "n": 23204,
+    "coverage_at_acc_85_pct": 100.0,
+    "coverage_at_acc_90_pct": 100.0,
+    "coverage_at_acc_95_pct": 100.0,
+    "coverage_at_acc_98_pct": 99.5733,
+    "coverage_at_acc_99_pct": 97.0221
+   },
+   "AC": {
+    "n": 23204,
+    "coverage_at_acc_85_pct": 100.0,
+    "coverage_at_acc_90_pct": 100.0,
+    "coverage_at_acc_95_pct": 100.0,
+    "coverage_at_acc_98_pct": 100.0,
+    "coverage_at_acc_99_pct": 97.2462
+   },
+   "PR": {
+    "n": 23204,
+    "coverage_at_acc_85_pct": 100.0,
+    "coverage_at_acc_90_pct": 100.0,
+    "coverage_at_acc_95_pct": 92.0315,
+    "coverage_at_acc_98_pct": 79.7276,
+    "coverage_at_acc_99_pct": 72.0953
+   },
+   "UI": {
+    "n": 23204,
+    "coverage_at_acc_85_pct": 100.0,
+    "coverage_at_acc_90_pct": 100.0,
+    "coverage_at_acc_95_pct": 100.0,
+    "coverage_at_acc_98_pct": 99.8578,
+    "coverage_at_acc_99_pct": 96.9703
+   },
+   "S": {
+    "n": 23204,
+    "coverage_at_acc_85_pct": 100.0,
+    "coverage_at_acc_90_pct": 100.0,
+    "coverage_at_acc_95_pct": 100.0,
+    "coverage_at_acc_98_pct": 100.0,
+    "coverage_at_acc_99_pct": 97.6254
+   },
+   "C": {
+    "n": 23204,
+    "coverage_at_acc_85_pct": 100.0,
+    "coverage_at_acc_90_pct": 100.0,
+    "coverage_at_acc_95_pct": 92.609,
+    "coverage_at_acc_98_pct": 76.3489,
+    "coverage_at_acc_99_pct": 66.5704
+   },
+   "I": {
+    "n": 23204,
+    "coverage_at_acc_85_pct": 100.0,
+    "coverage_at_acc_90_pct": 100.0,
+    "coverage_at_acc_95_pct": 94.1476,
+    "coverage_at_acc_98_pct": 79.9129,
+    "coverage_at_acc_99_pct": 70.7292
+   },
+   "A": {
+    "n": 23204,
+    "coverage_at_acc_85_pct": 100.0,
+    "coverage_at_acc_90_pct": 100.0,
+    "coverage_at_acc_95_pct": 98.6468,
+    "coverage_at_acc_98_pct": 88.5666,
+    "coverage_at_acc_99_pct": 80.8654
+   }
+  },
+  "test_2026": {
+   "whole p_exact": {
+    "n": 14833,
+    "coverage_at_acc_85_pct": 41.5088,
+    "coverage_at_acc_90_pct": 28.9759,
+    "coverage_at_acc_95_pct": 6.3507,
+    "coverage_at_acc_98_pct": 4.0113,
+    "coverage_at_acc_99_pct": 3.9237
+   },
+   "AV": {
+    "n": 14833,
+    "coverage_at_acc_85_pct": 100.0,
+    "coverage_at_acc_90_pct": 100.0,
+    "coverage_at_acc_95_pct": 100.0,
+    "coverage_at_acc_98_pct": 90.7234,
+    "coverage_at_acc_99_pct": 84.1502
+   },
+   "AC": {
+    "n": 14833,
+    "coverage_at_acc_85_pct": 100.0,
+    "coverage_at_acc_90_pct": 100.0,
+    "coverage_at_acc_95_pct": 100.0,
+    "coverage_at_acc_98_pct": 93.4268,
+    "coverage_at_acc_99_pct": 81.4603
+   },
+   "PR": {
+    "n": 14833,
+    "coverage_at_acc_85_pct": 100.0,
+    "coverage_at_acc_90_pct": 94.701,
+    "coverage_at_acc_95_pct": 77.2804,
+    "coverage_at_acc_98_pct": 56.1181,
+    "coverage_at_acc_99_pct": 33.7423
+   },
+   "UI": {
+    "n": 14833,
+    "coverage_at_acc_85_pct": 100.0,
+    "coverage_at_acc_90_pct": 100.0,
+    "coverage_at_acc_95_pct": 99.3258,
+    "coverage_at_acc_98_pct": 89.4897,
+    "coverage_at_acc_99_pct": 78.44
+   },
+   "S": {
+    "n": 14833,
+    "coverage_at_acc_85_pct": 100.0,
+    "coverage_at_acc_90_pct": 100.0,
+    "coverage_at_acc_95_pct": 100.0,
+    "coverage_at_acc_98_pct": 89.7593,
+    "coverage_at_acc_99_pct": 79.9097
+   },
+   "C": {
+    "n": 14833,
+    "coverage_at_acc_85_pct": 100.0,
+    "coverage_at_acc_90_pct": 92.4021,
+    "coverage_at_acc_95_pct": 74.3343,
+    "coverage_at_acc_98_pct": 51.972,
+    "coverage_at_acc_99_pct": 36.021
+   },
+   "I": {
+    "n": 14833,
+    "coverage_at_acc_85_pct": 100.0,
+    "coverage_at_acc_90_pct": 94.3504,
+    "coverage_at_acc_95_pct": 75.0017,
+    "coverage_at_acc_98_pct": 52.6866,
+    "coverage_at_acc_99_pct": 39.2234
+   },
+   "A": {
+    "n": 14833,
+    "coverage_at_acc_85_pct": 100.0,
+    "coverage_at_acc_90_pct": 100.0,
+    "coverage_at_acc_95_pct": 85.8087,
+    "coverage_at_acc_98_pct": 67.3903,
+    "coverage_at_acc_99_pct": 54.5068
+   }
+  }
+ },
+ "check_vs_risk_coverage": {
+  "pass": true,
+  "mismatches": []
+ },
+ "seconds": 6.11
+}

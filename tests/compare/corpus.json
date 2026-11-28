@@ -1,0 +1,150 @@
+{
+ "chain": "corpus (harness/refs closeout rebuild)",
+ "note": "2026-10-25",
+ "ignore_files": [
+  "*.log",
+  "timings.txt"
+ ],
+ "items": [
+  {
+   "name": "parse-merge line store",
+   "path": "parsed-merged",
+   "kind": "table"
+  },
+  {
+   "name": "closeout parse extra CVEs",
+   "path": "parsed-closeout.jsonl.zst.cve_extra.jsonl",
+   "kind": "lines"
+  },
+  {
+   "name": "closeout parse summary",
+   "path": "parsed-closeout.jsonl.zst.summary.json",
+   "kind": "json",
+   "ignore": []
+  },
+  {
+   "name": "merge summary",
+   "path": "merge_summary.json",
+   "kind": "json",
+   "ignore": []
+  },
+  {
+   "name": "builder skips",
+   "path": "skips.jsonl.gz",
+   "kind": "lines"
+  },
+  {
+   "name": "cleaned sections",
+   "path": "sections-clean.jsonl.gz",
+   "kind": "lines"
+  },
+  {
+   "name": "cleaned sections, duplicates",
+   "path": "sections-clean-dups.jsonl.gz",
+   "kind": "lines"
+  },
+  {
+   "name": "cleaned sections, dropped",
+   "path": "sections-clean.dropped.jsonl.gz",
+   "kind": "lines"
+  },
+  {
+   "name": "cleaner summary",
+   "path": "sections-clean.summary.json",
+   "kind": "json",
+   "ignore": []
+  },
+  {
+   "name": "backlog ids",
+   "path": "backlog-ids.jsonl.gz",
+   "kind": "lines"
+  },
+  {
+   "name": "legacy ids",
+   "path": "legacy-ids.jsonl.gz",
+   "kind": "lines"
+  },
+  {
+   "name": "backlog split",
+   "path": "backlog-split.json",
+   "kind": "json",
+   "ignore": []
+  },
+  {
+   "name": "legacy split",
+   "path": "legacy-split.json",
+   "kind": "json",
+   "ignore": []
+  },
+  {
+   "name": "tiers",
+   "path": "tiers.parquet",
+   "kind": "table"
+  },
+  {
+   "name": "tiers summary",
+   "path": "tiers.json",
+   "kind": "json",
+   "ignore": []
+  },
+  {
+   "name": "tiers, backlog",
+   "path": "tiers-backlog.parquet",
+   "kind": "table"
+  },
+  {
+   "name": "tiers summary, backlog",
+   "path": "tiers-backlog.json",
+   "kind": "json",
+   "ignore": []
+  },
+  {
+   "name": "tiers, legacy",
+   "path": "tiers-legacy.parquet",
+   "kind": "table"
+  },
+  {
+   "name": "tiers summary, legacy",
+   "path": "tiers-legacy.json",
+   "kind": "json",
+   "ignore": []
+  },
+  {
+   "name": "outcome per CVE",
+   "path": "outcome.json.cves.parquet",
+   "kind": "table"
+  },
+  {
+   "name": "outcome",
+   "path": "outcome.json",
+   "kind": "json",
+   "ignore": []
+  },
+  {
+   "name": "outcome vs 1010 per CVE",
+   "path": "outcome-vs-1010.json.cves.parquet",
+   "kind": "table"
+  },
+  {
+   "name": "outcome vs 1010",
+   "path": "outcome-vs-1010.json",
+   "kind": "json",
+   "ignore": []
+  }
+ ],
+ "json_ignore": [
+  "(^|/)seconds$",
+  "_s$",
+  "/phase_s/",
+  "_utc$",
+  "sha256_8$",
+  "/cache_key$",
+  "/kernel$",
+  "/built_by$",
+  "^/masker$",
+  "(^|/)script$",
+  "_sha256$",
+  "/masker_key$",
+  "/blocksplit$"
+ ]
+}

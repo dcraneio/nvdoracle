@@ -1,0 +1,15 @@
+{
+ "input_pull": "data/nvd/cves-20260926",
+ "input_manifest_sha256": "11c4ad4528398bd477848923f875b1cc10dcb61ce32ff85c9eca782f14b2f405",
+ "script_sha256": "1becad893db8649002df6d66ea82cea89f723387c43ad94cf44720696659c827",
+ "output_sha256": "c4b0d5db1367e87e7e618b4899125a021fbe408459f381228be4b3dcc0eaa591",
+ "counts": {
+  "cves": 398385,
+  "rejected": 18412,
+  "nvd_v31": 154617,
+  "nvd_v31_multiple_entries": 0,
+  "no_en_description": 0,
+  "nvd_v30_only": 41536,
+  "cna_v31_also_present": 78759
+ }
+}

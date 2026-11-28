@@ -1,0 +1,466 @@
+{
+ "cves": 138785,
+ "exact_in_candidates": 126264,
+ "metrics": {
+  "PR": {
+   "all": {
+    "n": 138785,
+    "gold_acc_base": 88.6342,
+    "gold_acc_graded": 88.8172,
+    "gold_net": 254,
+    "serve_acc_base": 89.0658,
+    "serve_acc_graded": 89.1213,
+    "serve_gains": 1406,
+    "serve_losses": 1329,
+    "serve_net": 77,
+    "serve_points": 0.0555
+   },
+   "exact_in_cands": {
+    "n": 126264,
+    "gold_acc_base": 91.452,
+    "gold_acc_graded": 91.4631,
+    "gold_net": 14,
+    "serve_acc_base": 91.7577,
+    "serve_acc_graded": 91.757,
+    "serve_gains": 1185,
+    "serve_losses": 1186,
+    "serve_net": -1,
+    "serve_points": -0.0008
+   },
+   "no_exact_cand": {
+    "n": 12521,
+    "gold_acc_base": 60.2188,
+    "gold_acc_graded": 62.1356,
+    "gold_net": 240,
+    "serve_acc_base": 61.92,
+    "serve_acc_graded": 62.5429,
+    "serve_gains": 221,
+    "serve_losses": 143,
+    "serve_net": 78,
+    "serve_points": 0.623
+   },
+   "2025": {
+    "n": 23204,
+    "gold_acc_base": 91.4713,
+    "gold_acc_graded": 91.6911,
+    "gold_net": 51,
+    "serve_acc_base": 91.8376,
+    "serve_acc_graded": 91.9367,
+    "serve_gains": 219,
+    "serve_losses": 196,
+    "serve_net": 23,
+    "serve_points": 0.0991
+   },
+   "serve_net_per_fold": {
+    "0": 43,
+    "1": 19,
+    "2": 11,
+    "3": 21,
+    "4": -17
+   }
+  },
+  "C": {
+   "all": {
+    "n": 138785,
+    "gold_acc_base": 90.6323,
+    "gold_acc_graded": 90.8506,
+    "gold_net": 303,
+    "serve_acc_base": 90.9335,
+    "serve_acc_graded": 90.976,
+    "serve_gains": 1338,
+    "serve_losses": 1279,
+    "serve_net": 59,
+    "serve_points": 0.0425
+   },
+   "exact_in_cands": {
+    "n": 126264,
+    "gold_acc_base": 93.3227,
+    "gold_acc_graded": 93.3655,
+    "gold_net": 54,
+    "serve_acc_base": 93.508,
+    "serve_acc_graded": 93.4819,
+    "serve_gains": 1079,
+    "serve_losses": 1112,
+    "serve_net": -33,
+    "serve_points": -0.0261
+   },
+   "no_exact_cand": {
+    "n": 12521,
+    "gold_acc_base": 63.5013,
+    "gold_acc_graded": 65.49,
+    "gold_net": 249,
+    "serve_acc_base": 64.9708,
+    "serve_acc_graded": 65.7056,
+    "serve_gains": 259,
+    "serve_losses": 167,
+    "serve_net": 92,
+    "serve_points": 0.7348
+   },
+   "2025": {
+    "n": 23204,
+    "gold_acc_base": 91.6782,
+    "gold_acc_graded": 91.8592,
+    "gold_net": 42,
+    "serve_acc_base": 91.9583,
+    "serve_acc_graded": 91.9798,
+    "serve_gains": 183,
+    "serve_losses": 178,
+    "serve_net": 5,
+    "serve_points": 0.0215
+   },
+   "serve_net_per_fold": {
+    "0": 16,
+    "1": -21,
+    "2": 11,
+    "3": 25,
+    "4": 28
+   }
+  },
+  "I": {
+   "all": {
+    "n": 138785,
+    "gold_acc_base": 91.2836,
+    "gold_acc_graded": 91.6122,
+    "gold_net": 456,
+    "serve_acc_base": 91.5574,
+    "serve_acc_graded": 91.7124,
+    "serve_gains": 1306,
+    "serve_losses": 1091,
+    "serve_net": 215,
+    "serve_points": 0.1549
+   },
+   "exact_in_cands": {
+    "n": 126264,
+    "gold_acc_base": 94.1084,
+    "gold_acc_graded": 94.2398,
+    "gold_net": 166,
+    "serve_acc_base": 94.2343,
+    "serve_acc_graded": 94.3167,
+    "serve_gains": 1063,
+    "serve_losses": 959,
+    "serve_net": 104,
+    "serve_points": 0.0824
+   },
+   "no_exact_cand": {
+    "n": 12521,
+    "gold_acc_base": 62.7985,
+    "gold_acc_graded": 65.1146,
+    "gold_net": 290,
+    "serve_acc_base": 64.5635,
+    "serve_acc_graded": 65.45,
+    "serve_gains": 243,
+    "serve_losses": 132,
+    "serve_net": 111,
+    "serve_points": 0.8865
+   },
+   "2025": {
+    "n": 23204,
+    "gold_acc_base": 92.1781,
+    "gold_acc_graded": 92.4668,
+    "gold_net": 67,
+    "serve_acc_base": 92.4108,
+    "serve_acc_graded": 92.5832,
+    "serve_gains": 184,
+    "serve_losses": 144,
+    "serve_net": 40,
+    "serve_points": 0.1724
+   },
+   "serve_net_per_fold": {
+    "0": 67,
+    "1": 34,
+    "2": 20,
+    "3": 40,
+    "4": 54
+   }
+  },
+  "A": {
+   "all": {
+    "n": 138785,
+    "gold_acc_base": 92.4142,
+    "gold_acc_graded": 92.6966,
+    "gold_net": 392,
+    "serve_acc_base": 92.6591,
+    "serve_acc_graded": 92.7874,
+    "serve_gains": 1137,
+    "serve_losses": 959,
+    "serve_net": 178,
+    "serve_points": 0.1283
+   },
+   "exact_in_cands": {
+    "n": 126264,
+    "gold_acc_base": 94.9526,
+    "gold_acc_graded": 95.1134,
+    "gold_net": 203,
+    "serve_acc_base": 95.134,
+    "serve_acc_graded": 95.1974,
+    "serve_gains": 919,
+    "serve_losses": 839,
+    "serve_net": 80,
+    "serve_points": 0.0634
+   },
+   "no_exact_cand": {
+    "n": 12521,
+    "gold_acc_base": 66.8157,
+    "gold_acc_graded": 68.3252,
+    "gold_net": 189,
+    "serve_acc_base": 67.7023,
+    "serve_acc_graded": 68.4849,
+    "serve_gains": 218,
+    "serve_losses": 120,
+    "serve_net": 98,
+    "serve_points": 0.7827
+   },
+   "2025": {
+    "n": 23204,
+    "gold_acc_base": 93.8243,
+    "gold_acc_graded": 94.1088,
+    "gold_net": 66,
+    "serve_acc_base": 94.1088,
+    "serve_acc_graded": 94.2338,
+    "serve_gains": 142,
+    "serve_losses": 113,
+    "serve_net": 29,
+    "serve_points": 0.125
+   },
+   "serve_net_per_fold": {
+    "0": 48,
+    "1": 26,
+    "2": 33,
+    "3": 19,
+    "4": 52
+   }
+  },
+  "AV": {
+   "all": {
+    "n": 138785,
+    "gold_acc_base": 94.5448,
+    "gold_acc_graded": 94.7429,
+    "gold_net": 275,
+    "serve_acc_base": 95.0441,
+    "serve_acc_graded": 95.1227,
+    "serve_gains": 590,
+    "serve_losses": 481,
+    "serve_net": 109,
+    "serve_points": 0.0785
+   },
+   "exact_in_cands": {
+    "n": 126264,
+    "gold_acc_base": 96.444,
+    "gold_acc_graded": 96.5374,
+    "gold_net": 118,
+    "serve_acc_base": 96.8067,
+    "serve_acc_graded": 96.8796,
+    "serve_gains": 506,
+    "serve_losses": 414,
+    "serve_net": 92,
+    "serve_points": 0.0729
+   },
+   "no_exact_cand": {
+    "n": 12521,
+    "gold_acc_base": 75.3933,
+    "gold_acc_graded": 76.6472,
+    "gold_net": 157,
+    "serve_acc_base": 77.2702,
+    "serve_acc_graded": 77.406,
+    "serve_gains": 84,
+    "serve_losses": 67,
+    "serve_net": 17,
+    "serve_points": 0.1358
+   },
+   "2025": {
+    "n": 23204,
+    "gold_acc_base": 97.4487,
+    "gold_acc_graded": 97.578,
+    "gold_net": 30,
+    "serve_acc_base": 97.6168,
+    "serve_acc_graded": 97.647,
+    "serve_gains": 44,
+    "serve_losses": 37,
+    "serve_net": 7,
+    "serve_points": 0.0302
+   },
+   "serve_net_per_fold": {
+    "0": 16,
+    "1": 23,
+    "2": 26,
+    "3": 18,
+    "4": 26
+   }
+  },
+  "AC": {
+   "all": {
+    "n": 138785,
+    "gold_acc_base": 97.7534,
+    "gold_acc_graded": 97.7865,
+    "gold_net": 46,
+    "serve_acc_base": 97.855,
+    "serve_acc_graded": 97.8614,
+    "serve_gains": 121,
+    "serve_losses": 112,
+    "serve_net": 9,
+    "serve_points": 0.0065
+   },
+   "exact_in_cands": {
+    "n": 126264,
+    "gold_acc_base": 98.7526,
+    "gold_acc_graded": 98.7724,
+    "gold_net": 25,
+    "serve_acc_base": 98.8342,
+    "serve_acc_graded": 98.8342,
+    "serve_gains": 97,
+    "serve_losses": 97,
+    "serve_net": 0,
+    "serve_points": 0.0
+   },
+   "no_exact_cand": {
+    "n": 12521,
+    "gold_acc_base": 87.6767,
+    "gold_acc_graded": 87.8444,
+    "gold_net": 21,
+    "serve_acc_base": 87.9802,
+    "serve_acc_graded": 88.0521,
+    "serve_gains": 24,
+    "serve_losses": 15,
+    "serve_net": 9,
+    "serve_points": 0.0719
+   },
+   "2025": {
+    "n": 23204,
+    "gold_acc_base": 97.9917,
+    "gold_acc_graded": 98.0391,
+    "gold_net": 11,
+    "serve_acc_base": 98.121,
+    "serve_acc_graded": 98.1253,
+    "serve_gains": 29,
+    "serve_losses": 28,
+    "serve_net": 1,
+    "serve_points": 0.0043
+   },
+   "serve_net_per_fold": {
+    "0": 0,
+    "1": 6,
+    "2": 0,
+    "3": -4,
+    "4": 7
+   }
+  },
+  "UI": {
+   "all": {
+    "n": 138785,
+    "gold_acc_base": 96.0868,
+    "gold_acc_graded": 96.1847,
+    "gold_net": 136,
+    "serve_acc_base": 96.3188,
+    "serve_acc_graded": 96.3296,
+    "serve_gains": 356,
+    "serve_losses": 341,
+    "serve_net": 15,
+    "serve_points": 0.0108
+   },
+   "exact_in_cands": {
+    "n": 126264,
+    "gold_acc_base": 97.472,
+    "gold_acc_graded": 97.4735,
+    "gold_net": 2,
+    "serve_acc_base": 97.6153,
+    "serve_acc_graded": 97.6003,
+    "serve_gains": 277,
+    "serve_losses": 296,
+    "serve_net": -19,
+    "serve_points": -0.015
+   },
+   "no_exact_cand": {
+    "n": 12521,
+    "gold_acc_base": 82.118,
+    "gold_acc_graded": 83.1882,
+    "gold_net": 134,
+    "serve_acc_base": 83.2441,
+    "serve_acc_graded": 83.5157,
+    "serve_gains": 79,
+    "serve_losses": 45,
+    "serve_net": 34,
+    "serve_points": 0.2715
+   },
+   "2025": {
+    "n": 23204,
+    "gold_acc_base": 97.6728,
+    "gold_acc_graded": 97.8409,
+    "gold_net": 39,
+    "serve_acc_base": 97.8754,
+    "serve_acc_graded": 97.9271,
+    "serve_gains": 48,
+    "serve_losses": 36,
+    "serve_net": 12,
+    "serve_points": 0.0517
+   },
+   "serve_net_per_fold": {
+    "0": 10,
+    "1": -4,
+    "2": 6,
+    "3": -1,
+    "4": 4
+   }
+  },
+  "S": {
+   "all": {
+    "n": 138785,
+    "gold_acc_base": 97.2735,
+    "gold_acc_graded": 97.3772,
+    "gold_net": 144,
+    "serve_acc_base": 97.4133,
+    "serve_acc_graded": 97.4507,
+    "serve_gains": 197,
+    "serve_losses": 145,
+    "serve_net": 52,
+    "serve_points": 0.0375
+   },
+   "exact_in_cands": {
+    "n": 126264,
+    "gold_acc_base": 98.6188,
+    "gold_acc_graded": 98.6607,
+    "gold_net": 53,
+    "serve_acc_base": 98.7083,
+    "serve_acc_graded": 98.7344,
+    "serve_gains": 154,
+    "serve_losses": 121,
+    "serve_net": 33,
+    "serve_points": 0.0261
+   },
+   "no_exact_cand": {
+    "n": 12521,
+    "gold_acc_base": 83.7074,
+    "gold_acc_graded": 84.4342,
+    "gold_net": 91,
+    "serve_acc_base": 84.3543,
+    "serve_acc_graded": 84.506,
+    "serve_gains": 43,
+    "serve_losses": 24,
+    "serve_net": 19,
+    "serve_points": 0.1517
+   },
+   "2025": {
+    "n": 23204,
+    "gold_acc_base": 98.0176,
+    "gold_acc_graded": 98.1081,
+    "gold_net": 21,
+    "serve_acc_base": 98.1469,
+    "serve_acc_graded": 98.2072,
+    "serve_gains": 32,
+    "serve_losses": 18,
+    "serve_net": 14,
+    "serve_points": 0.0603
+   },
+   "serve_net_per_fold": {
+    "0": 15,
+    "1": -1,
+    "2": 9,
+    "3": 13,
+    "4": 16
+   }
+  }
+ },
+ "gold_exact_vector": {
+  "base": 97040,
+  "graded": 96405
+ }
+}

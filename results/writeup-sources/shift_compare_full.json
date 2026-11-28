@@ -1,0 +1,287 @@
+{
+ "cves": 14833,
+ "a_vs_verified_pick_differs": 0,
+ "verified_cves": 14833,
+ "metrics": {
+  "PR": {
+   "a": {
+    "serve_acc": 87.4739,
+    "gold_acc": 87.3525,
+    "overrides": 99,
+    "vs_a": {
+     "gains": 0,
+     "losses": 0,
+     "net": 0,
+     "points": 0.0
+    }
+   },
+   "b": {
+    "serve_acc": 87.5143,
+    "gold_acc": 87.3795,
+    "overrides": 96,
+    "vs_a": {
+     "gains": 49,
+     "losses": 43,
+     "net": 6,
+     "points": 0.0405
+    }
+   },
+   "c": {
+    "serve_acc": 87.7435,
+    "gold_acc": 87.548,
+    "overrides": 72,
+    "vs_a": {
+     "gains": 340,
+     "losses": 300,
+     "net": 40,
+     "points": 0.2697
+    }
+   }
+  },
+  "C": {
+   "a": {
+    "serve_acc": 86.5098,
+    "gold_acc": 86.2738,
+    "overrides": 72,
+    "vs_a": {
+     "gains": 0,
+     "losses": 0,
+     "net": 0,
+     "points": 0.0
+    }
+   },
+   "b": {
+    "serve_acc": 86.4357,
+    "gold_acc": 86.2401,
+    "overrides": 77,
+    "vs_a": {
+     "gains": 40,
+     "losses": 51,
+     "net": -11,
+     "points": -0.0742
+    }
+   },
+   "c": {
+    "serve_acc": 86.3278,
+    "gold_acc": 86.1862,
+    "overrides": 85,
+    "vs_a": {
+     "gains": 349,
+     "losses": 376,
+     "net": -27,
+     "points": -0.182
+    }
+   }
+  },
+  "I": {
+   "a": {
+    "serve_acc": 87.4267,
+    "gold_acc": 87.2379,
+    "overrides": 83,
+    "vs_a": {
+     "gains": 0,
+     "losses": 0,
+     "net": 0,
+     "points": 0.0
+    }
+   },
+   "b": {
+    "serve_acc": 87.4199,
+    "gold_acc": 87.2447,
+    "overrides": 90,
+    "vs_a": {
+     "gains": 43,
+     "losses": 44,
+     "net": -1,
+     "points": -0.0067
+    }
+   },
+   "c": {
+    "serve_acc": 86.9143,
+    "gold_acc": 86.5975,
+    "overrides": 100,
+    "vs_a": {
+     "gains": 289,
+     "losses": 365,
+     "net": -76,
+     "points": -0.5124
+    }
+   }
+  },
+  "A": {
+   "a": {
+    "serve_acc": 89.8537,
+    "gold_acc": 89.4627,
+    "overrides": 142,
+    "vs_a": {
+     "gains": 0,
+     "losses": 0,
+     "net": 0,
+     "points": 0.0
+    }
+   },
+   "b": {
+    "serve_acc": 89.8065,
+    "gold_acc": 89.4559,
+    "overrides": 145,
+    "vs_a": {
+     "gains": 30,
+     "losses": 37,
+     "net": -7,
+     "points": -0.0472
+    }
+   },
+   "c": {
+    "serve_acc": 89.375,
+    "gold_acc": 88.8627,
+    "overrides": 154,
+    "vs_a": {
+     "gains": 230,
+     "losses": 301,
+     "net": -71,
+     "points": -0.4787
+    }
+   }
+  },
+  "AV": {
+   "a": {
+    "serve_acc": 94.9707,
+    "gold_acc": 94.8426,
+    "overrides": 80,
+    "vs_a": {
+     "gains": 0,
+     "losses": 0,
+     "net": 0,
+     "points": 0.0
+    }
+   },
+   "b": {
+    "serve_acc": 94.9572,
+    "gold_acc": 94.8291,
+    "overrides": 79,
+    "vs_a": {
+     "gains": 15,
+     "losses": 17,
+     "net": -2,
+     "points": -0.0135
+    }
+   },
+   "c": {
+    "serve_acc": 94.8493,
+    "gold_acc": 94.5864,
+    "overrides": 109,
+    "vs_a": {
+     "gains": 103,
+     "losses": 121,
+     "net": -18,
+     "points": -0.1214
+    }
+   }
+  },
+  "AC": {
+   "a": {
+    "serve_acc": 96.4673,
+    "gold_acc": 96.1235,
+    "overrides": 101,
+    "vs_a": {
+     "gains": 0,
+     "losses": 0,
+     "net": 0,
+     "points": 0.0
+    }
+   },
+   "b": {
+    "serve_acc": 96.4336,
+    "gold_acc": 96.0898,
+    "overrides": 107,
+    "vs_a": {
+     "gains": 9,
+     "losses": 14,
+     "net": -5,
+     "points": -0.0337
+    }
+   },
+   "c": {
+    "serve_acc": 96.555,
+    "gold_acc": 96.2449,
+    "overrides": 94,
+    "vs_a": {
+     "gains": 89,
+     "losses": 76,
+     "net": 13,
+     "points": 0.0876
+    }
+   }
+  },
+  "UI": {
+   "a": {
+    "serve_acc": 94.674,
+    "gold_acc": 94.2695,
+    "overrides": 110,
+    "vs_a": {
+     "gains": 0,
+     "losses": 0,
+     "net": 0,
+     "points": 0.0
+    }
+   },
+   "b": {
+    "serve_acc": 94.701,
+    "gold_acc": 94.2763,
+    "overrides": 119,
+    "vs_a": {
+     "gains": 19,
+     "losses": 15,
+     "net": 4,
+     "points": 0.027
+    }
+   },
+   "c": {
+    "serve_acc": 94.8021,
+    "gold_acc": 94.3639,
+    "overrides": 123,
+    "vs_a": {
+     "gains": 162,
+     "losses": 143,
+     "net": 19,
+     "points": 0.1281
+    }
+   }
+  },
+  "S": {
+   "a": {
+    "serve_acc": 95.3684,
+    "gold_acc": 95.3212,
+    "overrides": 59,
+    "vs_a": {
+     "gains": 0,
+     "losses": 0,
+     "net": 0,
+     "points": 0.0
+    }
+   },
+   "b": {
+    "serve_acc": 95.3752,
+    "gold_acc": 95.3078,
+    "overrides": 64,
+    "vs_a": {
+     "gains": 12,
+     "losses": 11,
+     "net": 1,
+     "points": 0.0067
+    }
+   },
+   "c": {
+    "serve_acc": 95.537,
+    "gold_acc": 95.4696,
+    "overrides": 64,
+    "vs_a": {
+     "gains": 83,
+     "losses": 58,
+     "net": 25,
+     "points": 0.1685
+    }
+   }
+  }
+ }
+}

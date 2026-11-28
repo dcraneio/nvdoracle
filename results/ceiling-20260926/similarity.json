@@ -1,0 +1,108 @@
+{
+ "generated_utc": "2026-09-26T16:02:09Z",
+ "script_sha256": "0308b21363a45c1614aae50ebbff7c691512cd063e1865bf16f0d7e32e7ba351",
+ "cvss31_sha256": "6b1ca79c0cda393b26a281c642bd4b1de61ac06e1def56159705286bc416ba94",
+ "input": "data/derived/labels-20260926.jsonl.gz",
+ "input_sha256": "c4b0d5db1367e87e7e618b4899125a021fbe408459f381228be4b3dcc0eaa591",
+ "labeled": 154617,
+ "permutations": 128,
+ "bands": 32,
+ "rows_per_band": 4,
+ "shingle": "word 3-gram, lowercased raw description",
+ "bucket_cap": 300,
+ "buckets_capped": 41,
+ "members_in_capped_buckets": 19693,
+ "candidate_pairs_excluding_identical_text": 5323231,
+ "by_estimated_jaccard": {
+  ">=0.50": {
+   "pairs": 1553745,
+   "agree_exact_vector": 0.6859,
+   "agree_severity": 0.8195,
+   "agree_per_metric": {
+    "AV": 0.941,
+    "AC": 0.9914,
+    "PR": 0.8307,
+    "UI": 0.9683,
+    "S": 0.9875,
+    "C": 0.9441,
+    "I": 0.9077,
+    "A": 0.9096
+   }
+  },
+  ">=0.60": {
+   "pairs": 690608,
+   "agree_exact_vector": 0.7615,
+   "agree_severity": 0.8709,
+   "agree_per_metric": {
+    "AV": 0.9526,
+    "AC": 0.9939,
+    "PR": 0.8827,
+    "UI": 0.9807,
+    "S": 0.9935,
+    "C": 0.951,
+    "I": 0.9436,
+    "A": 0.9428
+   }
+  },
+  ">=0.70": {
+   "pairs": 254675,
+   "agree_exact_vector": 0.8087,
+   "agree_severity": 0.8929,
+   "agree_per_metric": {
+    "AV": 0.952,
+    "AC": 0.995,
+    "PR": 0.9355,
+    "UI": 0.9826,
+    "S": 0.9945,
+    "C": 0.9374,
+    "I": 0.9553,
+    "A": 0.9529
+   }
+  },
+  ">=0.80": {
+   "pairs": 68887,
+   "agree_exact_vector": 0.838,
+   "agree_severity": 0.9033,
+   "agree_per_metric": {
+    "AV": 0.9539,
+    "AC": 0.9964,
+    "PR": 0.9423,
+    "UI": 0.983,
+    "S": 0.9937,
+    "C": 0.9431,
+    "I": 0.9585,
+    "A": 0.9555
+   }
+  },
+  ">=0.90": {
+   "pairs": 16075,
+   "agree_exact_vector": 0.8954,
+   "agree_severity": 0.9393,
+   "agree_per_metric": {
+    "AV": 0.9748,
+    "AC": 0.998,
+    "PR": 0.9678,
+    "UI": 0.9895,
+    "S": 0.9951,
+    "C": 0.9632,
+    "I": 0.9672,
+    "A": 0.9647
+   }
+  },
+  ">=0.95": {
+   "pairs": 6043,
+   "agree_exact_vector": 0.9093,
+   "agree_severity": 0.9545,
+   "agree_per_metric": {
+    "AV": 0.9835,
+    "AC": 0.9985,
+    "PR": 0.9631,
+    "UI": 0.9904,
+    "S": 0.9955,
+    "C": 0.9843,
+    "I": 0.9887,
+    "A": 0.9775
+   }
+  }
+ }
+}

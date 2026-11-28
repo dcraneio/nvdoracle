@@ -1,0 +1,51 @@
+{
+ "checks": "$NVDORACLE_WORK/repo/tests/compare/pm_rerank.json",
+ "ref": "<working folder, not published>",
+ "cand": "<working folder, not published>",
+ "pass": true,
+ "skipped": [],
+ "map": [],
+ "json_ignore": [
+  "(^|/)seconds$",
+  "_s$",
+  "_utc$",
+  "(^|/)script$",
+  "_sha256$",
+  "^/fit_seconds_by_job/",
+  "^/fit_seconds_sum$"
+ ],
+ "items": [
+  {
+   "name": "pm out-of-fold picks",
+   "path": "pm_oof_cves.jsonl.gz",
+   "kind": "lines",
+   "match": true,
+   "sha256": "a828ae86f09106af1875e69bcc93515c8a9737ba31d6216e0e8436648c6c7e9a"
+  },
+  {
+   "name": "pm 2026 picks",
+   "path": "pm_test_cves.jsonl.gz",
+   "kind": "lines",
+   "match": true,
+   "sha256": "fae25a141c8172f472755568bea571b3399c1969c4d5e7c4afb421328ea2e462"
+  },
+  {
+   "name": "pm summary",
+   "path": "pm_summary.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 359,
+   "ignored_keys": [
+    "/params/n_jobs",
+    "/script",
+    "/script_sha256",
+    "/seconds"
+   ],
+   "differs": [],
+   "n_differs": 0
+  }
+ ],
+ "unchecked_ref_files": [],
+ "candidate_only_files": [],
+ "tool_sha8": "4ce9aa67"
+}

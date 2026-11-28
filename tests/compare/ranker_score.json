@@ -1,0 +1,67 @@
+{
+ "chain": "gold reranker scoring (analysis/reranker/gold/score.sh; reference: speed-20261024/serve_score_r5.sh)",
+ "note": "2026-10-25 (stage 3)",
+ "ignore_files": [
+  "*.log",
+  "stage_times.txt",
+  "timings.txt",
+  "compare_vs_*.json"
+ ],
+ "json_ignore": [
+  "(^|/)seconds$",
+  "_s$",
+  "_utc$",
+  "(^|/)script$",
+  "_sha256$",
+  "^/fit_seconds_by_job/",
+  "^/fit_seconds_sum$"
+ ],
+ "items": [
+  {
+   "name": "sections facts",
+   "path": "sections.secfacts.pkl",
+   "kind": "pickle",
+   "ignore": [
+    "^/script_sha256$"
+   ]
+  },
+  {
+   "name": "gold picks",
+   "path": "gold_cves.jsonl.gz",
+   "kind": "lines"
+  },
+  {
+   "name": "gold summary",
+   "path": "gold.json",
+   "kind": "json",
+   "ignore": []
+  },
+  {
+   "name": "per-metric picks",
+   "path": "pm_cves.jsonl.gz",
+   "kind": "lines"
+  },
+  {
+   "name": "per-metric rows",
+   "path": "pm_rows.npz",
+   "kind": "arrays"
+  },
+  {
+   "name": "per-metric summary",
+   "path": "pm.json",
+   "kind": "json",
+   "ignore": []
+  },
+  {
+   "name": "arbitrated picks",
+   "path": "arb_cves.jsonl.gz",
+   "kind": "lines"
+  },
+  {
+   "name": "arbitration summary",
+   "path": "arb.json",
+   "kind": "json",
+   "ignore": []
+  }
+ ]
+}

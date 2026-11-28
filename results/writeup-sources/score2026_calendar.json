@@ -1,0 +1,14 @@
+{
+ "script_sha256": "1846995e9db535862b73e522a1b6556d470a0e57aa6fba597fe7d37d03da8264",
+ "model_dir": "<working folder, not published>",
+ "fit": "2026-10-17T03:11:21.578835Z",
+ "window": "calendar",
+ "preds": "$NVDORACLE_WORK/runs/gold-20261014-test/final/best_fp32/val_preds.jsonl.gz",
+ "preds_sha256": "bad267703d95bc830c5a206bd6ef77f4b6f3ecef0b7eebdb10a7b66171df0366",
+ "cves": 14833,
+ "answered": 0.244,
+ "labeled": 14833,
+ "pick_exact": 0.5888,
+ "accuracy_on_answered": 0.9052,
+ "seconds": 68
+}

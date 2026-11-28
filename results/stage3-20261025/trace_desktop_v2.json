@@ -1,0 +1,1540 @@
+{
+ "host": "desktop",
+ "root": "$NVDORACLE_WORK/repo",
+ "python": "3.12.3",
+ "entries": [
+  "$NVDORACLE_WORK/repo/analysis/reranker/gold/chain.sh",
+  "$NVDORACLE_WORK/repo/analysis/reranker/gold/score.sh",
+  "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_rerank.py"
+ ],
+ "nodes": {
+  "$NVDORACLE_WORK/repo/analysis/reranker/gold/chain.sh": {
+   "path": "$NVDORACLE_WORK/repo/analysis/reranker/gold/chain.sh",
+   "kind": "shell",
+   "name": null,
+   "sha8": "62d03402",
+   "lines": 49,
+   "inside_root": true
+  },
+  "$NVDORACLE_WORK/repo/analysis/reranker/gold/cpu_layout.py": {
+   "path": "$NVDORACLE_WORK/repo/analysis/reranker/gold/cpu_layout.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "3a68d865",
+   "lines": 232,
+   "inside_root": true
+  },
+  "json": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "json",
+   "origin": null
+  },
+  "multiprocessing": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "multiprocessing",
+   "origin": null
+  },
+  "os": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "os",
+   "origin": null
+  },
+  "signal": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "signal",
+   "origin": null
+  },
+  "sys": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "sys",
+   "origin": null
+  },
+  "numpy": {
+   "path": null,
+   "kind": "third_party",
+   "name": "numpy",
+   "origin": "$NVDORACLE_DATA/pydeps/analysis2/numpy/__init__.py"
+  },
+  "lightgbm": {
+   "path": null,
+   "kind": "third_party",
+   "name": "lightgbm",
+   "origin": "$NVDORACLE_DATA/pydeps/lgbm/lightgbm/__init__.py"
+  },
+  "$NVDORACLE_WORK/repo/analysis/reranker/gold/stage_cache.py": {
+   "path": "$NVDORACLE_WORK/repo/analysis/reranker/gold/stage_cache.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "1dec8ef3",
+   "lines": 114,
+   "inside_root": true
+  },
+  "argparse": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "argparse",
+   "origin": null
+  },
+  "datetime": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "datetime",
+   "origin": null
+  },
+  "hashlib": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "hashlib",
+   "origin": null
+  },
+  "importlib": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "importlib",
+   "origin": null
+  },
+  "platform": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "platform",
+   "origin": null
+  },
+  "shutil": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "shutil",
+   "origin": null
+  },
+  "subprocess": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "subprocess",
+   "origin": null
+  },
+  "time": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "time",
+   "origin": null
+  },
+  "$NVDORACLE_WORK/repo/analysis/reranker/gold/secfacts.py": {
+   "path": "$NVDORACLE_WORK/repo/analysis/reranker/gold/secfacts.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "1f568de9",
+   "lines": 86,
+   "inside_root": true
+  },
+  "collections": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "collections",
+   "origin": null
+  },
+  "gzip": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "gzip",
+   "origin": null
+  },
+  "pickle": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "pickle",
+   "origin": null
+  },
+  "re": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "re",
+   "origin": null
+  },
+  "$NVDORACLE_WORK/repo/analysis/reranker/gold/common.py": {
+   "path": "$NVDORACLE_WORK/repo/analysis/reranker/gold/common.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "00cd66ae",
+   "lines": 229,
+   "inside_root": true
+  },
+  "sklearn": {
+   "path": null,
+   "kind": "third_party",
+   "name": "sklearn",
+   "origin": "$NVDORACLE_DATA/pydeps/analysis2/sklearn/__init__.py"
+  },
+  "$NVDORACLE_WORK/repo/analysis/reranker/gold/table.py": {
+   "path": "$NVDORACLE_WORK/repo/analysis/reranker/gold/table.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "30b06295",
+   "lines": 161,
+   "inside_root": true
+  },
+  "$NVDORACLE_WORK/repo/analysis/reranker/gold/features.py": {
+   "path": "$NVDORACLE_WORK/repo/analysis/reranker/gold/features.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "40471d1b",
+   "lines": 131,
+   "inside_root": true
+  },
+  "itertools": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "itertools",
+   "origin": null
+  },
+  "math": {
+   "path": null,
+   "kind": "stdlib",
+   "name": "math",
+   "origin": null
+  },
+  "$NVDORACLE_WORK/repo/analysis/reranker/gold/drift.py": {
+   "path": "$NVDORACLE_WORK/repo/analysis/reranker/gold/drift.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "a019c0dd",
+   "lines": 119,
+   "inside_root": true
+  },
+  "$NVDORACLE_WORK/repo/analysis/reranker/gold/experts.py": {
+   "path": "$NVDORACLE_WORK/repo/analysis/reranker/gold/experts.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "6f18b6aa",
+   "lines": 128,
+   "inside_root": true
+  },
+  "$NVDORACLE_WORK/repo/analysis/reranker/gold/modelcache.py": {
+   "path": "$NVDORACLE_WORK/repo/analysis/reranker/gold/modelcache.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "761f8edf",
+   "lines": 104,
+   "inside_root": true
+  },
+  "$NVDORACLE_WORK/repo/analysis/reranker/gold/kernel_classes.py": {
+   "path": "$NVDORACLE_WORK/repo/analysis/reranker/gold/kernel_classes.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "aee1763b",
+   "lines": 145,
+   "inside_root": true
+  },
+  "$NVDORACLE_WORK/repo/analysis/reranker/gold/spec_features.py": {
+   "path": "$NVDORACLE_WORK/repo/analysis/reranker/gold/spec_features.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "c170c934",
+   "lines": 173,
+   "inside_root": true
+  },
+  "$NVDORACLE_WORK/repo/analysis/reranker/gold/spec_experts.py": {
+   "path": "$NVDORACLE_WORK/repo/analysis/reranker/gold/spec_experts.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "ae4d0bfd",
+   "lines": 104,
+   "inside_root": true
+  },
+  "$NVDORACLE_WORK/repo/analysis/reranker/rerank_thresholds.py": {
+   "path": "$NVDORACLE_WORK/repo/analysis/reranker/rerank_thresholds.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "eb8d44ae",
+   "lines": 89,
+   "inside_root": true
+  },
+  "$NVDORACLE_WORK/repo/analysis/reranker/gold/pick_vectors.py": {
+   "path": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pick_vectors.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "18cabf3e",
+   "lines": 33,
+   "inside_root": true
+  },
+  "$NVDORACLE_WORK/repo/analysis/reranker/gold/compose_oof.py": {
+   "path": "$NVDORACLE_WORK/repo/analysis/reranker/gold/compose_oof.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "6e3fc6d3",
+   "lines": 43,
+   "inside_root": true
+  },
+  "$NVDORACLE_WORK/repo/analysis/reranker/gold/score.sh": {
+   "path": "$NVDORACLE_WORK/repo/analysis/reranker/gold/score.sh",
+   "kind": "shell",
+   "name": null,
+   "sha8": "66a3e79f",
+   "lines": 25,
+   "inside_root": true
+  },
+  "$NVDORACLE_WORK/repo/analysis/reranker/gold/serve.py": {
+   "path": "$NVDORACLE_WORK/repo/analysis/reranker/gold/serve.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "8f69a928",
+   "lines": 314,
+   "inside_root": true
+  },
+  "scipy": {
+   "path": null,
+   "kind": "third_party",
+   "name": "scipy",
+   "origin": "$NVDORACLE_DATA/pydeps/analysis2/scipy/__init__.py"
+  },
+  "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_serve.py": {
+   "path": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_serve.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "71ddf647",
+   "lines": 168,
+   "inside_root": true
+  },
+  "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_rows.py": {
+   "path": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_rows.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "e21ba8a4",
+   "lines": 267,
+   "inside_root": true
+  },
+  "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_rerank.py": {
+   "path": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_rerank.py",
+   "kind": "python",
+   "name": null,
+   "sha8": "44324b03",
+   "lines": 165,
+   "inside_root": true
+  }
+ },
+ "edges": [
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/cpu_layout.py",
+   "to": "json",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/cpu_layout.py",
+   "to": "multiprocessing",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/cpu_layout.py",
+   "to": "os",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/cpu_layout.py",
+   "to": "signal",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/cpu_layout.py",
+   "to": "sys",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/cpu_layout.py",
+   "to": "numpy",
+   "how": "import",
+   "line": 168
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/cpu_layout.py",
+   "to": "lightgbm",
+   "how": "import",
+   "line": 168
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/chain.sh",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/cpu_layout.py",
+   "how": "shell",
+   "line": 31
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/stage_cache.py",
+   "to": "argparse",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/stage_cache.py",
+   "to": "datetime",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/stage_cache.py",
+   "to": "hashlib",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/stage_cache.py",
+   "to": "importlib",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/stage_cache.py",
+   "to": "json",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/stage_cache.py",
+   "to": "os",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/stage_cache.py",
+   "to": "platform",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/stage_cache.py",
+   "to": "shutil",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/stage_cache.py",
+   "to": "signal",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/stage_cache.py",
+   "to": "subprocess",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/stage_cache.py",
+   "to": "sys",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/stage_cache.py",
+   "to": "time",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/chain.sh",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/stage_cache.py",
+   "how": "shell",
+   "line": 33
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/secfacts.py",
+   "to": "collections",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/secfacts.py",
+   "to": "gzip",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/secfacts.py",
+   "to": "hashlib",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/secfacts.py",
+   "to": "json",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/secfacts.py",
+   "to": "os",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/secfacts.py",
+   "to": "pickle",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/secfacts.py",
+   "to": "re",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/secfacts.py",
+   "to": "sys",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/secfacts.py",
+   "to": "time",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/common.py",
+   "to": "collections",
+   "how": "import",
+   "line": 6
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/common.py",
+   "to": "datetime",
+   "how": "import",
+   "line": 6
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/common.py",
+   "to": "gzip",
+   "how": "import",
+   "line": 6
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/common.py",
+   "to": "hashlib",
+   "how": "import",
+   "line": 6
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/common.py",
+   "to": "json",
+   "how": "import",
+   "line": 6
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/common.py",
+   "to": "multiprocessing",
+   "how": "import",
+   "line": 6
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/common.py",
+   "to": "os",
+   "how": "import",
+   "line": 6
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/common.py",
+   "to": "signal",
+   "how": "import",
+   "line": 6
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/common.py",
+   "to": "time",
+   "how": "import",
+   "line": 6
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/common.py",
+   "to": "numpy",
+   "how": "import",
+   "line": 8
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/common.py",
+   "to": "sklearn",
+   "how": "import",
+   "line": 93
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/secfacts.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/common.py",
+   "how": "import",
+   "line": 17
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/chain.sh",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/secfacts.py",
+   "how": "shell",
+   "line": 39
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/table.py",
+   "to": "collections",
+   "how": "import",
+   "line": 17
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/table.py",
+   "to": "hashlib",
+   "how": "import",
+   "line": 17
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/table.py",
+   "to": "json",
+   "how": "import",
+   "line": 17
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/table.py",
+   "to": "os",
+   "how": "import",
+   "line": 17
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/table.py",
+   "to": "pickle",
+   "how": "import",
+   "line": 17
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/table.py",
+   "to": "sys",
+   "how": "import",
+   "line": 17
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/table.py",
+   "to": "time",
+   "how": "import",
+   "line": 17
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/table.py",
+   "to": "numpy",
+   "how": "import",
+   "line": 19
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/table.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/cpu_layout.py",
+   "how": "import",
+   "line": 21
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/features.py",
+   "to": "collections",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/features.py",
+   "to": "itertools",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/features.py",
+   "to": "math",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/features.py",
+   "to": "numpy",
+   "how": "import",
+   "line": 12
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/features.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/common.py",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/features.py",
+   "to": "sklearn",
+   "how": "import",
+   "line": 28
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/table.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/features.py",
+   "how": "import",
+   "line": 21
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/table.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/secfacts.py",
+   "how": "import",
+   "line": 21
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/table.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/common.py",
+   "how": "import",
+   "line": 22
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/chain.sh",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/table.py",
+   "how": "shell",
+   "line": 40
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/drift.py",
+   "to": "collections",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/drift.py",
+   "to": "hashlib",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/drift.py",
+   "to": "json",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/drift.py",
+   "to": "math",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/drift.py",
+   "to": "os",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/drift.py",
+   "to": "sys",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/drift.py",
+   "to": "numpy",
+   "how": "import",
+   "line": 18
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/drift.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/common.py",
+   "how": "import",
+   "line": 20
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/chain.sh",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/drift.py",
+   "how": "shell",
+   "line": 41
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/experts.py",
+   "to": "collections",
+   "how": "import",
+   "line": 20
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/experts.py",
+   "to": "gzip",
+   "how": "import",
+   "line": 20
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/experts.py",
+   "to": "hashlib",
+   "how": "import",
+   "line": 20
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/experts.py",
+   "to": "json",
+   "how": "import",
+   "line": 20
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/experts.py",
+   "to": "os",
+   "how": "import",
+   "line": 20
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/experts.py",
+   "to": "sys",
+   "how": "import",
+   "line": 20
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/experts.py",
+   "to": "time",
+   "how": "import",
+   "line": 20
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/experts.py",
+   "to": "numpy",
+   "how": "import",
+   "line": 22
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/experts.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/cpu_layout.py",
+   "how": "import",
+   "line": 24
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/modelcache.py",
+   "to": "datetime",
+   "how": "import",
+   "line": 9
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/modelcache.py",
+   "to": "gzip",
+   "how": "import",
+   "line": 9
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/modelcache.py",
+   "to": "hashlib",
+   "how": "import",
+   "line": 9
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/modelcache.py",
+   "to": "json",
+   "how": "import",
+   "line": 9
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/modelcache.py",
+   "to": "os",
+   "how": "import",
+   "line": 9
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/modelcache.py",
+   "to": "shutil",
+   "how": "import",
+   "line": 9
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/modelcache.py",
+   "to": "numpy",
+   "how": "import",
+   "line": 11
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/modelcache.py",
+   "to": "lightgbm",
+   "how": "import",
+   "line": 26
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/modelcache.py",
+   "to": "lightgbm",
+   "how": "import",
+   "line": 42
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/modelcache.py",
+   "to": "lightgbm",
+   "how": "import",
+   "line": 51
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/modelcache.py",
+   "to": "lightgbm",
+   "how": "import",
+   "line": 62
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/experts.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/modelcache.py",
+   "how": "import",
+   "line": 24
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/experts.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/common.py",
+   "how": "import",
+   "line": 25
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/chain.sh",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/experts.py",
+   "how": "shell",
+   "line": 42
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/kernel_classes.py",
+   "to": "collections",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/kernel_classes.py",
+   "to": "gzip",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/kernel_classes.py",
+   "to": "hashlib",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/kernel_classes.py",
+   "to": "json",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/kernel_classes.py",
+   "to": "os",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/kernel_classes.py",
+   "to": "re",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/kernel_classes.py",
+   "to": "sys",
+   "how": "import",
+   "line": 14
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/kernel_classes.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/secfacts.py",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/kernel_classes.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/common.py",
+   "how": "import",
+   "line": 17
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/chain.sh",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/kernel_classes.py",
+   "how": "shell",
+   "line": 43
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/spec_features.py",
+   "to": "collections",
+   "how": "import",
+   "line": 18
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/spec_features.py",
+   "to": "hashlib",
+   "how": "import",
+   "line": 18
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/spec_features.py",
+   "to": "json",
+   "how": "import",
+   "line": 18
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/spec_features.py",
+   "to": "math",
+   "how": "import",
+   "line": 18
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/spec_features.py",
+   "to": "os",
+   "how": "import",
+   "line": 18
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/spec_features.py",
+   "to": "re",
+   "how": "import",
+   "line": 18
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/spec_features.py",
+   "to": "sys",
+   "how": "import",
+   "line": 18
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/spec_features.py",
+   "to": "numpy",
+   "how": "import",
+   "line": 20
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/spec_features.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/secfacts.py",
+   "how": "import",
+   "line": 22
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/spec_features.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/common.py",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/chain.sh",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/spec_features.py",
+   "how": "shell",
+   "line": 44
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/spec_experts.py",
+   "to": "gzip",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/spec_experts.py",
+   "to": "hashlib",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/spec_experts.py",
+   "to": "json",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/spec_experts.py",
+   "to": "os",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/spec_experts.py",
+   "to": "sys",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/spec_experts.py",
+   "to": "time",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/spec_experts.py",
+   "to": "numpy",
+   "how": "import",
+   "line": 18
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/spec_experts.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/cpu_layout.py",
+   "how": "import",
+   "line": 20
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/spec_experts.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/modelcache.py",
+   "how": "import",
+   "line": 20
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/spec_experts.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/common.py",
+   "how": "import",
+   "line": 21
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/chain.sh",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/spec_experts.py",
+   "how": "shell",
+   "line": 45
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/rerank_thresholds.py",
+   "to": "collections",
+   "how": "import",
+   "line": 17
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/rerank_thresholds.py",
+   "to": "gzip",
+   "how": "import",
+   "line": 17
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/rerank_thresholds.py",
+   "to": "hashlib",
+   "how": "import",
+   "line": 17
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/rerank_thresholds.py",
+   "to": "json",
+   "how": "import",
+   "line": 17
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/rerank_thresholds.py",
+   "to": "sys",
+   "how": "import",
+   "line": 17
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/rerank_thresholds.py",
+   "to": "numpy",
+   "how": "import",
+   "line": 18
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/chain.sh",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/rerank_thresholds.py",
+   "how": "shell",
+   "line": 46
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pick_vectors.py",
+   "to": "gzip",
+   "how": "import",
+   "line": 6
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pick_vectors.py",
+   "to": "json",
+   "how": "import",
+   "line": 6
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pick_vectors.py",
+   "to": "sys",
+   "how": "import",
+   "line": 6
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pick_vectors.py",
+   "to": "numpy",
+   "how": "import",
+   "line": 8
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pick_vectors.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/common.py",
+   "how": "import",
+   "line": 10
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/chain.sh",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pick_vectors.py",
+   "how": "shell",
+   "line": 47
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/compose_oof.py",
+   "to": "gzip",
+   "how": "import",
+   "line": 7
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/compose_oof.py",
+   "to": "hashlib",
+   "how": "import",
+   "line": 7
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/compose_oof.py",
+   "to": "json",
+   "how": "import",
+   "line": 7
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/compose_oof.py",
+   "to": "os",
+   "how": "import",
+   "line": 7
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/compose_oof.py",
+   "to": "sys",
+   "how": "import",
+   "line": 7
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/compose_oof.py",
+   "to": "time",
+   "how": "import",
+   "line": 7
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/compose_oof.py",
+   "to": "numpy",
+   "how": "import",
+   "line": 9
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/compose_oof.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/common.py",
+   "how": "import",
+   "line": 11
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/chain.sh",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/compose_oof.py",
+   "how": "shell",
+   "line": 48
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/score.sh",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/stage_cache.py",
+   "how": "shell",
+   "line": 19
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/score.sh",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/secfacts.py",
+   "how": "shell",
+   "line": 21
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/serve.py",
+   "to": "collections",
+   "how": "import",
+   "line": 22
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/serve.py",
+   "to": "datetime",
+   "how": "import",
+   "line": 22
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/serve.py",
+   "to": "gzip",
+   "how": "import",
+   "line": 22
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/serve.py",
+   "to": "json",
+   "how": "import",
+   "line": 22
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/serve.py",
+   "to": "math",
+   "how": "import",
+   "line": 22
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/serve.py",
+   "to": "multiprocessing",
+   "how": "import",
+   "line": 22
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/serve.py",
+   "to": "os",
+   "how": "import",
+   "line": 22
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/serve.py",
+   "to": "pickle",
+   "how": "import",
+   "line": 22
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/serve.py",
+   "to": "sys",
+   "how": "import",
+   "line": 22
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/serve.py",
+   "to": "numpy",
+   "how": "import",
+   "line": 24
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/serve.py",
+   "to": "scipy",
+   "how": "import",
+   "line": 25
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/serve.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/cpu_layout.py",
+   "how": "import",
+   "line": 27
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/serve.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/features.py",
+   "how": "import",
+   "line": 27
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/serve.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/modelcache.py",
+   "how": "import",
+   "line": 27
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/serve.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/secfacts.py",
+   "how": "import",
+   "line": 27
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/serve.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/common.py",
+   "how": "import",
+   "line": 28
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/serve.py",
+   "to": "lightgbm",
+   "how": "import",
+   "line": 143
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/score.sh",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/serve.py",
+   "how": "shell",
+   "line": 22
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_serve.py",
+   "to": "collections",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_serve.py",
+   "to": "gzip",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_serve.py",
+   "to": "json",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_serve.py",
+   "to": "os",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_serve.py",
+   "to": "pickle",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_serve.py",
+   "to": "sys",
+   "how": "import",
+   "line": 16
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_serve.py",
+   "to": "numpy",
+   "how": "import",
+   "line": 18
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_serve.py",
+   "to": "scipy",
+   "how": "import",
+   "line": 19
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_serve.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/cpu_layout.py",
+   "how": "import",
+   "line": 21
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_serve.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/features.py",
+   "how": "import",
+   "line": 21
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_serve.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/modelcache.py",
+   "how": "import",
+   "line": 21
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_rows.py",
+   "to": "collections",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_rows.py",
+   "to": "math",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_rows.py",
+   "to": "multiprocessing",
+   "how": "import",
+   "line": 23
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_rows.py",
+   "to": "numpy",
+   "how": "import",
+   "line": 25
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_rows.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/cpu_layout.py",
+   "how": "import",
+   "line": 27
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_rows.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/common.py",
+   "how": "import",
+   "line": 28
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_serve.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_rows.py",
+   "how": "import",
+   "line": 21
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_serve.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/secfacts.py",
+   "how": "import",
+   "line": 21
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_serve.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/common.py",
+   "how": "import",
+   "line": 22
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_serve.py",
+   "to": "lightgbm",
+   "how": "import",
+   "line": 99
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/score.sh",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_serve.py",
+   "how": "shell",
+   "line": 23
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/score.sh",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_serve.py",
+   "how": "shell",
+   "line": 24
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_rerank.py",
+   "to": "collections",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_rerank.py",
+   "to": "gzip",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_rerank.py",
+   "to": "json",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_rerank.py",
+   "to": "os",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_rerank.py",
+   "to": "sys",
+   "how": "import",
+   "line": 15
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_rerank.py",
+   "to": "numpy",
+   "how": "import",
+   "line": 17
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_rerank.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/cpu_layout.py",
+   "how": "import",
+   "line": 19
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_rerank.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/features.py",
+   "how": "import",
+   "line": 19
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_rerank.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_rows.py",
+   "how": "import",
+   "line": 19
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_rerank.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/secfacts.py",
+   "how": "import",
+   "line": 19
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_rerank.py",
+   "to": "$NVDORACLE_WORK/repo/analysis/reranker/gold/common.py",
+   "how": "import",
+   "line": 20
+  },
+  {
+   "from": "$NVDORACLE_WORK/repo/analysis/reranker/gold/pm_rerank.py",
+   "to": "lightgbm",
+   "how": "import",
+   "line": 31
+  }
+ ],
+ "violations": [],
+ "tool_sha8": "f881e34d"
+}

@@ -1,0 +1,1275 @@
+{
+ "checks": "$NVDORACLE_WORK/repo/tests/compare/teacher.json",
+ "ref": "$NVDORACLE_DATA/teacher/fresh-1025_1632",
+ "cand": "$NVDORACLE_DATA/teacher/fresh-1025_2105",
+ "pass": true,
+ "skipped": [],
+ "map": [
+  "1025_1632=1025_2105",
+  "728043e4=9d49a51d",
+  "1606cfd6=72e00c6a"
+ ],
+ "json_ignore": [
+  "(^|/)seconds$",
+  "_s$",
+  "/phase_s/",
+  "_utc$",
+  "sha256_8$",
+  "/cache_key$",
+  "/kernel$",
+  "/built_by$",
+  "^/masker$",
+  "(^|/)script$",
+  "_sha256$",
+  "/masker_key$",
+  "/blocksplit$"
+ ],
+ "items": [
+  {
+   "name": "evidence docs",
+   "path": "evidence/docs",
+   "kind": "table",
+   "match": true,
+   "ref": {
+    "columns": [
+     [
+      "line",
+      "VARCHAR"
+     ],
+     [
+      "row",
+      "BIGINT"
+     ]
+    ],
+    "rows": 991955,
+    "content": "9153062991421729828369917",
+    "ordered": "9151076181683737452982197",
+    "parts": 808
+   },
+   "cand": {
+    "columns": [
+     [
+      "line",
+      "VARCHAR"
+     ],
+     [
+      "row",
+      "BIGINT"
+     ]
+    ],
+    "rows": 991955,
+    "content": "9153062991421729828369917",
+    "ordered": "9151076181683737452982197",
+    "parts": 808
+   },
+   "differs": []
+  },
+  {
+   "name": "evidence packets",
+   "path": "evidence/packets.jsonl.gz",
+   "kind": "lines",
+   "match": true,
+   "sha256": "e8c489e4123acba1c5afe2d339d928f130da8becb9d7a11aeaab929936846f95"
+  },
+  {
+   "name": "evidence NVD stage 2",
+   "path": "evidence/nvd_stage2.jsonl.gz",
+   "kind": "lines",
+   "match": true,
+   "sha256": "a7ff299c34cac5b39ed770deae7a9eb93f6e86d4eb533159487a8260b9dca88c"
+  },
+  {
+   "name": "evidence build meta",
+   "path": "evidence/build_meta.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 60,
+   "ignored_keys": [
+    "/r2_sha256",
+    "/rules_module_sha256",
+    "/script",
+    "/script_sha256",
+    "/seconds",
+    "/stage_seconds/bulk_s",
+    "/stage_seconds/packets_s",
+    "/stage_seconds/parse_layer_s",
+    "/stage_seconds/setup_s"
+   ],
+   "differs": [],
+   "n_differs": 0
+  },
+  {
+   "name": "boilerplate model",
+   "path": "models/boiler.pkl",
+   "kind": "pickle",
+   "match": true,
+   "how": "loaded",
+   "ignored": [
+    "^/meta/(seconds|script_sha256|rules_module_sha256|built_by)$"
+   ],
+   "ref_sha256": "69ca07e6b0afc4351a41de06c00c1ba97acc3b765bb5a73cde640a138d7b8782",
+   "cand_sha256": "d1f03756e2f7ee70b977c0fcdb93e0c0e3fd3a1cb07001169eb6cd12a5ce654a"
+  },
+  {
+   "name": "boilerplate model meta",
+   "path": "models/boiler.pkl.meta.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 5,
+   "ignored_keys": [
+    "/built_by",
+    "/rules_module_sha256",
+    "/script_sha256",
+    "/seconds"
+   ],
+   "differs": [],
+   "n_differs": 0
+  },
+  {
+   "name": "base blocks",
+   "path": "store/base/blocks.parquet",
+   "kind": "table",
+   "match": true,
+   "ref": {
+    "columns": [
+     [
+      "bhash",
+      "BIGINT"
+     ],
+     [
+      "n_chars",
+      "BIGINT"
+     ],
+     [
+      "text",
+      "VARCHAR"
+     ]
+    ],
+    "rows": 13435105,
+    "content": "123948226244555792512303970",
+    "ordered": "123913393056905426094482881",
+    "parts": 1
+   },
+   "cand": {
+    "columns": [
+     [
+      "bhash",
+      "BIGINT"
+     ],
+     [
+      "n_chars",
+      "BIGINT"
+     ],
+     [
+      "text",
+      "VARCHAR"
+     ]
+    ],
+    "rows": 13435105,
+    "content": "123948226244555792512303970",
+    "ordered": "123913393056905426094482881",
+    "parts": 1
+   },
+   "differs": []
+  },
+  {
+   "name": "base docs",
+   "path": "store/base/docs",
+   "kind": "table",
+   "match": true,
+   "ref": {
+    "columns": [
+     [
+      "cves",
+      "VARCHAR[]"
+     ],
+     [
+      "doc_id",
+      "VARCHAR"
+     ],
+     [
+      "extra",
+      "VARCHAR"
+     ],
+     [
+      "fetch_store",
+      "VARCHAR"
+     ],
+     [
+      "fetch_utc",
+      "VARCHAR"
+     ],
+     [
+      "host",
+      "VARCHAR"
+     ],
+     [
+      "index_matches",
+      "BIGINT"
+     ],
+     [
+      "kind",
+      "VARCHAR"
+     ],
+     [
+      "n_blocks",
+      "BIGINT"
+     ],
+     [
+      "n_chars",
+      "BIGINT"
+     ],
+     [
+      "raw_sha256",
+      "VARCHAR"
+     ],
+     [
+      "snapshot_ts",
+      "VARCHAR"
+     ],
+     [
+      "stage",
+      "VARCHAR"
+     ],
+     [
+      "text_hash",
+      "BIGINT"
+     ],
+     [
+      "url",
+      "VARCHAR"
+     ]
+    ],
+    "rows": 991955,
+    "content": "9138416798852665890543128",
+    "ordered": "9150050884100558429076976",
+    "parts": 837
+   },
+   "cand": {
+    "columns": [
+     [
+      "cves",
+      "VARCHAR[]"
+     ],
+     [
+      "doc_id",
+      "VARCHAR"
+     ],
+     [
+      "extra",
+      "VARCHAR"
+     ],
+     [
+      "fetch_store",
+      "VARCHAR"
+     ],
+     [
+      "fetch_utc",
+      "VARCHAR"
+     ],
+     [
+      "host",
+      "VARCHAR"
+     ],
+     [
+      "index_matches",
+      "BIGINT"
+     ],
+     [
+      "kind",
+      "VARCHAR"
+     ],
+     [
+      "n_blocks",
+      "BIGINT"
+     ],
+     [
+      "n_chars",
+      "BIGINT"
+     ],
+     [
+      "raw_sha256",
+      "VARCHAR"
+     ],
+     [
+      "snapshot_ts",
+      "VARCHAR"
+     ],
+     [
+      "stage",
+      "VARCHAR"
+     ],
+     [
+      "text_hash",
+      "BIGINT"
+     ],
+     [
+      "url",
+      "VARCHAR"
+     ]
+    ],
+    "rows": 991955,
+    "content": "9138416798852665890543128",
+    "ordered": "9150050884100558429076976",
+    "parts": 837
+   },
+   "differs": []
+  },
+  {
+   "name": "base doc blocks",
+   "path": "store/base/doc_blocks",
+   "kind": "table",
+   "match": true,
+   "ref": {
+    "columns": [
+     [
+      "bhash",
+      "BIGINT"
+     ],
+     [
+      "doc_id",
+      "VARCHAR"
+     ],
+     [
+      "end",
+      "BIGINT"
+     ],
+     [
+      "gap",
+      "VARCHAR"
+     ],
+     [
+      "seq",
+      "INTEGER"
+     ],
+     [
+      "start",
+      "BIGINT"
+     ]
+    ],
+    "rows": 42810624,
+    "content": "394841799917092862158391186",
+    "ordered": "394852974819483128331653401",
+    "parts": 837
+   },
+   "cand": {
+    "columns": [
+     [
+      "bhash",
+      "BIGINT"
+     ],
+     [
+      "doc_id",
+      "VARCHAR"
+     ],
+     [
+      "end",
+      "BIGINT"
+     ],
+     [
+      "gap",
+      "VARCHAR"
+     ],
+     [
+      "seq",
+      "INTEGER"
+     ],
+     [
+      "start",
+      "BIGINT"
+     ]
+    ],
+    "rows": 42810624,
+    "content": "394841799917092862158391186",
+    "ordered": "394852974819483128331653401",
+    "parts": 837
+   },
+   "differs": []
+  },
+  {
+   "name": "base meta",
+   "path": "store/base/base_meta.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 10,
+   "ignored_keys": [
+    "/blocksplit",
+    "/built_utc",
+    "/dedupe_s",
+    "/read_s",
+    "/script_sha256"
+   ],
+   "differs": [],
+   "n_differs": 0
+  },
+  {
+   "name": "index attach",
+   "path": "store/index/attach.parquet",
+   "kind": "table",
+   "match": true,
+   "ref": {
+    "columns": [
+     [
+      "cve",
+      "VARCHAR"
+     ],
+     [
+      "doc_id",
+      "VARCHAR"
+     ],
+     [
+      "doc_seq",
+      "BIGINT"
+     ]
+    ],
+    "rows": 1249456,
+    "content": "11523242844536108334829260",
+    "ordered": "11523046825388963074344341",
+    "parts": 1
+   },
+   "cand": {
+    "columns": [
+     [
+      "cve",
+      "VARCHAR"
+     ],
+     [
+      "doc_id",
+      "VARCHAR"
+     ],
+     [
+      "doc_seq",
+      "BIGINT"
+     ]
+    ],
+    "rows": 1249456,
+    "content": "11523242844536108334829260",
+    "ordered": "11523046825388963074344341",
+    "parts": 1
+   },
+   "differs": []
+  },
+  {
+   "name": "index packets",
+   "path": "store/index/packets.parquet",
+   "kind": "table",
+   "match": true,
+   "ref": {
+    "columns": [
+     [
+      "cna_assessment",
+      "VARCHAR"
+     ],
+     [
+      "cna_source",
+      "VARCHAR"
+     ],
+     [
+      "cve",
+      "VARCHAR"
+     ],
+     [
+      "description",
+      "VARCHAR"
+     ],
+     [
+      "description_sha256",
+      "VARCHAR"
+     ],
+     [
+      "doc_ids",
+      "VARCHAR[]"
+     ],
+     [
+      "holdout",
+      "BOOLEAN"
+     ],
+     [
+      "last_modified",
+      "VARCHAR"
+     ],
+     [
+      "n_docs",
+      "BIGINT"
+     ],
+     [
+      "published",
+      "VARCHAR"
+     ],
+     [
+      "split",
+      "VARCHAR"
+     ],
+     [
+      "vuln_status",
+      "VARCHAR"
+     ]
+    ],
+    "rows": 398385,
+    "content": "3680773137744577038306921",
+    "ordered": "3669589109935022079168924",
+    "parts": 1
+   },
+   "cand": {
+    "columns": [
+     [
+      "cna_assessment",
+      "VARCHAR"
+     ],
+     [
+      "cna_source",
+      "VARCHAR"
+     ],
+     [
+      "cve",
+      "VARCHAR"
+     ],
+     [
+      "description",
+      "VARCHAR"
+     ],
+     [
+      "description_sha256",
+      "VARCHAR"
+     ],
+     [
+      "doc_ids",
+      "VARCHAR[]"
+     ],
+     [
+      "holdout",
+      "BOOLEAN"
+     ],
+     [
+      "last_modified",
+      "VARCHAR"
+     ],
+     [
+      "n_docs",
+      "BIGINT"
+     ],
+     [
+      "published",
+      "VARCHAR"
+     ],
+     [
+      "split",
+      "VARCHAR"
+     ],
+     [
+      "vuln_status",
+      "VARCHAR"
+     ]
+    ],
+    "rows": 398385,
+    "content": "3680773137744577038306921",
+    "ordered": "3669589109935022079168924",
+    "parts": 1
+   },
+   "differs": []
+  },
+  {
+   "name": "index meta",
+   "path": "store/index/index_meta.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 7,
+   "ignored_keys": [
+    "/script_sha256",
+    "/seconds"
+   ],
+   "differs": [],
+   "n_differs": 0
+  },
+  {
+   "name": "clean sections",
+   "path": "store/clean/*/sections",
+   "kind": "table",
+   "match": true,
+   "ref": {
+    "columns": [
+     [
+      "chars",
+      "BIGINT"
+     ],
+     [
+      "cve",
+      "VARCHAR"
+     ],
+     [
+      "doc_id",
+      "VARCHAR"
+     ],
+     [
+      "doc_seq",
+      "BIGINT"
+     ],
+     [
+      "fetch",
+      "VARCHAR"
+     ],
+     [
+      "host",
+      "VARCHAR"
+     ],
+     [
+      "kind",
+      "VARCHAR"
+     ],
+     [
+      "method",
+      "VARCHAR"
+     ],
+     [
+      "n_page_cves",
+      "INTEGER"
+     ],
+     [
+      "stage",
+      "VARCHAR"
+     ],
+     [
+      "thash",
+      "VARCHAR"
+     ],
+     [
+      "url",
+      "VARCHAR"
+     ]
+    ],
+    "rows": 986948,
+    "content": "9104471901106076485520631",
+    "ordered": "9103922497391440441463034",
+    "parts": 837
+   },
+   "cand": {
+    "columns": [
+     [
+      "chars",
+      "BIGINT"
+     ],
+     [
+      "cve",
+      "VARCHAR"
+     ],
+     [
+      "doc_id",
+      "VARCHAR"
+     ],
+     [
+      "doc_seq",
+      "BIGINT"
+     ],
+     [
+      "fetch",
+      "VARCHAR"
+     ],
+     [
+      "host",
+      "VARCHAR"
+     ],
+     [
+      "kind",
+      "VARCHAR"
+     ],
+     [
+      "method",
+      "VARCHAR"
+     ],
+     [
+      "n_page_cves",
+      "INTEGER"
+     ],
+     [
+      "stage",
+      "VARCHAR"
+     ],
+     [
+      "thash",
+      "VARCHAR"
+     ],
+     [
+      "url",
+      "VARCHAR"
+     ]
+    ],
+    "rows": 986948,
+    "content": "9104471901106076485520631",
+    "ordered": "9103922497391440441463034",
+    "parts": 837
+   },
+   "differs": []
+  },
+  {
+   "name": "clean distinct texts",
+   "path": "store/clean/*/texts.parquet",
+   "kind": "table",
+   "match": true,
+   "ref": {
+    "columns": [
+     [
+      "text",
+      "VARCHAR"
+     ],
+     [
+      "thash",
+      "VARCHAR"
+     ]
+    ],
+    "rows": 805413,
+    "content": "7428512898923688242389756",
+    "ordered": "7425371034421756252060924",
+    "parts": 1
+   },
+   "cand": {
+    "columns": [
+     [
+      "text",
+      "VARCHAR"
+     ],
+     [
+      "thash",
+      "VARCHAR"
+     ]
+    ],
+    "rows": 805413,
+    "content": "7428512898923688242389756",
+    "ordered": "7424512965080174415558722",
+    "parts": 1
+   },
+   "differs": []
+  },
+  {
+   "name": "clean dropped",
+   "path": "store/clean/*/dropped_no_target_signal.jsonl.gz",
+   "kind": "lines",
+   "match": true,
+   "ref": {
+    "sha256": "c5b996b23af955900d1e63697973e08763398d3aa59354650e3bbb53124e48bd",
+    "lines": 15666,
+    "line_multiset": "f52092e27ddc54a559323375e3cc3fa7"
+   },
+   "cand": {
+    "sha256": "8f70af77ef106419c63295e887572ed58976e646ab536260211298833d01e8cc",
+    "lines": 15666,
+    "line_multiset": "f52092e27ddc54a559323375e3cc3fa7"
+   },
+   "only_order_differs": true
+  },
+  {
+   "name": "clean meta",
+   "path": "store/clean/*/clean_meta.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 68,
+   "ignored_keys": [
+    "/boiler_sha256_8",
+    "/clean_s",
+    "/cleaner_sha256_8",
+    "/dedupe_s",
+    "/script_sha256_8"
+   ],
+   "differs": [],
+   "n_differs": 0
+  },
+  {
+   "name": "mask cache",
+   "path": "store/mask/*",
+   "kind": "table",
+   "match": true,
+   "ref": {
+    "columns": [
+     [
+      "chars",
+      "BIGINT"
+     ],
+     [
+      "masked",
+      "VARCHAR"
+     ],
+     [
+      "text",
+      "VARCHAR"
+     ],
+     [
+      "text_sha256",
+      "VARCHAR"
+     ],
+     [
+      "thash",
+      "VARCHAR"
+     ]
+    ],
+    "rows": 1171003,
+    "content": "10796782839911098153410821",
+    "ordered": "10791319872230110041482017",
+    "parts": 578
+   },
+   "cand": {
+    "columns": [
+     [
+      "chars",
+      "BIGINT"
+     ],
+     [
+      "masked",
+      "VARCHAR"
+     ],
+     [
+      "text",
+      "VARCHAR"
+     ],
+     [
+      "text_sha256",
+      "VARCHAR"
+     ],
+     [
+      "thash",
+      "VARCHAR"
+     ]
+    ],
+    "rows": 1171003,
+    "content": "10796782839911098153410821",
+    "ordered": "10802724175630428566690643",
+    "parts": 579
+   },
+   "differs": []
+  },
+  {
+   "name": "mask meta",
+   "path": "store/mask/*/mask_meta-*.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 5,
+   "ignored_keys": [
+    "/masker",
+    "/masker_key",
+    "/masker_sha256_8",
+    "/phase_s/cache_count",
+    "/phase_s/descriptions_and_todo",
+    "/phase_s/masker_and_pool",
+    "/phase_s/per_text_pass",
+    "/script_sha256_8",
+    "/seconds"
+   ],
+   "differs": [],
+   "n_differs": 0
+  },
+  {
+   "name": "view sections",
+   "path": "store/view/*/sections_view.parquet",
+   "kind": "table",
+   "match": true,
+   "ref": {
+    "columns": [
+     [
+      "chars",
+      "BIGINT"
+     ],
+     [
+      "cve",
+      "VARCHAR"
+     ],
+     [
+      "doc_id",
+      "VARCHAR"
+     ],
+     [
+      "doc_seq",
+      "BIGINT"
+     ],
+     [
+      "fetch",
+      "VARCHAR"
+     ],
+     [
+      "host",
+      "VARCHAR"
+     ],
+     [
+      "kind",
+      "VARCHAR"
+     ],
+     [
+      "masked",
+      "VARCHAR"
+     ],
+     [
+      "method",
+      "VARCHAR"
+     ],
+     [
+      "n_page_cves",
+      "INTEGER"
+     ],
+     [
+      "pidx",
+      "BIGINT"
+     ],
+     [
+      "rank",
+      "BIGINT"
+     ],
+     [
+      "stage",
+      "VARCHAR"
+     ],
+     [
+      "text",
+      "VARCHAR"
+     ],
+     [
+      "text_sha256",
+      "VARCHAR"
+     ],
+     [
+      "url",
+      "VARCHAR"
+     ]
+    ],
+    "rows": 963080,
+    "content": "8893264993889779480414990",
+    "ordered": "8883355050158574502408216",
+    "parts": 1
+   },
+   "cand": {
+    "columns": [
+     [
+      "chars",
+      "BIGINT"
+     ],
+     [
+      "cve",
+      "VARCHAR"
+     ],
+     [
+      "doc_id",
+      "VARCHAR"
+     ],
+     [
+      "doc_seq",
+      "BIGINT"
+     ],
+     [
+      "fetch",
+      "VARCHAR"
+     ],
+     [
+      "host",
+      "VARCHAR"
+     ],
+     [
+      "kind",
+      "VARCHAR"
+     ],
+     [
+      "masked",
+      "VARCHAR"
+     ],
+     [
+      "method",
+      "VARCHAR"
+     ],
+     [
+      "n_page_cves",
+      "INTEGER"
+     ],
+     [
+      "pidx",
+      "BIGINT"
+     ],
+     [
+      "rank",
+      "BIGINT"
+     ],
+     [
+      "stage",
+      "VARCHAR"
+     ],
+     [
+      "text",
+      "VARCHAR"
+     ],
+     [
+      "text_sha256",
+      "VARCHAR"
+     ],
+     [
+      "url",
+      "VARCHAR"
+     ]
+    ],
+    "rows": 963080,
+    "content": "8893264993889779480414990",
+    "ordered": "8883355050158574502408216",
+    "parts": 1
+   },
+   "differs": []
+  },
+  {
+   "name": "view packets",
+   "path": "store/view/*/packets_view.parquet",
+   "kind": "table",
+   "match": true,
+   "ref": {
+    "columns": [
+     [
+      "chars",
+      "DOUBLE"
+     ],
+     [
+      "cna_source",
+      "VARCHAR"
+     ],
+     [
+      "cve",
+      "VARCHAR"
+     ],
+     [
+      "description",
+      "VARCHAR"
+     ],
+     [
+      "holdout",
+      "BOOLEAN"
+     ],
+     [
+      "n_sections",
+      "BIGINT"
+     ],
+     [
+      "pidx",
+      "BIGINT"
+     ],
+     [
+      "published",
+      "VARCHAR"
+     ],
+     [
+      "split",
+      "VARCHAR"
+     ]
+    ],
+    "rows": 398385,
+    "content": "3678495675963991608637993",
+    "ordered": "3674810897567683272552760",
+    "parts": 1
+   },
+   "cand": {
+    "columns": [
+     [
+      "chars",
+      "DOUBLE"
+     ],
+     [
+      "cna_source",
+      "VARCHAR"
+     ],
+     [
+      "cve",
+      "VARCHAR"
+     ],
+     [
+      "description",
+      "VARCHAR"
+     ],
+     [
+      "holdout",
+      "BOOLEAN"
+     ],
+     [
+      "n_sections",
+      "BIGINT"
+     ],
+     [
+      "pidx",
+      "BIGINT"
+     ],
+     [
+      "published",
+      "VARCHAR"
+     ],
+     [
+      "split",
+      "VARCHAR"
+     ]
+    ],
+    "rows": 398385,
+    "content": "3678495675963991608637993",
+    "ordered": "3674810897567683272552760",
+    "parts": 1
+   },
+   "differs": []
+  },
+  {
+   "name": "render meta",
+   "path": "store/view/*/render_meta.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 5,
+   "ignored_keys": [
+    "/cleaner_sha256_8",
+    "/masker",
+    "/masker_key",
+    "/masker_sha256_8",
+    "/script_sha256_8",
+    "/seconds"
+   ],
+   "differs": [],
+   "n_differs": 0
+  },
+  {
+   "name": "inventory report",
+   "path": "store/view/*/inventory.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 75,
+   "ignored_keys": [],
+   "differs": [],
+   "n_differs": 0
+  },
+  {
+   "name": "leak audit report",
+   "path": "store/view/*/leak_audit.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 1293,
+   "ignored_keys": [
+    "/audit_s",
+    "/cache_key",
+    "/combine_s",
+    "/kernel",
+    "/leak_audit_sha256_8",
+    "/phase_s/hot_parse_rows_counts",
+    "/phase_s/index_and_todo",
+    "/phase_s/kernel_and_pool",
+    "/phase_s/nvd_and_hot_table",
+    "/phase_s/nvd_score_candidates",
+    "/phase_s/packet_loop",
+    "/phase_s/per_text_pass",
+    "/phase_s/reports_and_samples",
+    "/script_sha256_8"
+   ],
+   "differs": [],
+   "n_differs": 0
+  },
+  {
+   "name": "strong leak scan report",
+   "path": "store/view/*/leak_scan_strong.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 37,
+   "ignored_keys": [
+    "/built_by",
+    "/phase_s/hot_parse_rows_counts",
+    "/phase_s/index_and_todo",
+    "/phase_s/kernel_and_pool",
+    "/phase_s/nvd_and_hot_table",
+    "/phase_s/nvd_score_candidates",
+    "/phase_s/packet_loop",
+    "/phase_s/per_text_pass",
+    "/phase_s/reports_and_samples",
+    "/seconds"
+   ],
+   "differs": [],
+   "n_differs": 0
+  },
+  {
+   "name": "strong leak scan samples",
+   "path": "store/view/*/samples_strong.jsonl",
+   "kind": "lines",
+   "match": true,
+   "sha256": "0143961e59e92e48893894b3e4d7be6c2b8a0fc7ccf39231519d38b4c8eb874e"
+  },
+  {
+   "name": "audit cache",
+   "path": "store/audit/*",
+   "kind": "table",
+   "match": true,
+   "ref": {
+    "columns": [
+     [
+      "acs",
+      "VARCHAR[]"
+     ],
+     [
+      "anums",
+      "VARCHAR[]"
+     ],
+     [
+      "ex",
+      "VARCHAR"
+     ],
+     [
+      "hits",
+      "VARCHAR[]"
+     ],
+     [
+      "ns",
+      "VARCHAR"
+     ],
+     [
+      "smask",
+      "BIGINT"
+     ],
+     [
+      "th",
+      "VARCHAR"
+     ],
+     [
+      "windows",
+      "VARCHAR"
+     ]
+    ],
+    "rows": 1170400,
+    "content": "10787593306589514591707596",
+    "ordered": "10787558684304016749543999",
+    "parts": 576
+   },
+   "cand": {
+    "columns": [
+     [
+      "acs",
+      "VARCHAR[]"
+     ],
+     [
+      "anums",
+      "VARCHAR[]"
+     ],
+     [
+      "ex",
+      "VARCHAR"
+     ],
+     [
+      "hits",
+      "VARCHAR[]"
+     ],
+     [
+      "ns",
+      "VARCHAR"
+     ],
+     [
+      "smask",
+      "BIGINT"
+     ],
+     [
+      "th",
+      "VARCHAR"
+     ],
+     [
+      "windows",
+      "VARCHAR"
+     ]
+    ],
+    "rows": 1170400,
+    "content": "10787593306589514591707596",
+    "ordered": "10797189289296609062633787",
+    "parts": 576
+   },
+   "differs": []
+  }
+ ],
+ "unchecked_ref_files": [],
+ "candidate_only_files": [],
+ "tool_sha8": "4ce9aa67"
+}

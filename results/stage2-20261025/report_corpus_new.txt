@@ -1,0 +1,10 @@
+== datahost  root $NVDORACLE_WORK/repo  entries: build_all.sh, build_section_cache.py
+   local files 34 (5546 lines), outside root 0, folders 5
+       2 files    151 lines  $NVDORACLE_WORK/repo/analysis
+       1 files     10 lines  $NVDORACLE_WORK/repo/harness
+      14 files   1706 lines  $NVDORACLE_WORK/repo/harness/refs
+       8 files   2525 lines  $NVDORACLE_WORK/repo/teacher
+       9 files   1154 lines  $NVDORACLE_WORK/repo/teacher/store
+   compiled: blocksplit, leakscan, maskrs
+   third-party: duckdb, numpy, orjson, pyarrow, pypdfium2, re2, selectolax, tokenizers, zstandard
+   violations: none

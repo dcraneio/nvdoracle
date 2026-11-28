@@ -1,0 +1,23 @@
+01:28:33 encoder container: exited exit 0
+01:28:38 kept: 598M in $NVDORACLE_DATA/encoder/unscored-20261026-bf16
+{"cves": 14833, "chunks": 2}
+2026-10-26T01:28:44-0400 >> score2026_bf16
+score2026_bf16 wall_48.60_s cpu_195.45+20.72_s maxrss_2491076_KB
+2026-10-26T01:29:33-0400 >> score2026_bf16_part0
+score2026_bf16_part0 wall_28.49_s cpu_99.71+10.29_s maxrss_2459012_KB
+2026-10-26T01:30:02-0400 >> score2026_bf16_part1
+score2026_bf16_part1 wall_28.98_s cpu_100.79+9.44_s maxrss_2459804_KB
+2026 per-CVE check: whole 14833 parts 14833 identical rows 14833
+{"cves": 225356, "chunks": 4}
+2026-10-26T01:30:50-0400 >> score_pun_0
+score_pun_0 wall_97.36_s cpu_573.86+64.45_s maxrss_2838204_KB
+2026-10-26T01:32:28-0400 >> score_pun_1
+score_pun_1 wall_104.31_s cpu_607.82+66.20_s maxrss_2956616_KB
+2026-10-26T01:34:12-0400 >> score_pun_2
+score_pun_2 wall_104.76_s cpu_609.38+61.21_s maxrss_2712496_KB
+2026-10-26T01:35:57-0400 >> score_pun_3
+score_pun_3 wall_98.80_s cpu_510.43+49.25_s maxrss_2612676_KB
+2026-10-26T01:37:36-0400 >> report
+Command exited with non-zero status 1
+report wall_3.23_s cpu_3.08+0.11_s maxrss_202320_KB
+FAILED report

@@ -1,0 +1,9 @@
+MATCH  sections facts
+MATCH  gold picks
+DIFFER gold summary  [{"key": "/model_dir", "ref": "<working folder, not published>", "cand": "$NVDORACLE_DATA/models/gold-serve-20261025-graded"}]
+MATCH  per-metric picks
+MATCH  per-metric rows
+DIFFER per-metric summary  [{"key": "/model_dir", "ref": "<working folder, not published>", "cand": "$NVDORACLE_DATA/models/pm-serve-20261018-warm"}]
+MATCH  arbitrated picks
+MATCH  arbitration summary
+FAIL: 6/8 items match (0 skipped by --skip); 0 reference files unchecked; 2 candidate-only files -> $NVDORACLE_WORK/repo/results/confidence-20261025/compare_score.json

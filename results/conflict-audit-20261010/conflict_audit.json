@@ -1,0 +1,136 @@
+{
+ "script_sha256": "e139259ae2cd4e75b75c44421058239e042cac12dbb07c6c89bff3a993248012",
+ "inputs": [
+  "$NVDORACLE_DATA/derived/labels-clean-scrubbed-relabel-20260928.jsonl.gz",
+  "$NVDORACLE_DATA/derived/meta-20260926.jsonl.gz",
+  "$NVDORACLE_DATA/derived/cna-asof-nvd-20260928.jsonl.gz",
+  "$NVDORACLE_DATA/derived/split-fullretrain-2025h1-20261008.json"
+ ],
+ "sim": 0.95,
+ "cves": 138785,
+ "pairs": {
+  "pairs": 28929,
+  "conflicting_pairs": 4071
+ },
+ "units": 7695,
+ "by_class": {
+  "undecidable": {
+   "n": 4994,
+   "share": 0.649
+  },
+  "stated": {
+   "n": 2187,
+   "share": 0.2842
+  },
+  "era_drift": {
+   "n": 309,
+   "share": 0.0402
+  },
+  "first_rule": {
+   "n": 205,
+   "share": 0.0266
+  }
+ },
+ "by_metric": {
+  "AV": {
+   "undecidable": 461,
+   "stated": 144,
+   "era_drift": 49,
+   "first_rule": 69
+  },
+  "AC": {
+   "undecidable": 375,
+   "stated": 9
+  },
+  "PR": {
+   "undecidable": 1084,
+   "stated": 746,
+   "first_rule": 28,
+   "era_drift": 68
+  },
+  "UI": {
+   "undecidable": 560,
+   "era_drift": 43,
+   "first_rule": 42,
+   "stated": 73
+  },
+  "S": {
+   "undecidable": 246,
+   "first_rule": 66,
+   "stated": 43,
+   "era_drift": 1
+  },
+  "C": {
+   "undecidable": 766,
+   "stated": 425,
+   "era_drift": 23
+  },
+  "I": {
+   "stated": 441,
+   "undecidable": 811,
+   "era_drift": 86
+  },
+  "A": {
+   "stated": 306,
+   "undecidable": 691,
+   "era_drift": 39
+  }
+ },
+ "first_rule_detail": [
+  {
+   "metric": "AV",
+   "rule_value": "L",
+   "spec_side": "one_on_spec",
+   "n": 69
+  },
+  {
+   "metric": "S",
+   "rule_value": "C",
+   "spec_side": "one_on_spec",
+   "n": 62
+  },
+  {
+   "metric": "UI",
+   "rule_value": "R",
+   "spec_side": "one_on_spec",
+   "n": 42
+  },
+  {
+   "metric": "PR",
+   "rule_value": "N",
+   "spec_side": "one_on_spec",
+   "n": 27
+  },
+  {
+   "metric": "S",
+   "rule_value": "U",
+   "spec_side": "one_on_spec",
+   "n": 4
+  },
+  {
+   "metric": "PR",
+   "rule_value": "N",
+   "spec_side": "both_off_spec",
+   "n": 1
+  }
+ ],
+ "off_spec_side_by_scoring_year": {
+  "2019": 1,
+  "2020": 15,
+  "2021": 19,
+  "2022": 51,
+  "2023": 38,
+  "2024": 23,
+  "2025": 57
+ },
+ "independent_flags_(first_rule,era_drift,cue)": {
+  "(False, False, False)": 4994,
+  "(False, False, True)": 2187,
+  "(False, True, False)": 174,
+  "(False, True, True)": 135,
+  "(True, False, True)": 115,
+  "(True, False, False)": 46,
+  "(True, True, True)": 38,
+  "(True, True, False)": 6
+ }
+}

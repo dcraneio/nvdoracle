@@ -1,0 +1,163 @@
+{
+ "chain": "gold reranker chain (analysis/reranker/gold/chain.sh; reference: speed-20261024/run_chain_r3.sh)",
+ "note": "2026-10-25 (stage 3)",
+ "ignore_files": [
+  "*.log",
+  "stage_times.txt",
+  "timings.txt",
+  "compare_vs_*.json"
+ ],
+ "json_ignore": [
+  "(^|/)seconds$",
+  "_s$",
+  "_utc$",
+  "(^|/)script$",
+  "_sha256$",
+  "^/fit_seconds_by_job/",
+  "^/fit_seconds_sum$"
+ ],
+ "items": [
+  {
+   "name": "sections facts",
+   "path": "sections.secfacts.pkl",
+   "kind": "pickle",
+   "ignore": [
+    "^/script_sha256$"
+   ]
+  },
+  {
+   "name": "table features",
+   "path": "table/features_one.npz",
+   "kind": "arrays"
+  },
+  {
+   "name": "table candidates",
+   "path": "table/candidates.npy",
+   "kind": "arrays"
+  },
+  {
+   "name": "table summary",
+   "path": "table/summary.json",
+   "kind": "json",
+   "ignore": []
+  },
+  {
+   "name": "drift features",
+   "path": "features_drift_one.npz",
+   "kind": "arrays"
+  },
+  {
+   "name": "drift info",
+   "path": "features_drift_one.json",
+   "kind": "json",
+   "ignore": []
+  },
+  {
+   "name": "experts per CVE",
+   "path": "experts_l1_1000_cves.jsonl.gz",
+   "kind": "lines"
+  },
+  {
+   "name": "experts summary",
+   "path": "experts_l1_1000.json",
+   "kind": "json",
+   "ignore": []
+  },
+  {
+   "name": "experts candidate scores",
+   "path": "experts_l1_1000_scores.npz",
+   "kind": "arrays"
+  },
+  {
+   "name": "experts curve",
+   "path": "experts_l1_1000_curve.json",
+   "kind": "json",
+   "ignore": [
+    "^/cache_dir$"
+   ]
+  },
+  {
+   "name": "experts curve arrays",
+   "path": "experts_l1_1000_curve.npz",
+   "kind": "arrays"
+  },
+  {
+   "name": "global stub",
+   "path": "global_stub_l1_1000_cves.jsonl.gz",
+   "kind": "lines"
+  },
+  {
+   "name": "kernel classes",
+   "path": "kernel_cia_classes_gold.json",
+   "kind": "json",
+   "ignore": []
+  },
+  {
+   "name": "kernel classes per CVE",
+   "path": "kernel_cia_classes_gold_cves.jsonl.gz",
+   "kind": "lines"
+  },
+  {
+   "name": "spec features",
+   "path": "features_drift_spec_one.npz",
+   "kind": "arrays"
+  },
+  {
+   "name": "spec features info",
+   "path": "features_drift_spec_one.json",
+   "kind": "json",
+   "ignore": []
+  },
+  {
+   "name": "spec experts per CVE",
+   "path": "experts_spec_spec1_cves.jsonl.gz",
+   "kind": "lines"
+  },
+  {
+   "name": "spec experts summary",
+   "path": "experts_spec_spec1.json",
+   "kind": "json",
+   "ignore": []
+  },
+  {
+   "name": "spec experts candidate scores",
+   "path": "experts_spec_spec1_scores.npz",
+   "kind": "arrays"
+  },
+  {
+   "name": "lines",
+   "path": "thresholds_gold.json",
+   "kind": "json",
+   "ignore": []
+  },
+  {
+   "name": "lines per CVE",
+   "path": "thresholds_gold_cves.jsonl.gz",
+   "kind": "lines"
+  },
+  {
+   "name": "pick vectors",
+   "path": "pick_vectors_cves.jsonl.gz",
+   "kind": "lines"
+  },
+  {
+   "name": "pick vectors check",
+   "path": "pick_vectors_check.json",
+   "kind": "json",
+   "ignore": []
+  },
+  {
+   "name": "composed out-of-fold",
+   "path": "oof_composed_cves.jsonl.gz",
+   "kind": "lines"
+  },
+  {
+   "name": "composed out-of-fold summary",
+   "path": "oof_composed.json",
+   "kind": "json",
+   "ignore": [
+    "^/inputs/"
+   ]
+  }
+ ]
+}

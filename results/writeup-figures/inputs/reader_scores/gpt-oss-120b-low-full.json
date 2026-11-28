@@ -1,0 +1,117 @@
+{
+ "script_sha256": "123b2df1a4824c3ae6f4aa878e909eb69c5bcd239261e1882e75886561750486",
+ "inputs": {
+  "questions.jsonl": "830ed2859f63a058938d9447bc4fa04693b64c7161d975398896e896cc08cb08",
+  "key.jsonl": "8c700891064f9827e13a1ca63fb42cfd41cac03a311ecf529633565e0dc5f31d",
+  "runs/gpt-oss-120b-low-full/replies.jsonl": "f1a23c17d9a7072e95fd8f05c401dca90a1ad0fd3b1c9138505f239d01bad41f"
+ },
+ "questions_cves": 200,
+ "answered_cves": 200,
+ "request_errors": 0,
+ "unparseable_replies_cves": 18,
+ "scored_metrics": 294,
+ "correct_metrics": 149,
+ "accuracy": 0.5068,
+ "key_supports_a_vector_metrics": 173,
+ "wrong_side_metrics": 22,
+ "silent_when_key_states_it_metrics": 32,
+ "key_silent_metrics": 118,
+ "stated_when_key_silent_metrics": 58,
+ "no_answer_metrics": 30,
+ "confusion_key_vs_reader_metrics": {
+  "silent | no_answer": 12,
+  "silent | silent": 48,
+  "silent | supports_1": 33,
+  "silent | supports_2": 25,
+  "supports_1 | no_answer": 11,
+  "supports_1 | silent": 15,
+  "supports_1 | supports_1": 60,
+  "supports_1 | supports_2": 12,
+  "supports_2 | no_answer": 7,
+  "supports_2 | silent": 16,
+  "supports_2 | supports_1": 10,
+  "supports_2 | supports_2": 41,
+  "supports_2 | supports_neither": 1,
+  "supports_neither | silent": 1,
+  "supports_neither | supports_1": 1,
+  "supports_neither | supports_2": 1
+ },
+ "supports_answers_with_exact_quote": {
+  "n": 191,
+  "of": 213,
+  "share": 0.8967
+ },
+ "accuracy_by_metric": {
+  "A": {
+   "correct": 22,
+   "of": 35,
+   "share": 0.6286
+  },
+  "AC": {
+   "correct": 4,
+   "of": 12,
+   "share": 0.3333
+  },
+  "AV": {
+   "correct": 22,
+   "of": 38,
+   "share": 0.5789
+  },
+  "C": {
+   "correct": 27,
+   "of": 55,
+   "share": 0.4909
+  },
+  "I": {
+   "correct": 29,
+   "of": 52,
+   "share": 0.5577
+  },
+  "PR": {
+   "correct": 35,
+   "of": 78,
+   "share": 0.4487
+  },
+  "S": {
+   "correct": 3,
+   "of": 8,
+   "share": 0.375
+  },
+  "UI": {
+   "correct": 7,
+   "of": 16,
+   "share": 0.4375
+  }
+ },
+ "accuracy_by_era": {
+  "2020-2022": {
+   "correct": 75,
+   "of": 146,
+   "share": 0.5137
+  },
+  "2023+": {
+   "correct": 60,
+   "of": 118,
+   "share": 0.5085
+  },
+  "<=2019": {
+   "correct": 14,
+   "of": 30,
+   "share": 0.4667
+  }
+ },
+ "unscored_metrics_reader_answers": {
+  "supports_1": 10,
+  "supports_neither": 2,
+  "supports_2": 17,
+  "silent": 6,
+  "no_answer": 5
+ },
+ "tokens": {
+  "prompt": 323086,
+  "completion": 158098
+ },
+ "request_seconds_sum": 20503.3,
+ "finish_reason_length_cves": 0,
+ "reference": "the two 2026-10-10 Claude readings agreed with each other on 294 of 334 metrics (88.0%)"
+}

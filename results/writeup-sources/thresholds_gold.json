@@ -1,0 +1,1848 @@
+{
+ "script_sha256": "eb8d44ae589597b81abcf5ff847dd59aa4a42615d47e42d9625cbad1f3513171",
+ "inputs": [
+  "<working folder, not published>",
+  "<working folder, not published>",
+  "<working folder, not published>"
+ ],
+ "min_cell": 1000,
+ "eras": [
+  "<=2019",
+  "2020-2022",
+  "2023+"
+ ],
+ "overall": {
+  "cves": 138785,
+  "pick": 0.6992,
+  "F": {
+   "answered": 0.3417,
+   "accuracy": 0.9494
+  },
+  "FE": {
+   "answered": 0.3411,
+   "accuracy": 0.9488
+  },
+  "FEE": {
+   "answered": 0.3579,
+   "accuracy": 0.946
+  }
+ },
+ "by_split": {
+  "train": {
+   "cves": 138785,
+   "pick": 0.6992,
+   "F": {
+    "answered": 0.3417,
+    "accuracy": 0.9494
+   },
+   "FE": {
+    "answered": 0.3411,
+    "accuracy": 0.9488
+   },
+   "FEE": {
+    "answered": 0.3579,
+    "accuracy": 0.946
+   }
+  },
+  "val": {
+   "cves": 0,
+   "pick": NaN,
+   "F": {
+    "answered": NaN,
+    "accuracy": null
+   },
+   "FE": {
+    "answered": NaN,
+    "accuracy": null
+   },
+   "FEE": {
+    "answered": NaN,
+    "accuracy": null
+   }
+  }
+ },
+ "by_era": {
+  "<=2019": {
+   "cves": 13993,
+   "pick": 0.6796,
+   "F": {
+    "answered": 0.2708,
+    "accuracy": 0.9483
+   },
+   "FE": {
+    "answered": 0.2531,
+    "accuracy": 0.9514
+   },
+   "FEE": {
+    "answered": 0.2669,
+    "accuracy": 0.9486
+   }
+  },
+  "2020-2022": {
+   "cves": 60608,
+   "pick": 0.6592,
+   "F": {
+    "answered": 0.2588,
+    "accuracy": 0.9429
+   },
+   "FE": {
+    "answered": 0.248,
+    "accuracy": 0.946
+   },
+   "FEE": {
+    "answered": 0.2543,
+    "accuracy": 0.948
+   }
+  },
+  "2023+": {
+   "cves": 64184,
+   "pick": 0.7413,
+   "F": {
+    "answered": 0.4354,
+    "accuracy": 0.9532
+   },
+   "FE": {
+    "answered": 0.4482,
+    "accuracy": 0.9499
+   },
+   "FEE": {
+    "answered": 0.4756,
+    "accuracy": 0.9447
+   }
+  }
+ },
+ "segments_under_line_(cells_with_200+_cves)": {
+  "F": {
+   "below_0.95": 39,
+   "below_0.945": 29
+  },
+  "FE": {
+   "below_0.95": 42,
+   "below_0.945": 25
+  },
+  "FEE": {
+   "below_0.95": 51,
+   "below_0.945": 33
+  }
+ },
+ "cells": {
+  "a:chrome-cve-admin@google.com|<=2019": {
+   "cves": 284,
+   "pick": 0.6479,
+   "F": {
+    "answered": 0.3134,
+    "accuracy": 0.9213
+   },
+   "FE": {
+    "answered": 0.3134,
+    "accuracy": 0.9213
+   },
+   "FEE": {
+    "answered": 0.3028,
+    "accuracy": 0.9186
+   },
+   "line_used": {
+    "family": 284
+   },
+   "line_used_FEE": {
+    "era": 284
+   }
+  },
+  "a:chrome-cve-admin@google.com|2020-2022": {
+   "cves": 994,
+   "pick": 0.8048,
+   "F": {
+    "answered": 0.5865,
+    "accuracy": 0.9554
+   },
+   "FE": {
+    "answered": 0.5865,
+    "accuracy": 0.9554
+   },
+   "FEE": {
+    "answered": 0.5614,
+    "accuracy": 0.9624
+   },
+   "line_used": {
+    "family": 994
+   },
+   "line_used_FEE": {
+    "era": 994
+   }
+  },
+  "a:chrome-cve-admin@google.com|2023+": {
+   "cves": 555,
+   "pick": 0.8162,
+   "F": {
+    "answered": 0.5748,
+    "accuracy": 0.9436
+   },
+   "FE": {
+    "answered": 0.5748,
+    "accuracy": 0.9436
+   },
+   "FEE": {
+    "answered": 0.6288,
+    "accuracy": 0.9341
+   },
+   "line_used": {
+    "family": 555
+   },
+   "line_used_FEE": {
+    "era": 555
+   }
+  },
+  "a:ics-cert@hq.dhs.gov|<=2019": {
+   "cves": 251,
+   "pick": 0.5538,
+   "F": {
+    "answered": 0.0717,
+    "accuracy": 0.7778
+   },
+   "FE": {
+    "answered": 0.0717,
+    "accuracy": 0.7778
+   },
+   "FEE": {
+    "answered": 0.2191,
+    "accuracy": 0.8182
+   },
+   "line_used": {
+    "family": 251
+   },
+   "line_used_FEE": {
+    "era": 251
+   }
+  },
+  "a:ics-cert@hq.dhs.gov|2020-2022": {
+   "cves": 1075,
+   "pick": 0.6223,
+   "F": {
+    "answered": 0.1628,
+    "accuracy": 0.9429
+   },
+   "FE": {
+    "answered": 0.1628,
+    "accuracy": 0.9429
+   },
+   "FEE": {
+    "answered": 0.3135,
+    "accuracy": 0.911
+   },
+   "line_used": {
+    "family": 1075
+   },
+   "line_used_FEE": {
+    "era": 1075
+   }
+  },
+  "a:ics-cert@hq.dhs.gov|2023+": {
+   "cves": 533,
+   "pick": 0.6773,
+   "F": {
+    "answered": 0.1839,
+    "accuracy": 0.9796
+   },
+   "FE": {
+    "answered": 0.1839,
+    "accuracy": 0.9796
+   },
+   "FEE": {
+    "answered": 0.4278,
+    "accuracy": 0.9211
+   },
+   "line_used": {
+    "family": 533
+   },
+   "line_used_FEE": {
+    "era": 533
+   }
+  },
+  "a:jenkinsci-cert@googlegroups.com|<=2019": {
+   "cves": 280,
+   "pick": 0.65,
+   "F": {
+    "answered": 0.3393,
+    "accuracy": 0.9684
+   },
+   "FE": {
+    "answered": 0.3393,
+    "accuracy": 0.9684
+   },
+   "FEE": {
+    "answered": 0.3536,
+    "accuracy": 0.9495
+   },
+   "line_used": {
+    "family": 280
+   },
+   "line_used_FEE": {
+    "era": 280
+   }
+  },
+  "a:jenkinsci-cert@googlegroups.com|2020-2022": {
+   "cves": 729,
+   "pick": 0.6735,
+   "F": {
+    "answered": 0.358,
+    "accuracy": 0.9387
+   },
+   "FE": {
+    "answered": 0.358,
+    "accuracy": 0.9387
+   },
+   "FEE": {
+    "answered": 0.3663,
+    "accuracy": 0.9476
+   },
+   "line_used": {
+    "family": 729
+   },
+   "line_used_FEE": {
+    "era": 729
+   }
+  },
+  "a:jenkinsci-cert@googlegroups.com|2023+": {
+   "cves": 257,
+   "pick": 0.607,
+   "F": {
+    "answered": 0.2257,
+    "accuracy": 0.931
+   },
+   "FE": {
+    "answered": 0.2257,
+    "accuracy": 0.931
+   },
+   "FEE": {
+    "answered": 0.3035,
+    "accuracy": 0.8974
+   },
+   "line_used": {
+    "family": 257
+   },
+   "line_used_FEE": {
+    "era": 257
+   }
+  },
+  "a:mobile.security@samsung.com|2020-2022": {
+   "cves": 554,
+   "pick": 0.5126,
+   "F": {
+    "answered": 0.1155,
+    "accuracy": 0.9062
+   },
+   "FE": {
+    "answered": 0.1155,
+    "accuracy": 0.9062
+   },
+   "FEE": {
+    "answered": 0.1625,
+    "accuracy": 0.9222
+   },
+   "line_used": {
+    "family": 554
+   },
+   "line_used_FEE": {
+    "era": 554
+   }
+  },
+  "a:mobile.security@samsung.com|2023+": {
+   "cves": 573,
+   "pick": 0.6963,
+   "F": {
+    "answered": 0.3543,
+    "accuracy": 0.931
+   },
+   "FE": {
+    "answered": 0.3543,
+    "accuracy": 0.931
+   },
+   "FEE": {
+    "answered": 0.4764,
+    "accuracy": 0.9194
+   },
+   "line_used": {
+    "family": 573
+   },
+   "line_used_FEE": {
+    "era": 573
+   }
+  },
+  "a:product-security@apple.com|<=2019": {
+   "cves": 267,
+   "pick": 0.7228,
+   "F": {
+    "answered": 0.4457,
+    "accuracy": 0.9832
+   },
+   "FE": {
+    "answered": 0.4457,
+    "accuracy": 0.9832
+   },
+   "FEE": {
+    "answered": 0.5206,
+    "accuracy": 0.964
+   },
+   "line_used": {
+    "family": 267
+   },
+   "line_used_FEE": {
+    "era": 267
+   }
+  },
+  "a:product-security@apple.com|2020-2022": {
+   "cves": 1394,
+   "pick": 0.7023,
+   "F": {
+    "answered": 0.3565,
+    "accuracy": 0.9497
+   },
+   "FE": {
+    "answered": 0.3594,
+    "accuracy": 0.9501
+   },
+   "FEE": {
+    "answered": 0.3594,
+    "accuracy": 0.9501
+   },
+   "line_used": {
+    "family_era": 1394
+   },
+   "line_used_FEE": {
+    "family_era": 1394
+   }
+  },
+  "a:product-security@apple.com|2023+": {
+   "cves": 1193,
+   "pick": 0.6505,
+   "F": {
+    "answered": 0.1928,
+    "accuracy": 0.9261
+   },
+   "FE": {
+    "answered": 0.1928,
+    "accuracy": 0.9261
+   },
+   "FEE": {
+    "answered": 0.378,
+    "accuracy": 0.8869
+   },
+   "line_used": {
+    "family": 1193
+   },
+   "line_used_FEE": {
+    "era": 1193
+   }
+  },
+  "a:product-security@qualcomm.com|<=2019": {
+   "cves": 126,
+   "pick": 0.6984,
+   "F": {
+    "answered": 0.2063,
+    "accuracy": 0.8462
+   },
+   "FE": {
+    "answered": 0.2063,
+    "accuracy": 0.8462
+   },
+   "FEE": {
+    "answered": 0.2857,
+    "accuracy": 0.8333
+   },
+   "line_used": {
+    "family": 126
+   },
+   "line_used_FEE": {
+    "era": 126
+   }
+  },
+  "a:product-security@qualcomm.com|2020-2022": {
+   "cves": 786,
+   "pick": 0.7608,
+   "F": {
+    "answered": 0.4135,
+    "accuracy": 0.9354
+   },
+   "FE": {
+    "answered": 0.4135,
+    "accuracy": 0.9354
+   },
+   "FEE": {
+    "answered": 0.4542,
+    "accuracy": 0.9356
+   },
+   "line_used": {
+    "family": 786
+   },
+   "line_used_FEE": {
+    "era": 786
+   }
+  },
+  "a:product-security@qualcomm.com|2023+": {
+   "cves": 495,
+   "pick": 0.8727,
+   "F": {
+    "answered": 0.7293,
+    "accuracy": 0.964
+   },
+   "FE": {
+    "answered": 0.7293,
+    "accuracy": 0.964
+   },
+   "FEE": {
+    "answered": 0.8202,
+    "accuracy": 0.9483
+   },
+   "line_used": {
+    "family": 495
+   },
+   "line_used_FEE": {
+    "era": 495
+   }
+  },
+  "a:productcert@siemens.com|<=2019": {
+   "cves": 126,
+   "pick": 0.7619,
+   "F": {
+    "answered": 0.4603,
+    "accuracy": 0.9138
+   },
+   "FE": {
+    "answered": 0.4603,
+    "accuracy": 0.9138
+   },
+   "FEE": {
+    "answered": 0.5873,
+    "accuracy": 0.9054
+   },
+   "line_used": {
+    "family": 126
+   },
+   "line_used_FEE": {
+    "era": 126
+   }
+  },
+  "a:productcert@siemens.com|2020-2022": {
+   "cves": 691,
+   "pick": 0.7279,
+   "F": {
+    "answered": 0.4067,
+    "accuracy": 0.9466
+   },
+   "FE": {
+    "answered": 0.4067,
+    "accuracy": 0.9466
+   },
+   "FEE": {
+    "answered": 0.4674,
+    "accuracy": 0.9319
+   },
+   "line_used": {
+    "family": 691
+   },
+   "line_used_FEE": {
+    "era": 691
+   }
+  },
+  "a:productcert@siemens.com|2023+": {
+   "cves": 400,
+   "pick": 0.7925,
+   "F": {
+    "answered": 0.5325,
+    "accuracy": 0.9484
+   },
+   "FE": {
+    "answered": 0.5325,
+    "accuracy": 0.9484
+   },
+   "FEE": {
+    "answered": 0.6575,
+    "accuracy": 0.9468
+   },
+   "line_used": {
+    "family": 400
+   },
+   "line_used_FEE": {
+    "era": 400
+   }
+  },
+  "a:psirt@adobe.com|<=2019": {
+   "cves": 634,
+   "pick": 0.8864,
+   "F": {
+    "answered": 0.8155,
+    "accuracy": 0.9691
+   },
+   "FE": {
+    "answered": 0.8155,
+    "accuracy": 0.9691
+   },
+   "FEE": {
+    "answered": 0.7319,
+    "accuracy": 0.9806
+   },
+   "line_used": {
+    "family": 634
+   },
+   "line_used_FEE": {
+    "era": 634
+   }
+  },
+  "a:psirt@adobe.com|2020-2022": {
+   "cves": 665,
+   "pick": 0.7173,
+   "F": {
+    "answered": 0.6617,
+    "accuracy": 0.9114
+   },
+   "FE": {
+    "answered": 0.6617,
+    "accuracy": 0.9114
+   },
+   "FEE": {
+    "answered": 0.5158,
+    "accuracy": 0.9446
+   },
+   "line_used": {
+    "family": 665
+   },
+   "line_used_FEE": {
+    "era": 665
+   }
+  },
+  "a:psirt@adobe.com|2023+": {
+   "cves": 426,
+   "pick": 0.8427,
+   "F": {
+    "answered": 0.77,
+    "accuracy": 0.9756
+   },
+   "FE": {
+    "answered": 0.77,
+    "accuracy": 0.9756
+   },
+   "FEE": {
+    "answered": 0.7113,
+    "accuracy": 0.9802
+   },
+   "line_used": {
+    "family": 426
+   },
+   "line_used_FEE": {
+    "era": 426
+   }
+  },
+  "a:psirt@cisco.com|<=2019": {
+   "cves": 569,
+   "pick": 0.7399,
+   "F": {
+    "answered": 0.4236,
+    "accuracy": 0.9336
+   },
+   "FE": {
+    "answered": 0.4236,
+    "accuracy": 0.9336
+   },
+   "FEE": {
+    "answered": 0.4077,
+    "accuracy": 0.9483
+   },
+   "line_used": {
+    "family": 569
+   },
+   "line_used_FEE": {
+    "era": 569
+   }
+  },
+  "a:psirt@cisco.com|2020-2022": {
+   "cves": 1460,
+   "pick": 0.6952,
+   "F": {
+    "answered": 0.3767,
+    "accuracy": 0.9473
+   },
+   "FE": {
+    "answered": 0.3699,
+    "accuracy": 0.9481
+   },
+   "FEE": {
+    "answered": 0.3699,
+    "accuracy": 0.9481
+   },
+   "line_used": {
+    "family_era": 1460
+   },
+   "line_used_FEE": {
+    "family_era": 1460
+   }
+  },
+  "a:psirt@cisco.com|2023+": {
+   "cves": 552,
+   "pick": 0.6612,
+   "F": {
+    "answered": 0.3333,
+    "accuracy": 0.9457
+   },
+   "FE": {
+    "answered": 0.3333,
+    "accuracy": 0.9457
+   },
+   "FEE": {
+    "answered": 0.3949,
+    "accuracy": 0.9266
+   },
+   "line_used": {
+    "family": 552
+   },
+   "line_used_FEE": {
+    "era": 552
+   }
+  },
+  "a:psirt@huawei.com|<=2019": {
+   "cves": 64,
+   "pick": 0.5469,
+   "F": {
+    "answered": 0.0625,
+    "accuracy": 0.75
+   },
+   "FE": {
+    "answered": 0.0625,
+    "accuracy": 0.75
+   },
+   "FEE": {
+    "answered": 0.2188,
+    "accuracy": 0.7857
+   },
+   "line_used": {
+    "family": 64
+   },
+   "line_used_FEE": {
+    "era": 64
+   }
+  },
+  "a:psirt@huawei.com|2020-2022": {
+   "cves": 829,
+   "pick": 0.6767,
+   "F": {
+    "answered": 0.1809,
+    "accuracy": 0.9267
+   },
+   "FE": {
+    "answered": 0.1809,
+    "accuracy": 0.9267
+   },
+   "FEE": {
+    "answered": 0.3486,
+    "accuracy": 0.91
+   },
+   "line_used": {
+    "family": 829
+   },
+   "line_used_FEE": {
+    "era": 829
+   }
+  },
+  "a:psirt@huawei.com|2023+": {
+   "cves": 625,
+   "pick": 0.7312,
+   "F": {
+    "answered": 0.28,
+    "accuracy": 0.96
+   },
+   "FE": {
+    "answered": 0.28,
+    "accuracy": 0.96
+   },
+   "FEE": {
+    "answered": 0.5376,
+    "accuracy": 0.9256
+   },
+   "line_used": {
+    "family": 625
+   },
+   "line_used_FEE": {
+    "era": 625
+   }
+  },
+  "a:psirt@us.ibm.com|<=2019": {
+   "cves": 372,
+   "pick": 0.6667,
+   "F": {
+    "answered": 0.2043,
+    "accuracy": 0.9605
+   },
+   "FE": {
+    "answered": 0.2043,
+    "accuracy": 0.9605
+   },
+   "FEE": {
+    "answered": 0.336,
+    "accuracy": 0.928
+   },
+   "line_used": {
+    "family": 372
+   },
+   "line_used_FEE": {
+    "era": 372
+   }
+  },
+  "a:psirt@us.ibm.com|2020-2022": {
+   "cves": 1576,
+   "pick": 0.6022,
+   "F": {
+    "answered": 0.1091,
+    "accuracy": 0.9419
+   },
+   "FE": {
+    "answered": 0.0901,
+    "accuracy": 0.9507
+   },
+   "FEE": {
+    "answered": 0.0901,
+    "accuracy": 0.9507
+   },
+   "line_used": {
+    "family_era": 1576
+   },
+   "line_used_FEE": {
+    "family_era": 1576
+   }
+  },
+  "a:psirt@us.ibm.com|2023+": {
+   "cves": 1102,
+   "pick": 0.7005,
+   "F": {
+    "answered": 0.2368,
+    "accuracy": 0.9464
+   },
+   "FE": {
+    "answered": 0.2368,
+    "accuracy": 0.9464
+   },
+   "FEE": {
+    "answered": 0.4238,
+    "accuracy": 0.8994
+   },
+   "line_used": {
+    "family": 1102
+   },
+   "line_used_FEE": {
+    "era": 1102
+   }
+  },
+  "a:secalert@redhat.com|<=2019": {
+   "cves": 1072,
+   "pick": 0.5672,
+   "F": {
+    "answered": 0.0868,
+    "accuracy": 0.9677
+   },
+   "FE": {
+    "answered": 0.0868,
+    "accuracy": 0.9677
+   },
+   "FEE": {
+    "answered": 0.1884,
+    "accuracy": 0.901
+   },
+   "line_used": {
+    "family": 1072
+   },
+   "line_used_FEE": {
+    "era": 1072
+   }
+  },
+  "a:secalert@redhat.com|2020-2022": {
+   "cves": 1646,
+   "pick": 0.5207,
+   "F": {
+    "answered": 0.0687,
+    "accuracy": 0.9292
+   },
+   "FE": {
+    "answered": 0.0219,
+    "accuracy": 0.8889
+   },
+   "FEE": {
+    "answered": 0.0219,
+    "accuracy": 0.8889
+   },
+   "line_used": {
+    "family_era": 1646
+   },
+   "line_used_FEE": {
+    "family_era": 1646
+   }
+  },
+  "a:secalert@redhat.com|2023+": {
+   "cves": 640,
+   "pick": 0.5469,
+   "F": {
+    "answered": 0.1203,
+    "accuracy": 0.9351
+   },
+   "FE": {
+    "answered": 0.1203,
+    "accuracy": 0.9351
+   },
+   "FEE": {
+    "answered": 0.2797,
+    "accuracy": 0.8994
+   },
+   "line_used": {
+    "family": 640
+   },
+   "line_used_FEE": {
+    "era": 640
+   }
+  },
+  "a:secalert_us@oracle.com|<=2019": {
+   "cves": 519,
+   "pick": 0.9557,
+   "F": {
+    "answered": 1.0,
+    "accuracy": 0.9557
+   },
+   "FE": {
+    "answered": 1.0,
+    "accuracy": 0.9557
+   },
+   "FEE": {
+    "answered": 0.921,
+    "accuracy": 0.9874
+   },
+   "line_used": {
+    "family": 519
+   },
+   "line_used_FEE": {
+    "era": 519
+   }
+  },
+  "a:secalert_us@oracle.com|2020-2022": {
+   "cves": 727,
+   "pick": 0.967,
+   "F": {
+    "answered": 0.9986,
+    "accuracy": 0.9683
+   },
+   "FE": {
+    "answered": 0.9986,
+    "accuracy": 0.9683
+   },
+   "FEE": {
+    "answered": 0.9395,
+    "accuracy": 0.9941
+   },
+   "line_used": {
+    "family": 727
+   },
+   "line_used_FEE": {
+    "era": 727
+   }
+  },
+  "a:secalert_us@oracle.com|2023+": {
+   "cves": 51,
+   "pick": 0.9412,
+   "F": {
+    "answered": 1.0,
+    "accuracy": 0.9412
+   },
+   "FE": {
+    "answered": 1.0,
+    "accuracy": 0.9412
+   },
+   "FEE": {
+    "answered": 0.9412,
+    "accuracy": 0.9583
+   },
+   "line_used": {
+    "family": 51
+   },
+   "line_used_FEE": {
+    "era": 51
+   }
+  },
+  "a:secure@intel.com|<=2019": {
+   "cves": 150,
+   "pick": 0.7133,
+   "F": {
+    "answered": 0.2867,
+    "accuracy": 0.8837
+   },
+   "FE": {
+    "answered": 0.2867,
+    "accuracy": 0.8837
+   },
+   "FEE": {
+    "answered": 0.4533,
+    "accuracy": 0.8824
+   },
+   "line_used": {
+    "family": 150
+   },
+   "line_used_FEE": {
+    "era": 150
+   }
+  },
+  "a:secure@intel.com|2020-2022": {
+   "cves": 677,
+   "pick": 0.8154,
+   "F": {
+    "answered": 0.4579,
+    "accuracy": 0.9452
+   },
+   "FE": {
+    "answered": 0.4579,
+    "accuracy": 0.9452
+   },
+   "FEE": {
+    "answered": 0.5657,
+    "accuracy": 0.9504
+   },
+   "line_used": {
+    "family": 677
+   },
+   "line_used_FEE": {
+    "era": 677
+   }
+  },
+  "a:secure@intel.com|2023+": {
+   "cves": 514,
+   "pick": 0.8307,
+   "F": {
+    "answered": 0.4027,
+    "accuracy": 0.971
+   },
+   "FE": {
+    "answered": 0.4027,
+    "accuracy": 0.971
+   },
+   "FEE": {
+    "answered": 0.6187,
+    "accuracy": 0.934
+   },
+   "line_used": {
+    "family": 514
+   },
+   "line_used_FEE": {
+    "era": 514
+   }
+  },
+  "a:secure@microsoft.com|<=2019": {
+   "cves": 443,
+   "pick": 0.7585,
+   "F": {
+    "answered": 0.3567,
+    "accuracy": 0.9557
+   },
+   "FE": {
+    "answered": 0.3567,
+    "accuracy": 0.9557
+   },
+   "FEE": {
+    "answered": 0.4312,
+    "accuracy": 0.9215
+   },
+   "line_used": {
+    "family": 443
+   },
+   "line_used_FEE": {
+    "era": 443
+   }
+  },
+  "a:secure@microsoft.com|2020-2022": {
+   "cves": 2339,
+   "pick": 0.7076,
+   "F": {
+    "answered": 0.4365,
+    "accuracy": 0.9481
+   },
+   "FE": {
+    "answered": 0.4365,
+    "accuracy": 0.9491
+   },
+   "FEE": {
+    "answered": 0.4365,
+    "accuracy": 0.9491
+   },
+   "line_used": {
+    "family_era": 2339
+   },
+   "line_used_FEE": {
+    "family_era": 2339
+   }
+  },
+  "a:secure@microsoft.com|2023+": {
+   "cves": 470,
+   "pick": 0.5362,
+   "F": {
+    "answered": 0.183,
+    "accuracy": 0.9302
+   },
+   "FE": {
+    "answered": 0.183,
+    "accuracy": 0.9302
+   },
+   "FEE": {
+    "answered": 0.2681,
+    "accuracy": 0.8968
+   },
+   "line_used": {
+    "family": 470
+   },
+   "line_used_FEE": {
+    "era": 470
+   }
+  },
+  "a:security@android.com|<=2019": {
+   "cves": 389,
+   "pick": 0.8689,
+   "F": {
+    "answered": 0.7455,
+    "accuracy": 0.9655
+   },
+   "FE": {
+    "answered": 0.7455,
+    "accuracy": 0.9655
+   },
+   "FEE": {
+    "answered": 0.7506,
+    "accuracy": 0.9658
+   },
+   "line_used": {
+    "family": 389
+   },
+   "line_used_FEE": {
+    "era": 389
+   }
+  },
+  "a:security@android.com|2020-2022": {
+   "cves": 1764,
+   "pick": 0.8639,
+   "F": {
+    "answered": 0.716,
+    "accuracy": 0.9422
+   },
+   "FE": {
+    "answered": 0.6848,
+    "accuracy": 0.9495
+   },
+   "FEE": {
+    "answered": 0.6848,
+    "accuracy": 0.9495
+   },
+   "line_used": {
+    "family_era": 1764
+   },
+   "line_used_FEE": {
+    "family_era": 1764
+   }
+  },
+  "a:security@android.com|2023+": {
+   "cves": 932,
+   "pick": 0.8981,
+   "F": {
+    "answered": 0.794,
+    "accuracy": 0.9514
+   },
+   "FE": {
+    "answered": 0.794,
+    "accuracy": 0.9514
+   },
+   "FEE": {
+    "answered": 0.8412,
+    "accuracy": 0.9464
+   },
+   "line_used": {
+    "family": 932
+   },
+   "line_used_FEE": {
+    "era": 932
+   }
+  },
+  "a:security@apache.org|<=2019": {
+   "cves": 117,
+   "pick": 0.6239,
+   "F": {
+    "answered": 0.0769,
+    "accuracy": 1.0
+   },
+   "FE": {
+    "answered": 0.0769,
+    "accuracy": 1.0
+   },
+   "FEE": {
+    "answered": 0.2906,
+    "accuracy": 0.9412
+   },
+   "line_used": {
+    "family": 117
+   },
+   "line_used_FEE": {
+    "era": 117
+   }
+  },
+  "a:security@apache.org|2020-2022": {
+   "cves": 555,
+   "pick": 0.6937,
+   "F": {
+    "answered": 0.0523,
+    "accuracy": 0.9655
+   },
+   "FE": {
+    "answered": 0.0523,
+    "accuracy": 0.9655
+   },
+   "FEE": {
+    "answered": 0.3387,
+    "accuracy": 0.8989
+   },
+   "line_used": {
+    "family": 555
+   },
+   "line_used_FEE": {
+    "era": 555
+   }
+  },
+  "a:security@apache.org|2023+": {
+   "cves": 443,
+   "pick": 0.5847,
+   "F": {
+    "answered": 0.0203,
+    "accuracy": 0.6667
+   },
+   "FE": {
+    "answered": 0.0203,
+    "accuracy": 0.6667
+   },
+   "FEE": {
+    "answered": 0.3476,
+    "accuracy": 0.8506
+   },
+   "line_used": {
+    "family": 443
+   },
+   "line_used_FEE": {
+    "era": 443
+   }
+  },
+  "a:security@huntr.dev|2020-2022": {
+   "cves": 1019,
+   "pick": 0.6104,
+   "F": {
+    "answered": 0.0677,
+    "accuracy": 0.9275
+   },
+   "FE": {
+    "answered": 0.0677,
+    "accuracy": 0.9275
+   },
+   "FEE": {
+    "answered": 0.2777,
+    "accuracy": 0.9081
+   },
+   "line_used": {
+    "family": 1019
+   },
+   "line_used_FEE": {
+    "era": 1019
+   }
+  },
+  "a:security@huntr.dev|2023+": {
+   "cves": 977,
+   "pick": 0.5988,
+   "F": {
+    "answered": 0.0287,
+    "accuracy": 0.9643
+   },
+   "FE": {
+    "answered": 0.0287,
+    "accuracy": 0.9643
+   },
+   "FEE": {
+    "answered": 0.303,
+    "accuracy": 0.8547
+   },
+   "line_used": {
+    "family": 977
+   },
+   "line_used_FEE": {
+    "era": 977
+   }
+  },
+  "a:security_alert@emc.com|<=2019": {
+   "cves": 149,
+   "pick": 0.4832,
+   "F": {
+    "answered": 0.0604,
+    "accuracy": 0.8889
+   },
+   "FE": {
+    "answered": 0.0604,
+    "accuracy": 0.8889
+   },
+   "FEE": {
+    "answered": 0.1342,
+    "accuracy": 0.85
+   },
+   "line_used": {
+    "family": 149
+   },
+   "line_used_FEE": {
+    "era": 149
+   }
+  },
+  "a:security_alert@emc.com|2020-2022": {
+   "cves": 432,
+   "pick": 0.6157,
+   "F": {
+    "answered": 0.1204,
+    "accuracy": 0.8654
+   },
+   "FE": {
+    "answered": 0.1204,
+    "accuracy": 0.8654
+   },
+   "FEE": {
+    "answered": 0.2245,
+    "accuracy": 0.8763
+   },
+   "line_used": {
+    "family": 432
+   },
+   "line_used_FEE": {
+    "era": 432
+   }
+  },
+  "a:security_alert@emc.com|2023+": {
+   "cves": 609,
+   "pick": 0.7619,
+   "F": {
+    "answered": 0.3711,
+    "accuracy": 0.9735
+   },
+   "FE": {
+    "answered": 0.3711,
+    "accuracy": 0.9735
+   },
+   "FEE": {
+    "answered": 0.5435,
+    "accuracy": 0.9305
+   },
+   "line_used": {
+    "family": 609
+   },
+   "line_used_FEE": {
+    "era": 609
+   }
+  },
+  "a:talos-cna@cisco.com|<=2019": {
+   "cves": 563,
+   "pick": 0.7567,
+   "F": {
+    "answered": 0.5204,
+    "accuracy": 0.942
+   },
+   "FE": {
+    "answered": 0.5204,
+    "accuracy": 0.942
+   },
+   "FEE": {
+    "answered": 0.4583,
+    "accuracy": 0.9535
+   },
+   "line_used": {
+    "family": 563
+   },
+   "line_used_FEE": {
+    "era": 563
+   }
+  },
+  "a:talos-cna@cisco.com|2020-2022": {
+   "cves": 878,
+   "pick": 0.6344,
+   "F": {
+    "answered": 0.4237,
+    "accuracy": 0.9301
+   },
+   "FE": {
+    "answered": 0.4237,
+    "accuracy": 0.9301
+   },
+   "FEE": {
+    "answered": 0.3588,
+    "accuracy": 0.9492
+   },
+   "line_used": {
+    "family": 878
+   },
+   "line_used_FEE": {
+    "era": 878
+   }
+  },
+  "a:talos-cna@cisco.com|2023+": {
+   "cves": 600,
+   "pick": 0.7733,
+   "F": {
+    "answered": 0.6317,
+    "accuracy": 0.9736
+   },
+   "FE": {
+    "answered": 0.6317,
+    "accuracy": 0.9736
+   },
+   "FEE": {
+    "answered": 0.6383,
+    "accuracy": 0.9765
+   },
+   "line_used": {
+    "family": 600
+   },
+   "line_used_FEE": {
+    "era": 600
+   }
+  },
+  "a:vultures@jpcert.or.jp|<=2019": {
+   "cves": 101,
+   "pick": 0.7822,
+   "F": {
+    "answered": 0.5941,
+    "accuracy": 0.9667
+   },
+   "FE": {
+    "answered": 0.5941,
+    "accuracy": 0.9667
+   },
+   "FEE": {
+    "answered": 0.5743,
+    "accuracy": 0.9655
+   },
+   "line_used": {
+    "family": 101
+   },
+   "line_used_FEE": {
+    "era": 101
+   }
+  },
+  "a:vultures@jpcert.or.jp|2020-2022": {
+   "cves": 627,
+   "pick": 0.756,
+   "F": {
+    "answered": 0.5423,
+    "accuracy": 0.9529
+   },
+   "FE": {
+    "answered": 0.5423,
+    "accuracy": 0.9529
+   },
+   "FEE": {
+    "answered": 0.5104,
+    "accuracy": 0.9688
+   },
+   "line_used": {
+    "family": 627
+   },
+   "line_used_FEE": {
+    "era": 627
+   }
+  },
+  "a:vultures@jpcert.or.jp|2023+": {
+   "cves": 445,
+   "pick": 0.7528,
+   "F": {
+    "answered": 0.564,
+    "accuracy": 0.9363
+   },
+   "FE": {
+    "answered": 0.564,
+    "accuracy": 0.9363
+   },
+   "FEE": {
+    "answered": 0.6112,
+    "accuracy": 0.9265
+   },
+   "line_used": {
+    "family": 445
+   },
+   "line_used_FEE": {
+    "era": 445
+   }
+  },
+  "a:zdi-disclosures@trendmicro.com|<=2019": {
+   "cves": 103,
+   "pick": 0.8641,
+   "F": {
+    "answered": 0.8738,
+    "accuracy": 0.9444
+   },
+   "FE": {
+    "answered": 0.8738,
+    "accuracy": 0.9444
+   },
+   "FEE": {
+    "answered": 0.7379,
+    "accuracy": 0.9605
+   },
+   "line_used": {
+    "family": 103
+   },
+   "line_used_FEE": {
+    "era": 103
+   }
+  },
+  "a:zdi-disclosures@trendmicro.com|2020-2022": {
+   "cves": 709,
+   "pick": 0.8618,
+   "F": {
+    "answered": 0.859,
+    "accuracy": 0.9507
+   },
+   "FE": {
+    "answered": 0.859,
+    "accuracy": 0.9507
+   },
+   "FEE": {
+    "answered": 0.7179,
+    "accuracy": 0.9745
+   },
+   "line_used": {
+    "family": 709
+   },
+   "line_used_FEE": {
+    "era": 709
+   }
+  },
+  "a:zdi-disclosures@trendmicro.com|2023+": {
+   "cves": 1266,
+   "pick": 0.8744,
+   "F": {
+    "answered": 0.8752,
+    "accuracy": 0.9522
+   },
+   "FE": {
+    "answered": 0.8807,
+    "accuracy": 0.9489
+   },
+   "FEE": {
+    "answered": 0.8665,
+    "accuracy": 0.9535
+   },
+   "line_used": {
+    "family_era": 982,
+    "family": 284
+   },
+   "line_used_FEE": {
+    "family_era": 982,
+    "era": 284
+   }
+  },
+  "github|<=2019": {
+   "cves": 26,
+   "pick": 0.5769,
+   "F": {
+    "answered": 0.0769,
+    "accuracy": 1.0
+   },
+   "FE": {
+    "answered": 0.0769,
+    "accuracy": 1.0
+   },
+   "FEE": {
+    "answered": 0.0769,
+    "accuracy": 1.0
+   },
+   "line_used": {
+    "family": 26
+   },
+   "line_used_FEE": {
+    "era": 26
+   }
+  },
+  "github|2020-2022": {
+   "cves": 2785,
+   "pick": 0.5027,
+   "F": {
+    "answered": 0.0829,
+    "accuracy": 0.9524
+   },
+   "FE": {
+    "answered": 0.0865,
+    "accuracy": 0.9419
+   },
+   "FEE": {
+    "answered": 0.0865,
+    "accuracy": 0.9419
+   },
+   "line_used": {
+    "family_era": 2785
+   },
+   "line_used_FEE": {
+    "family_era": 2785
+   }
+  },
+  "github|2023+": {
+   "cves": 4470,
+   "pick": 0.5758,
+   "F": {
+    "answered": 0.1512,
+    "accuracy": 0.9482
+   },
+   "FE": {
+    "answered": 0.1559,
+    "accuracy": 0.9412
+   },
+   "FEE": {
+    "answered": 0.1559,
+    "accuracy": 0.9412
+   },
+   "line_used": {
+    "family_era": 4470
+   },
+   "line_used_FEE": {
+    "family_era": 4470
+   }
+  },
+  "kernel|2023+": {
+   "cves": 7378,
+   "pick": 0.8603,
+   "F": {
+    "answered": 0.6931,
+    "accuracy": 0.9497
+   },
+   "FE": {
+    "answered": 0.6931,
+    "accuracy": 0.9497
+   },
+   "FEE": {
+    "answered": 0.6931,
+    "accuracy": 0.9497
+   },
+   "line_used": {
+    "family_era": 7378
+   },
+   "line_used_FEE": {
+    "family_era": 7378
+   }
+  },
+  "mitre|<=2019": {
+   "cves": 5676,
+   "pick": 0.6545,
+   "F": {
+    "answered": 0.1365,
+    "accuracy": 0.9406
+   },
+   "FE": {
+    "answered": 0.1179,
+    "accuracy": 0.9477
+   },
+   "FEE": {
+    "answered": 0.1179,
+    "accuracy": 0.9477
+   },
+   "line_used": {
+    "family_era": 5676
+   },
+   "line_used_FEE": {
+    "family_era": 5676
+   }
+  },
+  "mitre|2020-2022": {
+   "cves": 21306,
+   "pick": 0.6529,
+   "F": {
+    "answered": 0.1509,
+    "accuracy": 0.9521
+   },
+   "FE": {
+    "answered": 0.1577,
+    "accuracy": 0.9488
+   },
+   "FEE": {
+    "answered": 0.1577,
+    "accuracy": 0.9488
+   },
+   "line_used": {
+    "family_era": 21306
+   },
+   "line_used_FEE": {
+    "family_era": 21306
+   }
+  },
+  "mitre|2023+": {
+   "cves": 8633,
+   "pick": 0.679,
+   "F": {
+    "answered": 0.1975,
+    "accuracy": 0.9513
+   },
+   "FE": {
+    "answered": 0.2062,
+    "accuracy": 0.9489
+   },
+   "FEE": {
+    "answered": 0.2062,
+    "accuracy": 0.9489
+   },
+   "line_used": {
+    "family_era": 8633
+   },
+   "line_used_FEE": {
+    "family_era": 8633
+   }
+  },
+  "residual|<=2019": {
+   "cves": 1712,
+   "pick": 0.5882,
+   "F": {
+    "answered": 0.1197,
+    "accuracy": 0.922
+   },
+   "FE": {
+    "answered": 0.0368,
+    "accuracy": 0.9524
+   },
+   "FEE": {
+    "answered": 0.0368,
+    "accuracy": 0.9524
+   },
+   "line_used": {
+    "family_era": 1712
+   },
+   "line_used_FEE": {
+    "family_era": 1712
+   }
+  },
+  "residual|2020-2022": {
+   "cves": 10945,
+   "pick": 0.5967,
+   "F": {
+    "answered": 0.1687,
+    "accuracy": 0.9382
+   },
+   "FE": {
+    "answered": 0.1344,
+    "accuracy": 0.9483
+   },
+   "FEE": {
+    "answered": 0.1344,
+    "accuracy": 0.9483
+   },
+   "line_used": {
+    "family_era": 10945
+   },
+   "line_used_FEE": {
+    "family_era": 10945
+   }
+  },
+  "residual|2023+": {
+   "cves": 13042,
+   "pick": 0.6681,
+   "F": {
+    "answered": 0.2829,
+    "accuracy": 0.9566
+   },
+   "FE": {
+    "answered": 0.3154,
+    "accuracy": 0.949
+   },
+   "FEE": {
+    "answered": 0.3154,
+    "accuracy": 0.949
+   },
+   "line_used": {
+    "family_era": 13042
+   },
+   "line_used_FEE": {
+    "family_era": 13042
+   }
+  },
+  "vuldb|2020-2022": {
+   "cves": 854,
+   "pick": 0.6628,
+   "F": {
+    "answered": 0.315,
+    "accuracy": 0.8885
+   },
+   "FE": {
+    "answered": 0.315,
+    "accuracy": 0.8885
+   },
+   "FEE": {
+    "answered": 0.1136,
+    "accuracy": 0.9072
+   },
+   "line_used": {
+    "family": 854
+   },
+   "line_used_FEE": {
+    "era": 854
+   }
+  },
+  "vuldb|2023+": {
+   "cves": 8728,
+   "pick": 0.7902,
+   "F": {
+    "answered": 0.5117,
+    "accuracy": 0.953
+   },
+   "FE": {
+    "answered": 0.5327,
+    "accuracy": 0.9499
+   },
+   "FEE": {
+    "answered": 0.5327,
+    "accuracy": 0.9499
+   },
+   "line_used": {
+    "family_era": 8728
+   },
+   "line_used_FEE": {
+    "family_era": 8728
+   }
+  },
+  "wordpress|2020-2022": {
+   "cves": 2592,
+   "pick": 0.7766,
+   "F": {
+    "answered": 0.6636,
+    "accuracy": 0.9308
+   },
+   "FE": {
+    "answered": 0.5621,
+    "accuracy": 0.9499
+   },
+   "FEE": {
+    "answered": 0.5621,
+    "accuracy": 0.9499
+   },
+   "line_used": {
+    "family_era": 2592
+   },
+   "line_used_FEE": {
+    "family_era": 2592
+   }
+  },
+  "wordpress|2023+": {
+   "cves": 8275,
+   "pick": 0.8714,
+   "F": {
+    "answered": 0.81,
+    "accuracy": 0.9551
+   },
+   "FE": {
+    "answered": 0.8234,
+    "accuracy": 0.95
+   },
+   "FEE": {
+    "answered": 0.8234,
+    "accuracy": 0.95
+   },
+   "line_used": {
+    "family_era": 8275
+   },
+   "line_used_FEE": {
+    "family_era": 8275
+   }
+  }
+ }
+}

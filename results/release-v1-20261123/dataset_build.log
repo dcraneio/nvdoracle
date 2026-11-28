@@ -1,0 +1,23 @@
+{
+ "rows": 379973,
+ "populations": {
+  "scored_no_pick": 999,
+  "test_2026": 14833,
+  "training_oof": 138785,
+  "unscored": 225356
+ },
+ "checks": {
+  "training_oof_exact_pct": [
+   69.9687,
+   138785
+  ],
+  "test_2026_exact_pct": [
+   59.5294,
+   14833
+  ],
+  "unscored_whole_answered": 84848
+ },
+ "checks_pass": true,
+ "seconds": 40.2
+}
+rc=0

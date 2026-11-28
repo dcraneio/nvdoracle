@@ -1,0 +1,28 @@
+== datahost  root <working folder, not published>  entries: build_all_r3.sh, build_cache3.py
+   local files 42 (6273 lines), outside root 33, folders 14
+       6 files   2005 lines  <working folder, not published>
+       3 files    300 lines  <working folder, not published>
+       1 files    161 lines  $NVDORACLE_WORK/refetch
+       2 files    344 lines  <working folder, not published>
+       2 files    226 lines  <working folder, not published>
+       6 files    823 lines  <working folder, not published>
+       3 files    224 lines  <working folder, not published>
+       1 files     10 lines  <working folder, not published>
+       2 files    127 lines  <working folder, not published>
+       2 files    179 lines  <working folder, not published>
+       9 files   1428 lines  <working folder, not published>
+       2 files    382 lines  <working folder, not published>
+       1 files     27 lines  <working folder, not published>
+       2 files     37 lines  <working folder, not published>
+   compiled: blocksplit, cvss_scan, leakscan, maskrs, pyrx
+   third-party: duckdb, numpy, orjson, pyarrow, pypdfium2, re2, tokenizers, zstandard
+   violations: outside_repo 33, versioned_file 20, retired_module 4, sys_path_edit 38, dynamic_load 2, exec_eval 5, reads_source 17, hash_assert 9, monkey_patch 8, unresolved 6
+== desktop  root $NVDORACLE_WORK/code/419e2ad  entries: run_chain_r3.sh, serve_score_r5.sh
+   local files 18 (3533 lines), outside root 17, folders 4
+       1 files     89 lines  $NVDORACLE_WORK/code/419e2ad/analysis/reranker
+       1 files    450 lines  <working folder, not published>
+       1 files     82 lines  <working folder, not published>
+      15 files   2912 lines  <working folder, not published>
+   compiled: -
+   third-party: lightgbm, numpy, scipy, sklearn
+   violations: outside_repo 17, versioned_file 10, sys_path_edit 8, dynamic_load 3, reads_source 13, hash_assert 11, unresolved 2

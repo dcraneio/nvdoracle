@@ -1,0 +1,5 @@
+2026-10-25T21:05:14-0400 chain start <working folder, not published>
+chain wall_1232.38_s cpu_25442.42+137.67_s maxrss_3022720_KB
+2026-10-25T21:25:46-0400 score start
+score2026 wall_48.78_s cpu_195.07+18.86_s maxrss_2493024_KB
+2026-10-25T21:26:35-0400 RUN DONE

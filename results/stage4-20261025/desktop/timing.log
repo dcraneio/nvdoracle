@@ -1,0 +1,13 @@
+secfacts       wall     10.00 ->      9.00   cpu          - ->       9.51   wall ok
+table          wall     72.00 ->     67.59   cpu          - ->     571.13   wall ok
+drift          wall      6.00 ->      5.76   cpu          - ->       6.26   wall ok
+experts        wall   1068.00 ->   1041.27   cpu          - ->   23878.68   wall ok
+kernel         wall     16.00 ->     14.19   cpu          - ->      14.69   wall ok
+specfeat       wall      9.00 ->      8.50   cpu          - ->       9.51   wall ok
+spec           wall     74.00 ->     71.74   cpu          - ->    1074.44   wall ok
+lines          wall      5.00 ->      4.35   cpu          - ->       4.85   wall ok
+vectors        wall      6.00 ->      4.17   cpu          - ->       4.67   wall ok
+compose        wall      7.00 ->      5.63   cpu          - ->       6.13   wall ok
+chain          wall   1273.40 ->   1232.38   cpu   26333.93 ->   25580.09   wall ok, cpu ok
+score2026      wall     52.31 ->     48.78   cpu     223.94 ->     213.93   wall ok, cpu ok
+PASS -> $NVDORACLE_WORK/repo/results/stage4-20261025/desktop/timing.json

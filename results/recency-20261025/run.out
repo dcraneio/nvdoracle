@@ -1,0 +1,4 @@
+PASS 
+# cpu_layout: measured profile: 2026-10-24 desktop, fold-0 expert jobs, pinned 4x6 SMT -12.47% vs unpinned 3x8
+base lines equal adopted lines: True | base 2026 conf equal adopted: True
+23:26:07 RECENCY DONE

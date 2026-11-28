@@ -1,0 +1,37 @@
+record	field	script_recorded	script_sha256	relation	published_file
+results/ceiling-20260926/formula.json	/		0308b21363a45c1614aae50ebbff7c691512cd063e1865bf16f0d7e32e7ba351	earlier version	
+results/ceiling-20260926/groups.json	/		0308b21363a45c1614aae50ebbff7c691512cd063e1865bf16f0d7e32e7ba351	earlier version	
+results/ceiling-20260926/labels_meta.json	/		1becad893db8649002df6d66ea82cea89f723387c43ad94cf44720696659c827	earlier version	
+results/ceiling-20260926/references.json	/		df99d53c10adde2c54747c95df7f419206eac67959ff15991571d10ca0feb9a1	earlier version	
+results/ceiling-20260926/similarity.json	/		0308b21363a45c1614aae50ebbff7c691512cd063e1865bf16f0d7e32e7ba351	earlier version	
+results/chain-proof-20261123/b/inputs/meta.jsonl.gz.meta.json	/		87d607d26340970f30727da3e92dd06e0079c4ee17d2d0846e1dd92e637d9e70	current	analysis/extract_metadata.py
+results/conflict-audit-20261010/conflict_audit.json	/		e139259ae2cd4e75b75c44421058239e042cac12dbb07c6c89bff3a993248012	earlier version	
+results/conflict-audit-20261010/conflict_refs_rev4.json	/		4cf7c2bf6a1b278467bb1e0b0ffc46495dec0341eb6ebce827e61f38e7b57972	earlier version	
+results/conflict-audit-20261010/conflict_resolve_rev4.json	/		451e37413623b463784768f1ea46d644bb793179865d26d23472ca0a695b5f9f	earlier version	
+results/pair-consistency-20261015/model_pair_consistency.json	/inputs		68f0a70195d43fa5a61ba3f6b4ccace1ab020bb8f9928f1e81041fc481c3d485	earlier version	
+results/recency-20261025/arb_base.json	/		9c25744130e0e739b2065be0ccebda10947b05a300274cb23bf52d0a4bef7080	earlier version	
+results/recency-20261025/arb_rw.json	/		9c25744130e0e739b2065be0ccebda10947b05a300274cb23bf52d0a4bef7080	earlier version	
+results/recency-20261025/pm_summary_base.json	/	analysis/reranker/gold/pm_rerank.py	99e79772a2a39d8ec8eeb7fd326d355e824f42434e32c29bca55b8b20001b392	earlier version	analysis/reranker/gold/pm_rerank.py
+results/recency-20261025/pm_summary_rw.json	/	analysis/reranker/gold/pm_rerank.py	8f7033342d5d5e2c09bcdd27bfcbc1c81d9ef69b6ecadc7ca6320835f49fbc83	earlier version	analysis/reranker/gold/pm_rerank.py
+results/release-v1-20261123/PACKAGE.json	/		e92bf3920e06f7d6daeceb4f6acd20cea3ed7435dd4233ed2987f351471d247e	current	release/package.py
+results/release-v1-20261123/dataset_manifest.json	/		77516b3d768f2584830c6359ea677b93baaf913b194b35d8ac252b46c6d28a5c	current	release/dataset/build.py
+results/risk-coverage-20261026/risk_coverage.json	/	analysis/risk_coverage.py	38fdac6e568c7155084250a8e1be18b4e7bf1124986e84cfa1c24566387add7a	earlier version	analysis/risk_coverage.py
+results/script-hashes/manifest.tsv.summary.json	/		12d19c03f31622e86e39ab12e65886dd2184ac59ca73b314901f8f95b1f52c22	current	analysis/script_hashes.py
+results/unscored-20261026/meta-unscored.jsonl.gz.meta.json	/		87d607d26340970f30727da3e92dd06e0079c4ee17d2d0846e1dd92e637d9e70	current	analysis/extract_metadata.py
+results/writeup-figures/figures.json	/		13c568a08b6ce8e8f9ed5467af537294a8c62b6fd75fdf85a0ab427707495918	current	analysis/writeup/figures.py
+results/writeup-figures/inputs/cartography_gold.json	/inputs		bd49e72b9773971b3902fab06d899542e19b3f2bdd41d4ad4d63f4a684ecd666	earlier version	
+results/writeup-figures/inputs/reader_scores/devstral-small-2-24b-awq-full.json	/		123b2df1a4824c3ae6f4aa878e909eb69c5bcd239261e1882e75886561750486	earlier version	
+results/writeup-figures/inputs/reader_scores/gpt-oss-120b-low-full.json	/		123b2df1a4824c3ae6f4aa878e909eb69c5bcd239261e1882e75886561750486	earlier version	
+results/writeup-figures/inputs/reader_scores/gpt-oss-20b-low-full.json	/		123b2df1a4824c3ae6f4aa878e909eb69c5bcd239261e1882e75886561750486	earlier version	
+results/writeup-figures/inputs/reader_scores/gpt-oss-20b-low-screen40.json	/		123b2df1a4824c3ae6f4aa878e909eb69c5bcd239261e1882e75886561750486	earlier version	
+results/writeup-figures/inputs/reader_scores/granite4-32b-a9b-h-full.json	/		123b2df1a4824c3ae6f4aa878e909eb69c5bcd239261e1882e75886561750486	earlier version	
+results/writeup-figures/inputs/reader_scores/haiku-5-5.json	/		123b2df1a4824c3ae6f4aa878e909eb69c5bcd239261e1882e75886561750486	earlier version	
+results/writeup-figures/inputs/reader_scores/nemotron-lightning-30b-a3b-q4_0-maxtok16384-full.json	/		123b2df1a4824c3ae6f4aa878e909eb69c5bcd239261e1882e75886561750486	earlier version	
+results/writeup-figures/inputs/reader_scores/opus-5-5.json	/		50de1655d5b1e1ec6719b642f02c25ab85516f5911048e563d2ee5b832a6199d	earlier version	
+results/writeup-figures/inputs/reader_scores/qwen3-30b-a3b-w4a16-full.json	/		123b2df1a4824c3ae6f4aa878e909eb69c5bcd239261e1882e75886561750486	earlier version	
+results/writeup-sources/nosections_arb.json	/		58b4178a04414862e2d383ad5afca7a570cca8e74bd057a94212b2823a4d9a2d	earlier version	
+results/writeup-sources/score2026_calendar.json	/		1846995e9db535862b73e522a1b6556d470a0e57aa6fba597fe7d37d03da8264	earlier version	
+results/writeup-sources/score2026_recent.json	/		1846995e9db535862b73e522a1b6556d470a0e57aa6fba597fe7d37d03da8264	earlier version	
+results/writeup-sources/thresholds_gold.json	/		eb8d44ae589597b81abcf5ff847dd59aa4a42615d47e42d9625cbad1f3513171	earlier version	
+results/writeup/apply_gold2026.json	/		af5234be9e23a0fccf23e6ee27ecd826f65cf10578bee65cfe1440c70c1a0556	earlier version	
+results/writeup/coverage_levels.json	/	analysis/writeup/coverage_levels.py	1b0f1e8c874a2bd77e3b303cfd180a7f71897924b4e7c7b4169df92467566d8e	current	analysis/writeup/coverage_levels.py

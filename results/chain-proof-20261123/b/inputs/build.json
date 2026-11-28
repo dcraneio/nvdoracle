@@ -1,0 +1,21 @@
+{
+ "module": "analysis/reranker/gold/unscored.py",
+ "pull": "$NVDORACLE_DATA/nvd/nvd-cves-20260926",
+ "pull_manifest_sha256": "11c4ad4528398bd477848923f875b1cc10dcb61ce32ff85c9eca782f14b2f405",
+ "counts": {
+  "cves": 398385,
+  "scored": 154617,
+  "rejected": 18412,
+  "unscored": 225356,
+  "with_nvd_v30": 41536,
+  "with_cna_vector": 80567,
+  "with_cisa_vector": 24146,
+  "desc_rule_hit": 6853,
+  "no_en_description": 0
+ },
+ "outputs": {
+  "labels-unscored.jsonl.gz": "57e4f26e593143e00e1735a0690619f45f3e8fb39a0646d3818e90f03c48346f",
+  "cna-unscored.jsonl.gz": "3217f54173b092479afc23bbe57b525265ed25d81961cd7e2558c71d24b99520"
+ },
+ "seconds": 8
+}

@@ -1,0 +1,185 @@
+{
+ "chain": "teacher store (teacher/store chain)",
+ "note": "2026-10-25",
+ "ignore_files": [
+  "*.log",
+  "timings.txt",
+  "build_all.txt",
+  "mask_groups-*.json",
+  "audit_groups.json",
+  "build_all_*.out",
+  "compare_vs_*.json"
+ ],
+ "items": [
+  {
+   "name": "evidence docs",
+   "path": "evidence/docs",
+   "kind": "table"
+  },
+  {
+   "name": "evidence packets",
+   "path": "evidence/packets.jsonl.gz",
+   "kind": "lines"
+  },
+  {
+   "name": "evidence NVD stage 2",
+   "path": "evidence/nvd_stage2.jsonl.gz",
+   "kind": "lines"
+  },
+  {
+   "name": "evidence build meta",
+   "path": "evidence/build_meta.json",
+   "kind": "json",
+   "ignore": []
+  },
+  {
+   "name": "boilerplate model",
+   "path": "models/boiler.pkl",
+   "kind": "pickle",
+   "ignore": [
+    "^/meta/(seconds|script_sha256|rules_module_sha256|built_by)$"
+   ]
+  },
+  {
+   "name": "boilerplate model meta",
+   "path": "models/boiler.pkl.meta.json",
+   "kind": "json",
+   "ignore": []
+  },
+  {
+   "name": "base blocks",
+   "path": "store/base/blocks.parquet",
+   "kind": "table"
+  },
+  {
+   "name": "base docs",
+   "path": "store/base/docs",
+   "kind": "table",
+   "order": "ignore"
+  },
+  {
+   "name": "base doc blocks",
+   "path": "store/base/doc_blocks",
+   "kind": "table",
+   "order": "ignore"
+  },
+  {
+   "name": "base meta",
+   "path": "store/base/base_meta.json",
+   "kind": "json",
+   "ignore": []
+  },
+  {
+   "name": "index attach",
+   "path": "store/index/attach.parquet",
+   "kind": "table"
+  },
+  {
+   "name": "index packets",
+   "path": "store/index/packets.parquet",
+   "kind": "table"
+  },
+  {
+   "name": "index meta",
+   "path": "store/index/index_meta.json",
+   "kind": "json",
+   "ignore": []
+  },
+  {
+   "name": "clean sections",
+   "path": "store/clean/*/sections",
+   "kind": "table",
+   "order": "ignore"
+  },
+  {
+   "name": "clean distinct texts",
+   "path": "store/clean/*/texts.parquet",
+   "kind": "table",
+   "order": "ignore"
+  },
+  {
+   "name": "clean dropped",
+   "path": "store/clean/*/dropped_no_target_signal.jsonl.gz",
+   "kind": "lines",
+   "order": "ignore"
+  },
+  {
+   "name": "clean meta",
+   "path": "store/clean/*/clean_meta.json",
+   "kind": "json",
+   "ignore": []
+  },
+  {
+   "name": "mask cache",
+   "path": "store/mask/*",
+   "kind": "table",
+   "order": "ignore"
+  },
+  {
+   "name": "mask meta",
+   "path": "store/mask/*/mask_meta-*.json",
+   "kind": "json",
+   "ignore": []
+  },
+  {
+   "name": "view sections",
+   "path": "store/view/*/sections_view.parquet",
+   "kind": "table"
+  },
+  {
+   "name": "view packets",
+   "path": "store/view/*/packets_view.parquet",
+   "kind": "table"
+  },
+  {
+   "name": "render meta",
+   "path": "store/view/*/render_meta.json",
+   "kind": "json",
+   "ignore": []
+  },
+  {
+   "name": "inventory report",
+   "path": "store/view/*/inventory.json",
+   "kind": "json",
+   "ignore": []
+  },
+  {
+   "name": "leak audit report",
+   "path": "store/view/*/leak_audit.json",
+   "kind": "json",
+   "ignore": []
+  },
+  {
+   "name": "strong leak scan report",
+   "path": "store/view/*/leak_scan_strong.json",
+   "kind": "json",
+   "ignore": []
+  },
+  {
+   "name": "strong leak scan samples",
+   "path": "store/view/*/samples_strong.jsonl",
+   "kind": "lines"
+  },
+  {
+   "name": "audit cache",
+   "path": "store/audit/*",
+   "kind": "table",
+   "order": "ignore"
+  }
+ ],
+ "json_ignore": [
+  "(^|/)seconds$",
+  "_s$",
+  "/phase_s/",
+  "_utc$",
+  "sha256_8$",
+  "/cache_key$",
+  "/kernel$",
+  "/built_by$",
+  "^/masker$",
+  "(^|/)script$",
+  "_sha256$",
+  "/masker_key$",
+  "/blocksplit$"
+ ]
+}

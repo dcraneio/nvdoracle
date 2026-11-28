@@ -1,0 +1,433 @@
+{
+ "checks": "$NVDORACLE_WORK/repo/tests/compare/ranker_chain.json",
+ "ref": "<working folder, not published>",
+ "cand": "<working folder, not published>",
+ "pass": false,
+ "skipped": [],
+ "map": [
+  "<working folder, not published>=<working folder, not published>"
+ ],
+ "json_ignore": [
+  "(^|/)seconds$",
+  "_s$",
+  "_utc$",
+  "(^|/)script$",
+  "_sha256$",
+  "^/fit_seconds_by_job/",
+  "^/fit_seconds_sum$"
+ ],
+ "items": [
+  {
+   "name": "sections facts",
+   "path": "sections.secfacts.pkl",
+   "kind": "pickle",
+   "match": true,
+   "how": "loaded",
+   "ignored": [
+    "^/script_sha256$"
+   ],
+   "ref_sha256": "ebe82e503cc40f6d7ba92729a4db46e0342f3653b795f79d2c06d834aceb2c97",
+   "cand_sha256": "ee211025b17f8aeb50a87cde8f283253421f931c4e890ef179167a6d19158ef8"
+  },
+  {
+   "name": "table features",
+   "path": "table/features_one.npz",
+   "kind": "arrays",
+   "match": true,
+   "arrays": 10,
+   "differs": []
+  },
+  {
+   "name": "table candidates",
+   "path": "table/candidates.npy",
+   "kind": "arrays",
+   "match": true,
+   "arrays": 1,
+   "differs": []
+  },
+  {
+   "name": "table summary",
+   "path": "table/summary.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 40,
+   "ignored_keys": [
+    "/runs[]/heldout_sha256",
+    "/runs[]/val_sha256",
+    "/script_sha256",
+    "/seconds"
+   ],
+   "differs": [],
+   "n_differs": 0
+  },
+  {
+   "name": "drift features",
+   "path": "features_drift_one.npz",
+   "kind": "arrays",
+   "match": true,
+   "arrays": 10,
+   "differs": []
+  },
+  {
+   "name": "drift info",
+   "path": "features_drift_one.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 83,
+   "ignored_keys": [
+    "/script_sha256"
+   ],
+   "differs": [],
+   "n_differs": 0
+  },
+  {
+   "name": "experts per CVE",
+   "path": "experts_l1_1000_cves.jsonl.gz",
+   "kind": "lines",
+   "match": true,
+   "sha256": "4ae372bdb50bc2126ae26e60e6f30fa412dc954eca49a853a6d26f491deff24a"
+  },
+  {
+   "name": "experts summary",
+   "path": "experts_l1_1000.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 221,
+   "ignored_keys": [
+    "/script_sha256",
+    "/seconds"
+   ],
+   "differs": [],
+   "n_differs": 0
+  },
+  {
+   "name": "experts candidate scores",
+   "path": "experts_l1_1000_scores.npz",
+   "kind": "arrays",
+   "match": true,
+   "arrays": 6,
+   "differs": []
+  },
+  {
+   "name": "experts curve",
+   "path": "experts_l1_1000_curve.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 125,
+   "ignored_keys": [
+    "/cache_dir",
+    "/fit_seconds_by_job/a:chrome-cve-admin@google.com|0",
+    "/fit_seconds_by_job/a:chrome-cve-admin@google.com|1",
+    "/fit_seconds_by_job/a:chrome-cve-admin@google.com|2",
+    "/fit_seconds_by_job/a:chrome-cve-admin@google.com|3",
+    "/fit_seconds_by_job/a:chrome-cve-admin@google.com|4",
+    "/fit_seconds_by_job/a:ics-cert@hq.dhs.gov|0",
+    "/fit_seconds_by_job/a:ics-cert@hq.dhs.gov|1",
+    "/fit_seconds_by_job/a:ics-cert@hq.dhs.gov|2",
+    "/fit_seconds_by_job/a:ics-cert@hq.dhs.gov|3",
+    "/fit_seconds_by_job/a:ics-cert@hq.dhs.gov|4",
+    "/fit_seconds_by_job/a:jenkinsci-cert@googlegroups.com|0",
+    "/fit_seconds_by_job/a:jenkinsci-cert@googlegroups.com|1",
+    "/fit_seconds_by_job/a:jenkinsci-cert@googlegroups.com|2",
+    "/fit_seconds_by_job/a:jenkinsci-cert@googlegroups.com|3",
+    "/fit_seconds_by_job/a:jenkinsci-cert@googlegroups.com|4",
+    "/fit_seconds_by_job/a:mobile.security@samsung.com|0",
+    "/fit_seconds_by_job/a:mobile.security@samsung.com|1",
+    "/fit_seconds_by_job/a:mobile.security@samsung.com|2",
+    "/fit_seconds_by_job/a:mobile.security@samsung.com|3",
+    "/fit_seconds_by_job/a:mobile.security@samsung.com|4",
+    "/fit_seconds_by_job/a:product-security@apple.com|0",
+    "/fit_seconds_by_job/a:product-security@apple.com|1",
+    "/fit_seconds_by_job/a:product-security@apple.com|2",
+    "/fit_seconds_by_job/a:product-security@apple.com|3",
+    "/fit_seconds_by_job/a:product-security@apple.com|4",
+    "/fit_seconds_by_job/a:product-security@qualcomm.com|0",
+    "/fit_seconds_by_job/a:product-security@qualcomm.com|1",
+    "/fit_seconds_by_job/a:product-security@qualcomm.com|2",
+    "/fit_seconds_by_job/a:product-security@qualcomm.com|3",
+    "/fit_seconds_by_job/a:product-security@qualcomm.com|4",
+    "/fit_seconds_by_job/a:productcert@siemens.com|0",
+    "/fit_seconds_by_job/a:productcert@siemens.com|1",
+    "/fit_seconds_by_job/a:productcert@siemens.com|2",
+    "/fit_seconds_by_job/a:productcert@siemens.com|3",
+    "/fit_seconds_by_job/a:productcert@siemens.com|4",
+    "/fit_seconds_by_job/a:psirt@adobe.com|0",
+    "/fit_seconds_by_job/a:psirt@adobe.com|1",
+    "/fit_seconds_by_job/a:psirt@adobe.com|2",
+    "/fit_seconds_by_job/a:psirt@adobe.com|3",
+    "/fit_seconds_by_job/a:psirt@adobe.com|4",
+    "/fit_seconds_by_job/a:psirt@cisco.com|0",
+    "/fit_seconds_by_job/a:psirt@cisco.com|1",
+    "/fit_seconds_by_job/a:psirt@cisco.com|2",
+    "/fit_seconds_by_job/a:psirt@cisco.com|3",
+    "/fit_seconds_by_job/a:psirt@cisco.com|4",
+    "/fit_seconds_by_job/a:psirt@huawei.com|0",
+    "/fit_seconds_by_job/a:psirt@huawei.com|1",
+    "/fit_seconds_by_job/a:psirt@huawei.com|2",
+    "/fit_seconds_by_job/a:psirt@huawei.com|3",
+    "/fit_seconds_by_job/a:psirt@huawei.com|4",
+    "/fit_seconds_by_job/a:psirt@us.ibm.com|0",
+    "/fit_seconds_by_job/a:psirt@us.ibm.com|1",
+    "/fit_seconds_by_job/a:psirt@us.ibm.com|2",
+    "/fit_seconds_by_job/a:psirt@us.ibm.com|3",
+    "/fit_seconds_by_job/a:psirt@us.ibm.com|4",
+    "/fit_seconds_by_job/a:secalert@redhat.com|0",
+    "/fit_seconds_by_job/a:secalert@redhat.com|1",
+    "/fit_seconds_by_job/a:secalert@redhat.com|2",
+    "/fit_seconds_by_job/a:secalert@redhat.com|3",
+    "/fit_seconds_by_job/a:secalert@redhat.com|4",
+    "/fit_seconds_by_job/a:secalert_us@oracle.com|0",
+    "/fit_seconds_by_job/a:secalert_us@oracle.com|1",
+    "/fit_seconds_by_job/a:secalert_us@oracle.com|2",
+    "/fit_seconds_by_job/a:secalert_us@oracle.com|3",
+    "/fit_seconds_by_job/a:secalert_us@oracle.com|4",
+    "/fit_seconds_by_job/a:secure@intel.com|0",
+    "/fit_seconds_by_job/a:secure@intel.com|1",
+    "/fit_seconds_by_job/a:secure@intel.com|2",
+    "/fit_seconds_by_job/a:secure@intel.com|3",
+    "/fit_seconds_by_job/a:secure@intel.com|4",
+    "/fit_seconds_by_job/a:secure@microsoft.com|0",
+    "/fit_seconds_by_job/a:secure@microsoft.com|1",
+    "/fit_seconds_by_job/a:secure@microsoft.com|2",
+    "/fit_seconds_by_job/a:secure@microsoft.com|3",
+    "/fit_seconds_by_job/a:secure@microsoft.com|4",
+    "/fit_seconds_by_job/a:security@android.com|0",
+    "/fit_seconds_by_job/a:security@android.com|1",
+    "/fit_seconds_by_job/a:security@android.com|2",
+    "/fit_seconds_by_job/a:security@android.com|3",
+    "/fit_seconds_by_job/a:security@android.com|4",
+    "/fit_seconds_by_job/a:security@apache.org|0",
+    "/fit_seconds_by_job/a:security@apache.org|1",
+    "/fit_seconds_by_job/a:security@apache.org|2",
+    "/fit_seconds_by_job/a:security@apache.org|3",
+    "/fit_seconds_by_job/a:security@apache.org|4",
+    "/fit_seconds_by_job/a:security@huntr.dev|0",
+    "/fit_seconds_by_job/a:security@huntr.dev|1",
+    "/fit_seconds_by_job/a:security@huntr.dev|2",
+    "/fit_seconds_by_job/a:security@huntr.dev|3",
+    "/fit_seconds_by_job/a:security@huntr.dev|4",
+    "/fit_seconds_by_job/a:security_alert@emc.com|0",
+    "/fit_seconds_by_job/a:security_alert@emc.com|1",
+    "/fit_seconds_by_job/a:security_alert@emc.com|2",
+    "/fit_seconds_by_job/a:security_alert@emc.com|3",
+    "/fit_seconds_by_job/a:security_alert@emc.com|4",
+    "/fit_seconds_by_job/a:talos-cna@cisco.com|0",
+    "/fit_seconds_by_job/a:talos-cna@cisco.com|1",
+    "/fit_seconds_by_job/a:talos-cna@cisco.com|2",
+    "/fit_seconds_by_job/a:talos-cna@cisco.com|3",
+    "/fit_seconds_by_job/a:talos-cna@cisco.com|4",
+    "/fit_seconds_by_job/a:vultures@jpcert.or.jp|0",
+    "/fit_seconds_by_job/a:vultures@jpcert.or.jp|1",
+    "/fit_seconds_by_job/a:vultures@jpcert.or.jp|2",
+    "/fit_seconds_by_job/a:vultures@jpcert.or.jp|3",
+    "/fit_seconds_by_job/a:vultures@jpcert.or.jp|4",
+    "/fit_seconds_by_job/a:zdi-disclosures@trendmicro.com|0",
+    "/fit_seconds_by_job/a:zdi-disclosures@trendmicro.com|1",
+    "/fit_seconds_by_job/a:zdi-disclosures@trendmicro.com|2",
+    "/fit_seconds_by_job/a:zdi-disclosures@trendmicro.com|3",
+    "/fit_seconds_by_job/a:zdi-disclosures@trendmicro.com|4",
+    "/fit_seconds_by_job/github|0",
+    "/fit_seconds_by_job/github|1",
+    "/fit_seconds_by_job/github|2",
+    "/fit_seconds_by_job/github|3",
+    "/fit_seconds_by_job/github|4",
+    "/fit_seconds_by_job/kernel|0",
+    "/fit_seconds_by_job/kernel|1",
+    "/fit_seconds_by_job/kernel|2",
+    "/fit_seconds_by_job/kernel|3",
+    "/fit_seconds_by_job/kernel|4",
+    "/fit_seconds_by_job/mitre|0",
+    "/fit_seconds_by_job/mitre|1",
+    "/fit_seconds_by_job/mitre|2",
+    "/fit_seconds_by_job/mitre|3",
+    "/fit_seconds_by_job/mitre|4",
+    "/fit_seconds_by_job/residual|0",
+    "/fit_seconds_by_job/residual|1",
+    "/fit_seconds_by_job/residual|2",
+    "/fit_seconds_by_job/residual|3",
+    "/fit_seconds_by_job/residual|4",
+    "/fit_seconds_by_job/vuldb|0",
+    "/fit_seconds_by_job/vuldb|1",
+    "/fit_seconds_by_job/vuldb|2",
+    "/fit_seconds_by_job/vuldb|3",
+    "/fit_seconds_by_job/vuldb|4",
+    "/fit_seconds_by_job/wordpress|0",
+    "/fit_seconds_by_job/wordpress|1",
+    "/fit_seconds_by_job/wordpress|2",
+    "/fit_seconds_by_job/wordpress|3",
+    "/fit_seconds_by_job/wordpress|4",
+    "/fit_seconds_sum",
+    "/script_sha256"
+   ],
+   "differs": [],
+   "n_differs": 0
+  },
+  {
+   "name": "experts curve arrays",
+   "path": "experts_l1_1000_curve.npz",
+   "kind": "arrays",
+   "match": true,
+   "arrays": 7,
+   "differs": []
+  },
+  {
+   "name": "global stub",
+   "path": "global_stub_l1_1000_cves.jsonl.gz",
+   "kind": "lines",
+   "match": true,
+   "sha256": "05dfd2e9a8b64e10211ac68ec677c67af7c5ae81e56412c5f59b95df6b159695"
+  },
+  {
+   "name": "kernel classes",
+   "path": "kernel_cia_classes_gold.json",
+   "kind": "json",
+   "match": false,
+   "compared_leaves": 540,
+   "ignored_keys": [
+    "/script_sha256"
+   ],
+   "differs": [
+    {
+     "key": "/inputs[4]",
+     "ref": "$NVDORACLE_DATA/cache/empty.jsonl.gz",
+     "cand": "<missing>"
+    }
+   ],
+   "n_differs": 1
+  },
+  {
+   "name": "kernel classes per CVE",
+   "path": "kernel_cia_classes_gold_cves.jsonl.gz",
+   "kind": "lines",
+   "match": true,
+   "sha256": "b9e544e268d58c7f625bc82464b10818955a2905270aacb79fcef006f1d4761f"
+  },
+  {
+   "name": "spec features",
+   "path": "features_drift_spec_one.npz",
+   "kind": "arrays",
+   "match": true,
+   "arrays": 10,
+   "differs": []
+  },
+  {
+   "name": "spec features info",
+   "path": "features_drift_spec_one.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 76,
+   "ignored_keys": [
+    "/script_sha256"
+   ],
+   "differs": [],
+   "n_differs": 0
+  },
+  {
+   "name": "spec experts per CVE",
+   "path": "experts_spec_spec1_cves.jsonl.gz",
+   "kind": "lines",
+   "match": true,
+   "sha256": "40b7f803d0799b1cd77d992834c7c3c4b588b1ca14984eb905f0ae6fa00941cc"
+  },
+  {
+   "name": "spec experts summary",
+   "path": "experts_spec_spec1.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 39,
+   "ignored_keys": [
+    "/script_sha256",
+    "/seconds"
+   ],
+   "differs": [],
+   "n_differs": 0
+  },
+  {
+   "name": "spec experts candidate scores",
+   "path": "experts_spec_spec1_scores.npz",
+   "kind": "arrays",
+   "match": true,
+   "arrays": 6,
+   "differs": []
+  },
+  {
+   "name": "lines",
+   "path": "thresholds_gold.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 843,
+   "ignored_keys": [
+    "/script_sha256"
+   ],
+   "differs": [],
+   "n_differs": 0
+  },
+  {
+   "name": "lines per CVE",
+   "path": "thresholds_gold_cves.jsonl.gz",
+   "kind": "lines",
+   "match": true,
+   "sha256": "ca9f823f91072242844fd288387f2b229834b90d83e8c6a1c6bb193a6400fc17"
+  },
+  {
+   "name": "pick vectors",
+   "path": "pick_vectors_cves.jsonl.gz",
+   "kind": "lines",
+   "match": true,
+   "sha256": "f3ee1977906628a4c49cd1de8348dbea9c5416fc23eb0ac8bf007a87799164de"
+  },
+  {
+   "name": "pick vectors check",
+   "path": "pick_vectors_check.json",
+   "kind": "json",
+   "match": false,
+   "compared_leaves": 4,
+   "ignored_keys": [],
+   "differs": [
+    {
+     "key": "/pick_mismatch",
+     "ref": 14261,
+     "cand": "<missing>"
+    },
+    {
+     "key": "/runner_mismatch",
+     "ref": 39006,
+     "cand": "<missing>"
+    }
+   ],
+   "n_differs": 2
+  },
+  {
+   "name": "composed out-of-fold",
+   "path": "oof_composed_cves.jsonl.gz",
+   "kind": "lines",
+   "match": true,
+   "sha256": "7aec0b20305459d0171feaddcf1a4e673f3087d5abfa57b2e752dd08214a751d"
+  },
+  {
+   "name": "composed out-of-fold summary",
+   "path": "oof_composed.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 2,
+   "ignored_keys": [
+    "/inputs/$NVDORACLE_DATA/derived/labels-clean-scrubbed-relabel-20260928.jsonl.gz",
+    "/inputs/<working folder, not published>",
+    "/inputs/<working folder, not published>",
+    "/inputs/<working folder, not published>",
+    "/inputs/<working folder, not published>",
+    "/inputs/<working folder, not published>",
+    "/inputs/<working folder, not published>",
+    "/inputs/<working folder, not published>",
+    "/inputs/<working folder, not published>",
+    "/script_sha256",
+    "/seconds"
+   ],
+   "differs": [],
+   "n_differs": 0
+  }
+ ],
+ "unchecked_ref_files": [],
+ "candidate_only_files": [],
+ "tool_sha8": "4ce9aa67"
+}

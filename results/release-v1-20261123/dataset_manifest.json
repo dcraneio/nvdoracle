@@ -1,0 +1,39 @@
+{
+ "rows": 379973,
+ "populations": {
+  "scored_no_pick": 999,
+  "test_2026": 14833,
+  "training_oof": 138785,
+  "unscored": 225356
+ },
+ "snapshot": "2026-09-26",
+ "checks": {
+  "training_oof_exact_pct": [
+   69.9687,
+   138785
+  ],
+  "test_2026_exact_pct": [
+   59.5294,
+   14833
+  ],
+  "unscored_whole_answered": 84848
+ },
+ "expected": {
+  "training_oof_exact_pct": 69.9687,
+  "test_2026_exact_pct": 59.5294,
+  "unscored_whole_answered": null
+ },
+ "checks_pass": true,
+ "inputs_sha256": {
+  "manifest.json": "11c4ad4528398bd477848923f875b1cc10dcb61ce32ff85c9eca782f14b2f405",
+  "refs-sections-20261014-gold.jsonl.gz": "8c9e0395ffcd5e9763f9fcae38e1213999e16771775f0195964d09e24b3252e8",
+  "oof_composed_cves.jsonl.gz": "1a2562f4100a968b9cdbebab560f355b47ee2cdc7233f6f4b99d387cd71f299a",
+  "pm_oof_cves.jsonl.gz": "8bc980aa6e2e28a0b2ce94976fbcef0fb23b10d03408d7894cd45c53c0aedcbd",
+  "pm_rows_oof.npz": "0538318c1ccac9087e4d9cdb2fce4572ced4671ec0c8e23d4fc866260ea72b52",
+  "lines.json": "01358e62c7786cc51ac7ae1895039663b5b6052a796c9dd1929f16e149c15798",
+  "conf_cves.jsonl.gz": "fdc94b30ef2fe0b88f4377e4af0eef7bf98bfd216d67ff098867086d74a8dc91"
+ },
+ "script_sha256": "77516b3d768f2584830c6359ea677b93baaf913b194b35d8ac252b46c6d28a5c",
+ "output_sha256": "0745ffdc91b8afadf80b9f23ddf0228a815a5e08db2da15f2d4d5a2d141d0aeb",
+ "seconds": 40.2
+}

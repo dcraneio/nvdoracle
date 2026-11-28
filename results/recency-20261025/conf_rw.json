@@ -1,0 +1,130 @@
+{
+ "lines_json": "<working folder, not published>",
+ "lines_sha256": "674173ff9af35963ba353c31d7621691070afc1f76f504ce79ed082fdaf4d9be",
+ "cves": 14833,
+ "nvd_known": 14833,
+ "whole": {
+  "answered": 3885,
+  "answered_pct": 26.19,
+  "precision_pct": 90.84
+ },
+ "per_metric": {
+  "AV": {
+   "answered": 14751,
+   "answered_pct": 99.45,
+   "precision_pct": 95.33
+  },
+  "AC": {
+   "answered": 14812,
+   "answered_pct": 99.86,
+   "precision_pct": 96.58
+  },
+  "PR": {
+   "answered": 11576,
+   "answered_pct": 78.04,
+   "precision_pct": 94.89
+  },
+  "UI": {
+   "answered": 14621,
+   "answered_pct": 98.57,
+   "precision_pct": 95.15
+  },
+  "S": {
+   "answered": 14819,
+   "answered_pct": 99.91,
+   "precision_pct": 95.51
+  },
+  "C": {
+   "answered": 11975,
+   "answered_pct": 80.73,
+   "precision_pct": 93.02
+  },
+  "I": {
+   "answered": 12426,
+   "answered_pct": 83.77,
+   "precision_pct": 92.52
+  },
+  "A": {
+   "answered": 13336,
+   "answered_pct": 89.91,
+   "precision_pct": 93.64
+  }
+ },
+ "p_exact": {
+  "mean_p_exact_pct": 63.28,
+  "exact_pct": 59.6,
+  "brier": 0.1747,
+  "deciles": [
+   {
+    "cves": 1484,
+    "p_lo": 0.0,
+    "p_hi": 0.2428,
+    "mean_p_exact_pct": 15.51,
+    "exact_pct": 17.39
+   },
+   {
+    "cves": 1484,
+    "p_lo": 0.2428,
+    "p_hi": 0.3774,
+    "mean_p_exact_pct": 29.47,
+    "exact_pct": 25.67
+   },
+   {
+    "cves": 1484,
+    "p_lo": 0.3774,
+    "p_hi": 0.4607,
+    "mean_p_exact_pct": 42.34,
+    "exact_pct": 36.32
+   },
+   {
+    "cves": 1483,
+    "p_lo": 0.4607,
+    "p_hi": 0.5472,
+    "mean_p_exact_pct": 50.41,
+    "exact_pct": 47.34
+   },
+   {
+    "cves": 1483,
+    "p_lo": 0.5472,
+    "p_hi": 0.6626,
+    "mean_p_exact_pct": 60.72,
+    "exact_pct": 57.65
+   },
+   {
+    "cves": 1483,
+    "p_lo": 0.6626,
+    "p_hi": 0.7862,
+    "mean_p_exact_pct": 71.96,
+    "exact_pct": 66.01
+   },
+   {
+    "cves": 1483,
+    "p_lo": 0.7862,
+    "p_hi": 0.8562,
+    "mean_p_exact_pct": 82.61,
+    "exact_pct": 76.26
+   },
+   {
+    "cves": 1483,
+    "p_lo": 0.8562,
+    "p_hi": 0.9016,
+    "mean_p_exact_pct": 87.66,
+    "exact_pct": 84.56
+   },
+   {
+    "cves": 1483,
+    "p_lo": 0.9016,
+    "p_hi": 0.9556,
+    "mean_p_exact_pct": 93.75,
+    "exact_pct": 92.11
+   },
+   {
+    "cves": 1483,
+    "p_lo": 0.9556,
+    "p_hi": 1.0,
+    "mean_p_exact_pct": 98.47,
+    "exact_pct": 92.78
+   }
+  ]
+ }
+}

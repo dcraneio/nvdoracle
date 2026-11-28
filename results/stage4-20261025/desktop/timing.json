@@ -1,0 +1,160 @@
+{
+ "pass": true,
+ "abs_tol": 3.0,
+ "rel_tol": 0.05,
+ "stages": [
+  {
+   "stage": "secfacts",
+   "ref": {
+    "wall": 10.0,
+    "cpu": null
+   },
+   "cand": {
+    "wall": 9.0,
+    "cpu": 9.51
+   },
+   "verdict": "wall ok"
+  },
+  {
+   "stage": "table",
+   "ref": {
+    "wall": 72.0,
+    "cpu": null
+   },
+   "cand": {
+    "wall": 67.59,
+    "cpu": 571.13
+   },
+   "verdict": "wall ok"
+  },
+  {
+   "stage": "drift",
+   "ref": {
+    "wall": 6.0,
+    "cpu": null
+   },
+   "cand": {
+    "wall": 5.76,
+    "cpu": 6.26
+   },
+   "verdict": "wall ok"
+  },
+  {
+   "stage": "experts",
+   "ref": {
+    "wall": 1068.0,
+    "cpu": null
+   },
+   "cand": {
+    "wall": 1041.27,
+    "cpu": 23878.679999999997
+   },
+   "verdict": "wall ok"
+  },
+  {
+   "stage": "kernel",
+   "ref": {
+    "wall": 16.0,
+    "cpu": null
+   },
+   "cand": {
+    "wall": 14.19,
+    "cpu": 14.69
+   },
+   "verdict": "wall ok"
+  },
+  {
+   "stage": "specfeat",
+   "ref": {
+    "wall": 9.0,
+    "cpu": null
+   },
+   "cand": {
+    "wall": 8.5,
+    "cpu": 9.51
+   },
+   "verdict": "wall ok"
+  },
+  {
+   "stage": "spec",
+   "ref": {
+    "wall": 74.0,
+    "cpu": null
+   },
+   "cand": {
+    "wall": 71.74,
+    "cpu": 1074.44
+   },
+   "verdict": "wall ok"
+  },
+  {
+   "stage": "lines",
+   "ref": {
+    "wall": 5.0,
+    "cpu": null
+   },
+   "cand": {
+    "wall": 4.35,
+    "cpu": 4.85
+   },
+   "verdict": "wall ok"
+  },
+  {
+   "stage": "vectors",
+   "ref": {
+    "wall": 6.0,
+    "cpu": null
+   },
+   "cand": {
+    "wall": 4.17,
+    "cpu": 4.67
+   },
+   "verdict": "wall ok"
+  },
+  {
+   "stage": "compose",
+   "ref": {
+    "wall": 7.0,
+    "cpu": null
+   },
+   "cand": {
+    "wall": 5.63,
+    "cpu": 6.13
+   },
+   "verdict": "wall ok"
+  },
+  {
+   "stage": "chain",
+   "ref": {
+    "wall": 1273.4,
+    "cpu": 26333.93
+   },
+   "cand": {
+    "wall": 1232.38,
+    "cpu": 25580.089999999997
+   },
+   "verdict": "wall ok, cpu ok"
+  },
+  {
+   "stage": "score2026",
+   "ref": {
+    "wall": 52.31,
+    "cpu": 223.94
+   },
+   "cand": {
+    "wall": 48.78,
+    "cpu": 213.93
+   },
+   "verdict": "wall ok, cpu ok"
+  }
+ ],
+ "ref": [
+  "<working folder, not published>",
+  "<working folder, not published>"
+ ],
+ "cand": [
+  "<working folder, not published>",
+  "<working folder, not published>",
+  "<working folder, not published>"
+ ]
+}

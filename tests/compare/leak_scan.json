@@ -1,0 +1,37 @@
+{
+ "chain": "standalone leak scan, --strong (teacher/leak_scan.py)",
+ "note": "2026-10-25 (stage 4)",
+ "ignore_files": [
+  "*.log"
+ ],
+ "json_ignore": [
+  "(^|/)seconds$",
+  "_s$",
+  "/phase_s/",
+  "_utc$",
+  "sha256_8$",
+  "/cache_key$",
+  "/kernel$",
+  "/built_by$",
+  "^/masker$",
+  "(^|/)script$",
+  "_sha256$",
+  "/masker_key$",
+  "/blocksplit$"
+ ],
+ "items": [
+  {
+   "name": "leak scan counts",
+   "path": "leak_scan_strong.json",
+   "kind": "json",
+   "ignore": []
+  },
+  {
+   "name": "leak scan samples",
+   "path": "samples_strong.jsonl",
+   "kind": "lines",
+   "order": "ignore",
+   "why": "samples are taken ORDER BY hash(t.rowid); t is built by a parallel CREATE TABLE AS, so rowids (and the sample order) follow thread scheduling"
+  }
+ ]
+}

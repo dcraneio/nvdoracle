@@ -1,0 +1,33 @@
+{
+ "pull": "data/nvd/cves-20260926",
+ "pull_start_utc": "2026-09-26T15:48:00.000Z",
+ "window_end_utc": "2026-11-21T19:44:38.000Z",
+ "frozen": {
+  "scored": 154617,
+  "rejected": 18412,
+  "unscored": 225356
+ },
+ "frozen_total": 398385,
+ "modified_since_pull": 87154,
+ "transitions": {
+  "new->rejected": 755,
+  "new->scored": 1065,
+  "new->unscored": 30150,
+  "rejected->rejected": 6973,
+  "rejected->unscored": 2,
+  "scored->rejected": 2,
+  "scored->scored": 12470,
+  "scored->scored|nvd_vector_changed": 3,
+  "scored->unscored": 14,
+  "unscored->rejected": 29,
+  "unscored->scored": 571,
+  "unscored->unscored": 35120
+ },
+ "current": {
+  "scored": 156237,
+  "rejected": 19196,
+  "unscored": 254922
+ },
+ "current_total": 430355,
+ "seconds": 141.5
+}

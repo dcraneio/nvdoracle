@@ -1,0 +1,347 @@
+{
+ "script": "conf_oof_r1.py",
+ "lines_json": "$NVDORACLE_DATA/models/confidence-20261025-graded/lines.json",
+ "x": 0.7,
+ "cves": 138785,
+ "cves_2025": 23204,
+ "cves_le2024": 115581,
+ "refit_matches_production": true,
+ "A_production_lines": {
+  "all": {
+   "whole": {
+    "answered": 51700,
+    "answered_pct": 37.25,
+    "precision_pct": 95.06,
+    "accuracy_all_pct": 69.97
+   },
+   "AV": {
+    "answered": 134720,
+    "answered_pct": 97.07,
+    "precision_pct": 96.36,
+    "accuracy_all_pct": 95.12
+   },
+   "AC": {
+    "answered": 138452,
+    "answered_pct": 99.76,
+    "precision_pct": 97.95,
+    "accuracy_all_pct": 97.86
+   },
+   "PR": {
+    "answered": 108996,
+    "answered_pct": 78.54,
+    "precision_pct": 95.68,
+    "accuracy_all_pct": 89.12
+   },
+   "UI": {
+    "answered": 136667,
+    "answered_pct": 98.47,
+    "precision_pct": 96.77,
+    "accuracy_all_pct": 96.33
+   },
+   "S": {
+    "answered": 138076,
+    "answered_pct": 99.49,
+    "precision_pct": 97.66,
+    "accuracy_all_pct": 97.45
+   },
+   "C": {
+    "answered": 122162,
+    "answered_pct": 88.02,
+    "precision_pct": 95.2,
+    "accuracy_all_pct": 90.98
+   },
+   "I": {
+    "answered": 125686,
+    "answered_pct": 90.56,
+    "precision_pct": 95.21,
+    "accuracy_all_pct": 91.71
+   },
+   "A": {
+    "answered": 128839,
+    "answered_pct": 92.83,
+    "precision_pct": 95.49,
+    "accuracy_all_pct": 92.79
+   }
+  },
+  "scored_2025": {
+   "whole": {
+    "answered": 12113,
+    "answered_pct": 52.2,
+    "precision_pct": 95.14,
+    "accuracy_all_pct": 76.14
+   },
+   "AV": {
+    "answered": 23045,
+    "answered_pct": 99.31,
+    "precision_pct": 97.98,
+    "accuracy_all_pct": 97.65
+   },
+   "AC": {
+    "answered": 23188,
+    "answered_pct": 99.93,
+    "precision_pct": 98.15,
+    "accuracy_all_pct": 98.13
+   },
+   "PR": {
+    "answered": 19531,
+    "answered_pct": 84.17,
+    "precision_pct": 96.95,
+    "accuracy_all_pct": 91.94
+   },
+   "UI": {
+    "answered": 23040,
+    "answered_pct": 99.29,
+    "precision_pct": 98.15,
+    "accuracy_all_pct": 97.93
+   },
+   "S": {
+    "answered": 23184,
+    "answered_pct": 99.91,
+    "precision_pct": 98.25,
+    "accuracy_all_pct": 98.21
+   },
+   "C": {
+    "answered": 21012,
+    "answered_pct": 90.55,
+    "precision_pct": 95.11,
+    "accuracy_all_pct": 91.98
+   },
+   "I": {
+    "answered": 21474,
+    "answered_pct": 92.54,
+    "precision_pct": 95.07,
+    "accuracy_all_pct": 92.58
+   },
+   "A": {
+    "answered": 22194,
+    "answered_pct": 95.65,
+    "precision_pct": 95.95,
+    "accuracy_all_pct": 94.23
+   }
+  },
+  "era 2020-2022": {
+   "whole": {
+    "answered": 17905,
+    "answered_pct": 29.54,
+    "precision_pct": 94.86,
+    "accuracy_all_pct": 65.92
+   },
+   "AV": {
+    "answered": 57870,
+    "answered_pct": 95.48,
+    "precision_pct": 95.58,
+    "accuracy_all_pct": 93.72
+   },
+   "AC": {
+    "answered": 60387,
+    "answered_pct": 99.64,
+    "precision_pct": 97.9,
+    "accuracy_all_pct": 97.76
+   },
+   "PR": {
+    "answered": 44617,
+    "answered_pct": 73.62,
+    "precision_pct": 95.12,
+    "accuracy_all_pct": 87.33
+   },
+   "UI": {
+    "answered": 59517,
+    "answered_pct": 98.2,
+    "precision_pct": 96.23,
+    "accuracy_all_pct": 95.71
+   },
+   "S": {
+    "answered": 60074,
+    "answered_pct": 99.12,
+    "precision_pct": 97.11,
+    "accuracy_all_pct": 96.75
+   },
+   "C": {
+    "answered": 52078,
+    "answered_pct": 85.93,
+    "precision_pct": 95.05,
+    "accuracy_all_pct": 89.96
+   },
+   "I": {
+    "answered": 54112,
+    "answered_pct": 89.28,
+    "precision_pct": 95.17,
+    "accuracy_all_pct": 91.03
+   },
+   "A": {
+    "answered": 55242,
+    "answered_pct": 91.15,
+    "precision_pct": 95.24,
+    "accuracy_all_pct": 91.89
+   }
+  },
+  "era 2023+": {
+   "whole": {
+    "answered": 29728,
+    "answered_pct": 46.32,
+    "precision_pct": 95.18,
+    "accuracy_all_pct": 74.25
+   },
+   "AV": {
+    "answered": 63457,
+    "answered_pct": 98.87,
+    "precision_pct": 97.23,
+    "accuracy_all_pct": 96.72
+   },
+   "AC": {
+    "answered": 64128,
+    "answered_pct": 99.91,
+    "precision_pct": 98.26,
+    "accuracy_all_pct": 98.22
+   },
+   "PR": {
+    "answered": 52665,
+    "answered_pct": 82.05,
+    "precision_pct": 96.15,
+    "accuracy_all_pct": 90.51
+   },
+   "UI": {
+    "answered": 63417,
+    "answered_pct": 98.8,
+    "precision_pct": 97.51,
+    "accuracy_all_pct": 97.19
+   },
+   "S": {
+    "answered": 64111,
+    "answered_pct": 99.89,
+    "precision_pct": 98.25,
+    "accuracy_all_pct": 98.2
+   },
+   "C": {
+    "answered": 57927,
+    "answered_pct": 90.25,
+    "precision_pct": 95.29,
+    "accuracy_all_pct": 91.98
+   },
+   "I": {
+    "answered": 59143,
+    "answered_pct": 92.15,
+    "precision_pct": 95.2,
+    "accuracy_all_pct": 92.39
+   },
+   "A": {
+    "answered": 60958,
+    "answered_pct": 94.97,
+    "precision_pct": 95.73,
+    "accuracy_all_pct": 93.82
+   }
+  },
+  "era <=2019": {
+   "whole": {
+    "answered": 4067,
+    "answered_pct": 29.06,
+    "precision_pct": 95.06,
+    "accuracy_all_pct": 67.85
+   },
+   "AV": {
+    "answered": 13393,
+    "answered_pct": 95.71,
+    "precision_pct": 95.56,
+    "accuracy_all_pct": 93.86
+   },
+   "AC": {
+    "answered": 13937,
+    "answered_pct": 99.6,
+    "precision_pct": 96.79,
+    "accuracy_all_pct": 96.66
+   },
+   "PR": {
+    "answered": 11714,
+    "answered_pct": 83.71,
+    "precision_pct": 95.68,
+    "accuracy_all_pct": 90.52
+   },
+   "UI": {
+    "answered": 13733,
+    "answered_pct": 98.14,
+    "precision_pct": 95.71,
+    "accuracy_all_pct": 95.06
+   },
+   "S": {
+    "answered": 13891,
+    "answered_pct": 99.27,
+    "precision_pct": 97.28,
+    "accuracy_all_pct": 97.02
+   },
+   "C": {
+    "answered": 12157,
+    "answered_pct": 86.88,
+    "precision_pct": 95.39,
+    "accuracy_all_pct": 90.75
+   },
+   "I": {
+    "answered": 12431,
+    "answered_pct": 88.84,
+    "precision_pct": 95.43,
+    "accuracy_all_pct": 91.57
+   },
+   "A": {
+    "answered": 12639,
+    "answered_pct": 90.32,
+    "precision_pct": 95.44,
+    "accuracy_all_pct": 91.94
+   }
+  }
+ },
+ "B_lines_fit_le2024_applied_2025": {
+  "whole": {
+   "answered": 11769,
+   "answered_pct": 50.72,
+   "precision_pct": 95.14,
+   "accuracy_all_pct": 76.14
+  },
+  "AV": {
+   "answered": 23029,
+   "answered_pct": 99.25,
+   "precision_pct": 98.02,
+   "accuracy_all_pct": 97.65
+  },
+  "AC": {
+   "answered": 23180,
+   "answered_pct": 99.9,
+   "precision_pct": 98.18,
+   "accuracy_all_pct": 98.13
+  },
+  "PR": {
+   "answered": 19015,
+   "answered_pct": 81.95,
+   "precision_pct": 97.18,
+   "accuracy_all_pct": 91.94
+  },
+  "UI": {
+   "answered": 23037,
+   "answered_pct": 99.28,
+   "precision_pct": 98.16,
+   "accuracy_all_pct": 97.93
+  },
+  "S": {
+   "answered": 23177,
+   "answered_pct": 99.88,
+   "precision_pct": 98.25,
+   "accuracy_all_pct": 98.21
+  },
+  "C": {
+   "answered": 20977,
+   "answered_pct": 90.4,
+   "precision_pct": 95.06,
+   "accuracy_all_pct": 91.98
+  },
+  "I": {
+   "answered": 21233,
+   "answered_pct": 91.51,
+   "precision_pct": 95.3,
+   "accuracy_all_pct": 92.58
+  },
+  "A": {
+   "answered": 22139,
+   "answered_pct": 95.41,
+   "precision_pct": 96.0,
+   "accuracy_all_pct": 94.23
+  }
+ }
+}

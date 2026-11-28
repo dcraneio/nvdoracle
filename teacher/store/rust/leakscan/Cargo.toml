@@ -1,0 +1,19 @@
+[package]
+name = "leakscan"
+version = "0.1.0"
+edition = "2021"
+description = "Merged teacher leak audit kernels (Python-re-exact NOISE/VER/CTX/LAB, RE2-semantics strong classes); 2026-10-25"
+
+[lib]
+name = "leakscan"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = { version = "0.23", features = ["extension-module", "abi3-py38"] }
+regex = "1"
+aho-corasick = "1"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1

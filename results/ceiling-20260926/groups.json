@@ -1,0 +1,156 @@
+{
+ "generated_utc": "2026-09-26T16:01:04Z",
+ "script_sha256": "0308b21363a45c1614aae50ebbff7c691512cd063e1865bf16f0d7e32e7ba351",
+ "cvss31_sha256": "6b1ca79c0cda393b26a281c642bd4b1de61ac06e1def56159705286bc416ba94",
+ "input": "data/derived/labels-20260926.jsonl.gz",
+ "input_sha256": "c4b0d5db1367e87e7e618b4899125a021fbe408459f381228be4b3dcc0eaa591",
+ "labeled": 154617,
+ "level1_exact_text": {
+  "groups_ge2": 2611,
+  "items_in_groups": 8558,
+  "share_of_labeled": 0.0553,
+  "largest_groups": [
+   61,
+   44,
+   37,
+   36,
+   36,
+   35,
+   34,
+   34,
+   31,
+   30
+  ],
+  "groups_with_more_than_one_vector": 678,
+  "share_groups_inconsistent": 0.2597,
+  "ceiling_exact_vector": 0.8733,
+  "ceiling_per_metric": {
+   "AV": 0.9725,
+   "AC": 0.9877,
+   "PR": 0.9465,
+   "UI": 0.9699,
+   "S": 0.9875,
+   "C": 0.9649,
+   "I": 0.968,
+   "A": 0.9743
+  },
+  "ceiling_severity": 0.9329,
+  "pairs_total": 24627,
+  "pair_agreement_exact_vector": 0.8072,
+  "pair_disagreement_by_published_gap": {
+   "1-2_years": {
+    "pairs": 2612,
+    "disagree": 0.459
+   },
+   "3+_years": {
+    "pairs": 397,
+    "disagree": 0.6927
+   },
+   "same_year": {
+    "pairs": 21618,
+    "disagree": 0.1515
+   }
+  },
+  "ceiling_excluding_largest_10_groups": 0.8685
+ },
+ "level2_masked_template": {
+  "groups_ge2": 4590,
+  "items_in_groups": 15445,
+  "share_of_labeled": 0.0999,
+  "largest_groups": [
+   66,
+   61,
+   44,
+   37,
+   37,
+   36,
+   36,
+   35,
+   34,
+   34
+  ],
+  "groups_with_more_than_one_vector": 1091,
+  "share_groups_inconsistent": 0.2377,
+  "ceiling_exact_vector": 0.8915,
+  "ceiling_per_metric": {
+   "AV": 0.9796,
+   "AC": 0.9923,
+   "PR": 0.9521,
+   "UI": 0.9768,
+   "S": 0.9905,
+   "C": 0.9691,
+   "I": 0.9714,
+   "A": 0.9781
+  },
+  "ceiling_severity": 0.9419,
+  "pairs_total": 46180,
+  "pair_agreement_exact_vector": 0.8422,
+  "pair_disagreement_by_published_gap": {
+   "1-2_years": {
+    "pairs": 5691,
+    "disagree": 0.3376
+   },
+   "3+_years": {
+    "pairs": 472,
+    "disagree": 0.6483
+   },
+   "same_year": {
+    "pairs": 39872,
+    "disagree": 0.1269
+   }
+  },
+  "ceiling_excluding_largest_10_groups": 0.8893
+ },
+ "mask_rules": [
+  {
+   "name": "url",
+   "pattern": "https?://\\S+",
+   "replacement": "<URL>"
+  },
+  {
+   "name": "cve_id",
+   "pattern": "\\bCVE-\\d{4}-\\d{4,}\\b",
+   "replacement": "<CVE>"
+  },
+  {
+   "name": "quoted",
+   "pattern": "(?<![\\w])(?:'[^'\\n]{1,120}'|\\\"[^\\\"\\n]{1,120}\\\"|`[^`\\n]{1,120}`)(?![\\w])",
+   "replacement": "<Q>"
+  },
+  {
+   "name": "path",
+   "pattern": "(?:[A-Za-z]:)?(?:[\\\\/][\\w.\\-~%]+){2,}",
+   "replacement": "<PATH>"
+  },
+  {
+   "name": "filename",
+   "pattern": "\\b[\\w\\-]+\\.(?:php|asp|aspx|jsp|cgi|js|html?|py|pl|cfm|do|action|dll|exe|sys|so|sh|xml|json)\\b",
+   "replacement": "<FILE>"
+  },
+  {
+   "name": "hex",
+   "pattern": "\\b0x[0-9a-fA-F]+\\b",
+   "replacement": "<HEX>"
+  },
+  {
+   "name": "version",
+   "pattern": "\\b[vV]?\\d+(?:[._]\\d+)+(?:[-_.]?[A-Za-z0-9]+)*\\b",
+   "replacement": "<VER>"
+  },
+  {
+   "name": "number",
+   "pattern": "\\b\\d+\\b",
+   "replacement": "<NUM>"
+  }
+ ],
+ "mask_descriptions_changed_by_rule": {
+  "quoted": 18202,
+  "number": 39619,
+  "version": 109668,
+  "path": 18323,
+  "filename": 10424,
+  "url": 1274,
+  "cve_id": 2577,
+  "hex": 4067
+ }
+}

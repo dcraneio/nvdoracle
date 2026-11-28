@@ -1,0 +1,87 @@
+{
+ "checks": "$NVDORACLE_WORK/repo/tests/compare/gold_cache.json",
+ "ref": "<working folder, not published>",
+ "cand": "<working folder, not published>",
+ "pass": true,
+ "skipped": [],
+ "map": [],
+ "json_ignore": [
+  "(^|/)seconds$",
+  "_s$",
+  "/phase_s/",
+  "_utc$",
+  "sha256_8$",
+  "/cache_key$",
+  "/kernel$",
+  "/built_by$",
+  "^/masker$",
+  "(^|/)script$",
+  "_sha256$",
+  "/masker_key$",
+  "/blocksplit$"
+ ],
+ "items": [
+  {
+   "name": "token ids",
+   "path": "ids.bin",
+   "kind": "bytes",
+   "match": true,
+   "ref": "53bc31969e182a6340afa89f7166984d65aa9f2177628f168da2e9ec8dacfce6",
+   "cand": "53bc31969e182a6340afa89f7166984d65aa9f2177628f168da2e9ec8dacfce6"
+  },
+  {
+   "name": "text keys",
+   "path": "keys.txt",
+   "kind": "lines",
+   "match": true,
+   "sha256": "a52064c827d635a1e4064cf8c0f166f5c8e5b7302a53c65721c212c9e25be23d"
+  },
+  {
+   "name": "offsets",
+   "path": "offs.npy",
+   "kind": "arrays",
+   "match": true,
+   "arrays": 1,
+   "differs": []
+  },
+  {
+   "name": "stored lengths",
+   "path": "lens.npy",
+   "kind": "arrays",
+   "match": true,
+   "arrays": 1,
+   "differs": []
+  },
+  {
+   "name": "full lengths",
+   "path": "full_lens.npy",
+   "kind": "arrays",
+   "match": true,
+   "arrays": 1,
+   "differs": []
+  },
+  {
+   "name": "rows",
+   "path": "rows.jsonl.gz",
+   "kind": "lines",
+   "match": true,
+   "sha256": "58cadaec62a779f4fa2a592cd9817141c95fa244e4481aa827c9f66de984755d"
+  },
+  {
+   "name": "build summary",
+   "path": "build_summary.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 11,
+   "ignored_keys": [
+    "/script_sha256",
+    "/seconds"
+   ],
+   "differs": [],
+   "n_differs": 0
+  }
+ ],
+ "unchecked_ref_files": [],
+ "candidate_only_files": [],
+ "tool_sha8": "4ce9aa67"
+}

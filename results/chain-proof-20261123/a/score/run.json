@@ -1,0 +1,64 @@
+{
+ "command": {
+  "stage": "score",
+  "preds": "$PROOF/a/preds.jsonl.gz",
+  "labels": "$PROOF/a/inputs/labels.jsonl.gz",
+  "meta": "$PROOF/a/inputs/meta.jsonl.gz",
+  "cna": "$PROOF/a/inputs/cna.jsonl.gz",
+  "models": "$NVDORACLE_DATA/models",
+  "sections": null,
+  "no_text": true
+ },
+ "start_utc": "2026-11-23T14:37:10Z",
+ "settings": {
+  "RR_PIN": "l3",
+  "RR_PIN_SMT": "1",
+  "RR_PIN_SPLIT": "2",
+  "RR_PROCS": "4",
+  "RR_JOBS": "6",
+  "RR_BIG": "4x6",
+  "RR_SMALL": "4x6",
+  "OMP_NUM_THREADS": "6"
+ },
+ "machine": {
+  "cpus": 24,
+  "physical_cores": 12,
+  "cpu_model": "AMD Ryzen 9 5900X 12-Core Processor",
+  "mem_available_gb": 61.4,
+  "layout": "pinned: 4 workers x 6 threads"
+ },
+ "python": "3.12.3",
+ "steps": [
+  {
+   "name": "secfacts",
+   "seconds": 0.1,
+   "exit": 0
+  },
+  {
+   "name": "kernel",
+   "seconds": 0.5,
+   "exit": 0
+  },
+  {
+   "name": "gold",
+   "seconds": 16.4,
+   "exit": 0
+  },
+  {
+   "name": "pm",
+   "seconds": 6.9,
+   "exit": 0
+  },
+  {
+   "name": "arb",
+   "seconds": 0.6,
+   "exit": 0
+  },
+  {
+   "name": "confidence",
+   "seconds": 1.6,
+   "exit": 0
+  }
+ ],
+ "end_utc": "2026-11-23T14:37:36Z"
+}

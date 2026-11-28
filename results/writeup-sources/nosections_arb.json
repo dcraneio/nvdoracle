@@ -1,0 +1,23 @@
+{
+ "script_sha256": "58b4178a04414862e2d383ad5afca7a570cca8e74bd057a94212b2823a4d9a2d",
+ "gold_score": "<working folder, not published>",
+ "pm_score": "<working folder, not published>",
+ "X": 0.7,
+ "cves": 14833,
+ "vectors_changed": 315,
+ "metrics_changed": {
+  "S": 40,
+  "A": 58,
+  "UI": 38,
+  "I": 34,
+  "AC": 51,
+  "C": 30,
+  "PR": 36,
+  "AV": 36
+ },
+ "answered": 0.22106114744151553,
+ "labeled": 14833,
+ "exact": 0.5645520124047732,
+ "exact_gold_pick": 0.5647542641407672,
+ "accuracy_on_answered": 0.8905154010369015
+}

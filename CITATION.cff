@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use NVDOracle, its models or its data, please cite the release record below."
+title: "NVDOracle: recreating NVD's CVSS v3.1 vectors metric by metric from public text, with a confidence that says when to trust each answer"
+type: software
+authors:
+  - family-names: Crane
+    given-names: Daniel
+version: v1
+doi: 10.5281/zenodo.24732829
+url: "https://doi.org/10.5281/zenodo.24732829"
+repository-code: "https://github.com/dcraneio/nvdoracle"
+license: Apache-2.0
+keywords:
+  - CVE
+  - CVSS
+  - NVD
+  - vulnerability enrichment
+  - selective prediction
+abstract: >-
+  A ModernBERT-large encoder and a LightGBM reranker that recreate NVD's CVSS v3.1 base vector from public text (the CVE description,
+  the CNA's vector and fetched reference text), with a per-metric and whole-vector confidence and 95% answer lines. The release
+  holds the trained models, the reference corpus and the system's scores for every non-rejected CVE in the NVD pull of 2026-09-26.

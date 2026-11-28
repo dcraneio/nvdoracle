@@ -1,0 +1,63 @@
+# cpu_layout: measured profile: 2026-10-24 desktop, fold-0 expert jobs, pinned 4x6 SMT -12.47% vs unpinned 3x8
+PASS: 3/3 items match (0 skipped by --skip); 0 reference files unchecked; 2 candidate-only files -> $NVDORACLE_WORK/repo/results/confidence-20261025/compare_pm_rerank.json
+DIFFER gold summary  [{"key": "/model_dir", "ref": "<working folder, not published>", "cand": "$NVDORACLE_DATA/models/gold-serve-20261025-graded"}]
+DIFFER per-metric summary  [{"key": "/model_dir", "ref": "<working folder, not published>", "cand": "$NVDORACLE_DATA/models/pm-serve-20261018-warm"}]
+FAIL: 6/8 items match (0 skipped by --skip); 0 reference files unchecked; 2 candidate-only files -> $NVDORACLE_WORK/repo/results/confidence-20261025/compare_score.json
+{
+ "lines_json": "$NVDORACLE_DATA/models/confidence-20261025-graded/lines.json",
+ "lines_sha256": "38ebad8d90eaff2a903437ae592319df8489eb2ae94618c5923fb6620bf32113",
+ "cves": 14833,
+ "nvd_known": 14833,
+ "whole": {
+  "answered": 3943,
+  "answered_pct": 26.58,
+  "precision_pct": 90.95
+ },
+ "per_metric": {
+  "AV": {
+   "answered": 14749,
+   "answered_pct": 99.43,
+   "precision_pct": 95.31
+  },
+  "AC": {
+   "answered": 14801,
+   "answered_pct": 99.78,
+   "precision_pct": 96.55
+  },
+  "PR": {
+   "answered": 11510,
+   "answered_pct": 77.6,
+   "precision_pct": 94.94
+  },
+  "UI": {
+   "answered": 14573,
+   "answered_pct": 98.25,
+   "precision_pct": 95.24
+  },
+  "S": {
+   "answered": 14818,
+   "answered_pct": 99.9,
+   "precision_pct": 95.47
+  },
+  "C": {
+   "answered": 12108,
+   "answered_pct": 81.63,
+   "precision_pct": 92.91
+  },
+  "I": {
+   "answered": 12581,
+   "answered_pct": 84.82,
+   "precision_pct": 92.47
+  },
+  "A": {
+   "answered": 13302,
+   "answered_pct": 89.68,
+   "precision_pct": 93.84
+  }
+ }
+}stage cache STORED secfacts 87a0284bfbca8bcd 1 files, ran 8.5 s
+stage cache HIT gold_score c2b38127d46f83e0 restored 2 files in 0.0 s (stored run took 21.4 s, threads {'OMP_NUM_THREADS': '8', 'RR_JOBS': '8', 'RR_PROCS': '3', 'RR_BIG': None, 'RR_SMALL': None})
+stage cache HIT pm_score b5f1dc87aead96c9 restored 3 files in 0.0 s (stored run took 16.0 s, threads {'OMP_NUM_THREADS': '8', 'RR_JOBS': '8', 'RR_PROCS': '3', 'RR_BIG': None, 'RR_SMALL': None})
+stage cache HIT arb 726472deee668ecc restored 2 files in 0.0 s (stored run took 0.6 s, threads {'OMP_NUM_THREADS': '8', 'RR_JOBS': '8', 'RR_PROCS': '3', 'RR_BIG': None, 'RR_SMALL': None})
+stage cache HIT confidence 4367372a61c678ab restored 2 files in 0.0 s (stored run took 0.9 s, threads {'OMP_NUM_THREADS': '8', 'RR_JOBS': '8', 'RR_PROCS': '3', 'RR_BIG': None, 'RR_SMALL': None})
+23:03:10 CONFIDENCE DONE

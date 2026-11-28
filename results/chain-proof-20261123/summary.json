@@ -1,0 +1,28 @@
+{
+ "what": "Proof of the description-only chain for CVEs NVD has not scored: prepare -> predict -> score --no-text (run on the desktop 2026-11-23 14:34-14:37 UTC; $PROOF is the proof folder).",
+ "prepare_vs_2026-10-26_unscored_inputs": {
+  "pull": "nvd-cves-20260926 (manifest sha256 11c4ad45...)",
+  "cves": 225356,
+  "decompressed_content_identical": {
+   "labels": true,
+   "cna": true,
+   "meta": true
+  },
+  "note": "the .gz files differ only in the gzip header timestamp"
+ },
+ "predict_and_score_vs_2026-10-27_no_sections_run": {
+  "cves": 14833,
+  "inputs": "the study's label, CNA-as-of and metadata rows for the 2026-scored test CVEs",
+  "encoder_val_exact": 0.5468886941279579,
+  "decompressed_content_identical": {
+   "preds": true,
+   "arb_cves": true,
+   "conf_cves": true
+  },
+  "final_exact": 0.5645520124047732,
+  "answered": 3240,
+  "answered_pct": 21.84,
+  "precision_pct": 88.95,
+  "encoder_seconds_bf16_two_gpus": 22
+ }
+}

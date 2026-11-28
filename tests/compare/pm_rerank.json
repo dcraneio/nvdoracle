@@ -1,0 +1,38 @@
+{
+ "chain": "pm-r1 run (analysis/reranker/gold/pm_rerank.py)",
+ "note": "2026-10-25",
+ "ignore_files": [
+  "*.log",
+  "compare*.json"
+ ],
+ "json_ignore": [
+  "(^|/)seconds$",
+  "_s$",
+  "_utc$",
+  "(^|/)script$",
+  "_sha256$",
+  "^/fit_seconds_by_job/",
+  "^/fit_seconds_sum$"
+ ],
+ "items": [
+  {
+   "name": "pm out-of-fold picks",
+   "path": "pm_oof_cves.jsonl.gz",
+   "kind": "lines"
+  },
+  {
+   "name": "pm 2026 picks",
+   "path": "pm_test_cves.jsonl.gz",
+   "kind": "lines"
+  },
+  {
+   "name": "pm summary",
+   "path": "pm_summary.json",
+   "kind": "json",
+   "ignore": [
+    "^/params/n_jobs$"
+   ],
+   "why": "thread count does not change LightGBM output; the reference ran 3x8, this run uses the pinned layout"
+  }
+ ]
+}

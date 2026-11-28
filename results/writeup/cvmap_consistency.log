@@ -1,0 +1,92 @@
+preds 153618 picks 153618
+cvmap comparisons 53128 distinct cves 6614
+missing preds by pop: {'none': 2664} comparisons used 50448
+
+==== population train (train = OOF, CVEs scored <= 2025)
+m   NVD rationale (CNA->NVD mismatch rows) / CNA agreed             n |  label   head   pick | p(nvd)
+AV  (CNA agreed)                                                 8684 |  1.000  0.942  0.946 |  0.918
+AV  (all mismatches)                                              412 |  1.000  0.765  0.738 |  0.699
+AV  Lack of information                                           253 |  1.000  0.771  0.723 |  0.681
+AV  Applied AV:N due to network vector identified                  56 |  1.000  0.982  0.911 |  0.911
+AV  Applied AV:L due to local vector identified                    35 |  1.000  0.714  0.714 |  0.721
+AV                                                                 29 |  1.000  0.655  0.759 |  0.645
+AV  File parsed local                                              22 |  1.000  0.455  0.545 |  0.488
+AC  (CNA agreed)                                                 7900 |  1.000  0.969  0.972 |  0.957
+AC  (all mismatches)                                              804 |  0.999  0.955  0.947 |  0.912
+AC  No Race Condition                                             698 |  1.000  0.973  0.967 |  0.928
+AC                                                                 38 |  1.000  0.947  0.921 |  0.923
+AC  Race Condition identified                                      25 |  1.000  0.880  0.800 |  0.795
+AC  MiTM scenario identified                                       21 |  1.000  0.857  0.857 |  0.848
+PR  (CNA agreed)                                                 7758 |  1.000  0.887  0.895 |  0.843
+PR  (all mismatches)                                              875 |  0.998  0.683  0.714 |  0.604
+PR  No privileges needed                                          421 |  0.998  0.710  0.736 |  0.614
+PR  Attacker as "user"                                            143 |  0.993  0.671  0.650 |  0.609
+PR  Privilege level not clearly identified for "high"             123 |  1.000  0.675  0.724 |  0.561
+PR  Local attacker implies some privilege level needed             99 |  1.000  0.586  0.727 |  0.594
+PR                                                                 59 |  1.000  0.678  0.661 |  0.581
+PR  Access level ID'd as SYSTEM, admin or similar                  27 |  1.000  0.741  0.741 |  0.701
+UI  (CNA agreed)                                                 8262 |  1.000  0.959  0.962 |  0.946
+UI  (all mismatches)                                              623 |  0.998  0.896  0.888 |  0.838
+UI  User Interaction not identified                               439 |  0.998  0.920  0.918 |  0.846
+UI  Internet browsing                                             124 |  1.000  0.823  0.806 |  0.809
+UI                                                                 40 |  1.000  0.900  0.875 |  0.877
+S   (CNA agreed)                                                 7264 |  1.000  0.955  0.958 |  0.941
+S   (all mismatches)                                             1122 |  1.000  0.965  0.964 |  0.909
+S   Unclear if Scope change occurs                                764 |  1.000  0.984  0.986 |  0.912
+S   Security boundary                                             282 |  1.000  0.915  0.904 |  0.898
+S                                                                  68 |  1.000  0.971  0.971 |  0.931
+C   (CNA agreed)                                                 7546 |  1.000  0.918  0.927 |  0.881
+C   (all mismatches)                                              981 |  0.998  0.799  0.791 |  0.738
+C   No limiting factors                                           471 |  0.998  0.828  0.822 |  0.744
+C   Information leaked appears non-critical/sensitive             250 |  0.996  0.864  0.856 |  0.819
+C   No confidentiality impacts identified                         162 |  1.000  0.648  0.611 |  0.611
+C                                                                  74 |  1.000  0.743  0.743 |  0.702
+I   (CNA agreed)                                                 7542 |  1.000  0.916  0.920 |  0.884
+I   (all mismatches)                                              983 |  1.000  0.830  0.810 |  0.765
+I   No limiting factors                                           400 |  1.000  0.802  0.775 |  0.729
+I   No integrity impacts identified                               252 |  1.000  0.849  0.837 |  0.784
+I   Integrity impact appears non-critical                         249 |  1.000  0.868  0.864 |  0.817
+I                                                                  80 |  1.000  0.787  0.725 |  0.717
+A   (CNA agreed)                                                 7340 |  1.000  0.914  0.917 |  0.877
+A   (all mismatches)                                             1084 |  0.999  0.828  0.827 |  0.761
+A   No limiting factors                                           563 |  0.998  0.844  0.858 |  0.778
+A   No availability impacts identified                            410 |  1.000  0.820  0.805 |  0.750
+A                                                                  92 |  1.000  0.848  0.815 |  0.770
+
+==== population 2026 (train = OOF, CVEs scored <= 2025)
+m   NVD rationale (CNA->NVD mismatch rows) / CNA agreed             n |  label   head   pick | p(nvd)
+AV  (CNA agreed)                                                 2802 |  1.000  0.976  0.973 |  0.954
+AV  (all mismatches)                                              151 |  1.000  0.424  0.450 |  0.437
+AV  Lack of information                                           105 |  1.000  0.324  0.371 |  0.376
+AC  (CNA agreed)                                                 2202 |  1.000  0.957  0.956 |  0.949
+AC  (all mismatches)                                              451 |  1.000  0.947  0.916 |  0.859
+AC  No Race Condition                                             417 |  1.000  0.952  0.926 |  0.864
+AC  Race Condition identified                                      23 |  1.000  1.000  1.000 |  0.938
+PR  (CNA agreed)                                                 2400 |  1.000  0.927  0.921 |  0.890
+PR  (all mismatches)                                              352 |  1.000  0.560  0.562 |  0.510
+PR  No privileges needed                                          145 |  1.000  0.538  0.572 |  0.488
+PR  Local attacker implies some privilege level needed             93 |  1.000  0.688  0.667 |  0.594
+PR  Attacker as "user"                                             55 |  1.000  0.400  0.473 |  0.399
+PR  Privilege level not clearly identified for "high"              39 |  1.000  0.564  0.462 |  0.563
+UI  (CNA agreed)                                                 2728 |  0.999  0.950  0.955 |  0.944
+UI  (all mismatches)                                              188 |  1.000  0.888  0.819 |  0.785
+UI  User Interaction not identified                               157 |  1.000  0.917  0.841 |  0.795
+UI  Internet browsing                                              29 |  1.000  0.724  0.690 |  0.716
+S   (CNA agreed)                                                 2524 |  1.000  0.938  0.945 |  0.938
+S   (all mismatches)                                              290 |  1.000  0.924  0.921 |  0.823
+S   Unclear if Scope change occurs                                203 |  1.000  0.951  0.956 |  0.829
+S   Security boundary                                              84 |  1.000  0.857  0.833 |  0.804
+C   (CNA agreed)                                                 2384 |  1.000  0.914  0.919 |  0.876
+C   (all mismatches)                                              360 |  1.000  0.733  0.703 |  0.673
+C   No limiting factors                                           192 |  1.000  0.724  0.682 |  0.666
+C   Information leaked appears non-critical/sensitive              91 |  1.000  0.736  0.802 |  0.711
+C   No confidentiality impacts identified                          72 |  1.000  0.778  0.653 |  0.658
+I   (CNA agreed)                                                 2436 |  1.000  0.918  0.916 |  0.884
+I   (all mismatches)                                              334 |  1.000  0.704  0.707 |  0.679
+I   No limiting factors                                           160 |  1.000  0.613  0.637 |  0.613
+I   No integrity impacts identified                               111 |  1.000  0.757  0.712 |  0.708
+I   Integrity impact appears non-critical                          62 |  1.000  0.839  0.871 |  0.792
+A   (CNA agreed)                                                 2226 |  1.000  0.942  0.936 |  0.907
+A   (all mismatches)                                              439 |  1.000  0.722  0.711 |  0.668
+A   No limiting factors                                           333 |  1.000  0.748  0.739 |  0.690
+A   No availability impacts identified                            102 |  1.000  0.657  0.637 |  0.607

@@ -1,0 +1,9 @@
+MATCH  sections facts
+MATCH  gold picks
+MATCH  gold summary
+MATCH  per-metric picks
+MATCH  per-metric rows
+MATCH  per-metric summary
+MATCH  arbitrated picks
+MATCH  arbitration summary
+PASS: 8/8 items match (0 skipped by --skip); 0 reference files unchecked; 0 candidate-only files -> $NVDORACLE_WORK/repo/results/stage4-20261025/desktop/compare_score.json

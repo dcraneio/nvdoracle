@@ -1,0 +1,53 @@
+{
+ "_note": "Source (sections-file stage) -> release class. Text: sources with explicit licenses allowing redistribution with attribution, the kernel (GPL-2.0) and WordPress plugin SVN (GPL-compatible); ghsa_repo, gh_adv_web and Exploit-DB as pointers. Unlisted sources take 'default'.",
+ "default": {
+  "class": "pointer"
+ },
+ "stages": {
+  "cvelist": {
+   "class": "text",
+   "license": "cve-tou",
+   "attribution": "CVE record (c) The MITRE Corporation, used under the CVE Terms of Use (LICENSES/CVE-ToU.txt). CVE(R) is a registered trademark of The MITRE Corporation."
+  },
+  "redhat_vex": {
+   "class": "text",
+   "license": "CC-BY-4.0",
+   "attribution": "Red Hat, Inc. security data (CSAF/VEX), licensed under CC BY 4.0 (LICENSES/CC-BY-4.0.txt); source at the row's url."
+  },
+  "suse_csaf": {
+   "class": "text",
+   "license": "CC-BY-4.0",
+   "attribution": "SUSE LLC security data (CSAF), licensed under CC BY 4.0 (LICENSES/CC-BY-4.0.txt); source at the row's url."
+  },
+  "ghsa": {
+   "class": "text",
+   "license": "CC-BY-4.0",
+   "attribution": "GitHub Advisory Database (GitHub, Inc.), licensed under CC BY 4.0 (LICENSES/CC-BY-4.0.txt); source at the row's url."
+  },
+  "wordfence": {
+   "class": "text",
+   "license": "LicenseRef-Wordfence-Intelligence",
+   "attribution": "Wordfence Intelligence (c) Defiant Inc.; per-record copyright and license in the row's notice, terms in LICENSES/Wordfence-Intelligence-Terms.txt; record at the row's url."
+  },
+  "kernel": {
+   "class": "text",
+   "license": "GPL-2.0-only",
+   "attribution": "Linux kernel stable-tree commit (git.kernel.org), GPL-2.0 (LICENSES/GPL-2.0.txt); commit at the row's url."
+  },
+  "trac_svn": {
+   "class": "text",
+   "license": "LicenseRef-WordPress-Plugin-GPL-Compatible",
+   "attribution": "WordPress.org plugin repository source; plugins there are GPL or GPL-compatible (each plugin's own license applies); file at the row's url."
+  },
+  "closeout_svn": {
+   "class": "text",
+   "license": "LicenseRef-WordPress-Plugin-GPL-Compatible",
+   "attribution": "WordPress.org plugin repository source; plugins there are GPL or GPL-compatible (each plugin's own license applies); file at the row's url."
+  },
+  "exploitdb_repo": {
+   "class": "pointer",
+   "fetched_utc": "2026-10-11T16:26:55Z",
+   "fetched_note": "rows come from a shallow clone of gitlab.com/exploit-database/exploitdb (commit 12879ca774a9d7543907d24a7bc1cebb47959afe, committed 2026-10-02T00:16:12Z), cloned 2026-10-11 16:26:55 UTC; text not published (GPL-2.0, obtainable from Exploit-DB)"
+  }
+ }
+}

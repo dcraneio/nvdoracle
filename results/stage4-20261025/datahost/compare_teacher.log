@@ -1,0 +1,28 @@
+MATCH  evidence docs
+MATCH  evidence packets
+MATCH  evidence NVD stage 2
+MATCH  evidence build meta
+MATCH  boilerplate model
+MATCH  boilerplate model meta
+MATCH  base blocks
+MATCH  base docs
+MATCH  base doc blocks
+MATCH  base meta
+MATCH  index attach
+MATCH  index packets
+MATCH  index meta
+MATCH  clean sections
+MATCH  clean distinct texts
+MATCH  clean dropped
+MATCH  clean meta
+MATCH  mask cache
+MATCH  mask meta
+MATCH  view sections
+MATCH  view packets
+MATCH  render meta
+MATCH  inventory report
+MATCH  leak audit report
+MATCH  strong leak scan report
+MATCH  strong leak scan samples
+MATCH  audit cache
+PASS: 27/27 items match (0 skipped by --skip); 0 reference files unchecked; 0 candidate-only files -> $NVDORACLE_WORK/repo/results/stage4-20261025/datahost/compare_teacher.json

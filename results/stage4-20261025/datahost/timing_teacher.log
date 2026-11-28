@@ -1,0 +1,9 @@
+evidence       wall    134.65 ->    139.59   cpu    2476.74 ->    2396.54   wall ok, cpu ok
+base           wall     37.21 ->     38.30   cpu    1127.94 ->    1135.48   wall ok, cpu ok
+index          wall     18.79 ->     17.76   cpu      28.35 ->      27.35   wall ok, cpu ok
+clean          wall    126.73 ->    128.43   cpu    4182.78 ->    4199.04   wall ok, cpu ok
+mask           wall     22.87 ->     21.41   cpu     712.41 ->     713.86   wall ok, cpu ok
+render         wall     29.64 ->     27.35   cpu     248.17 ->     243.45   wall ok, cpu ok
+audit          wall     37.67 ->     38.19   cpu     826.37 ->     833.56   wall ok, cpu ok
+inventory      wall      1.21 ->      1.14   cpu       6.89 ->       6.76   wall ok, cpu ok
+PASS -> $NVDORACLE_WORK/repo/results/stage4-20261025/datahost/timing_teacher.json

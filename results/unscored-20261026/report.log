@@ -1,0 +1,64 @@
+2026-10-26T01:47:31-0400 >> report
+{
+ "all": {
+  "cves": 225356,
+  "whole_answered_pct": 37.65,
+  "mean_p_exact_pct": 72.04,
+  "AV_answered_pct": 97.77,
+  "AC_answered_pct": 99.84,
+  "PR_answered_pct": 86.62,
+  "UI_answered_pct": 97.72,
+  "S_answered_pct": 99.82,
+  "C_answered_pct": 89.5,
+  "I_answered_pct": 92.18,
+  "A_answered_pct": 93.33
+ },
+ "v30_all": {
+  "cves": 41536,
+  "exact_pct": 56.38,
+  "mean_p_exact_pct": 64.92,
+  "whole_answered": 9486,
+  "whole_answered_pct": 22.84,
+  "whole_precision_pct": 80.96,
+  "AV": {
+   "acc_pct": 90.17,
+   "answered_pct": 94.08,
+   "precision_pct": 91.98
+  },
+  "AC": {
+   "acc_pct": 93.52,
+   "answered_pct": 99.77,
+   "precision_pct": 93.6
+  },
+  "PR": {
+   "acc_pct": 86.55,
+   "answered_pct": 80.87,
+   "precision_pct": 92.87
+  },
+  "UI": {
+   "acc_pct": 90.02,
+   "answered_pct": 96.74,
+   "precision_pct": 90.81
+  },
+  "S": {
+   "acc_pct": 96.99,
+   "answered_pct": 99.68,
+   "precision_pct": 97.15
+  },
+  "C": {
+   "acc_pct": 89.29,
+   "answered_pct": 87.35,
+   "precision_pct": 93.49
+  },
+  "I": {
+   "acc_pct": 89.66,
+   "answered_pct": 90.36,
+   "precision_pct": 93.34
+  },
+  "A": {
+   "acc_pct": 90.73,
+   "answered_pct": 91.21,
+   "precision_pct": 93.88
+  }
+ }
+}

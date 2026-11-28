@@ -1,0 +1,8 @@
+== datahost  root $NVDORACLE_WORK/repo  entries: chain_store.sh
+   local files 19 (3925 lines), outside root 0, folders 3
+       2 files    246 lines  $NVDORACLE_WORK/repo/harness/refs
+       8 files   2525 lines  $NVDORACLE_WORK/repo/teacher
+       9 files   1154 lines  $NVDORACLE_WORK/repo/teacher/store
+   compiled: blocksplit, leakscan, maskrs
+   third-party: duckdb, orjson, pyarrow, re2, zstandard
+   violations: none

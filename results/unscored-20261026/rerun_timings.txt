@@ -1,0 +1,29 @@
+2026-10-26T01:47:06-0400 >> s2026
+s2026 wall_2.29_s cpu_2.76+0.48_s maxrss_166260_KB
+2026-10-26T01:47:08-0400 >> s2026_part0
+s2026_part0 wall_1.75_s cpu_2.31+0.44_s maxrss_137604_KB
+2026-10-26T01:47:10-0400 >> s2026_part1
+s2026_part1 wall_1.76_s cpu_2.33+0.45_s maxrss_137476_KB
+2026-10-26T01:47:12-0400 >> pun_0
+pun_0 wall_4.82_s cpu_5.24+0.58_s maxrss_329836_KB
+2026-10-26T01:47:16-0400 >> pun_1
+pun_1 wall_4.79_s cpu_5.24+0.55_s maxrss_332432_KB
+2026-10-26T01:47:21-0400 >> pun_2
+pun_2 wall_4.89_s cpu_5.35+0.54_s maxrss_328764_KB
+2026-10-26T01:47:26-0400 >> pun_3
+pun_3 wall_4.03_s cpu_4.47+0.55_s maxrss_281416_KB
+      7 HIT arb
+      7 HIT gold_score
+      7 HIT kernel_classify
+      7 HIT pm_score
+      7 HIT secfacts
+      7 STORED confidence
+2026 per-CVE check arb_cves : whole 14833 parts 14833 identical rows 14833
+2026 per-CVE check conf_cves : whole 14833 parts 14833 identical rows 14833
+pun_0: arb rows 60000 conf rows 60000
+pun_1: arb rows 60000 conf rows 60000
+pun_2: arb rows 60000 conf rows 60000
+pun_3: arb rows 45356 conf rows 45356
+2026-10-26T01:47:31-0400 >> report
+report wall_10.73_s cpu_10.48+0.24_s maxrss_523920_KB
+01:47:42 RERUN DONE

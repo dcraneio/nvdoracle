@@ -1,0 +1,329 @@
+{
+ "chain": "gold serve fit (analysis/reranker/gold/serve.py fit; reference: cvmapq ranklabel-20261025/rerank_serve4pg.py fit, serve-gold-graded)",
+ "note": "2026-10-25",
+ "ignore_files": [
+  "*.log",
+  "README.txt"
+ ],
+ "json_ignore": [
+  "(^|/)seconds$",
+  "_s$",
+  "_utc$",
+  "(^|/)script$",
+  "_sha256$",
+  "^/fit_seconds_by_job/",
+  "^/fit_seconds_sum$"
+ ],
+ "items": [
+  {
+   "name": "model a:chrome-cve-admin@google.com_bin.txt",
+   "path": "models/a:chrome-cve-admin@google.com_bin.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:chrome-cve-admin@google.com_rank.txt",
+   "path": "models/a:chrome-cve-admin@google.com_rank.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:ics-cert@hq.dhs.gov_bin.txt",
+   "path": "models/a:ics-cert@hq.dhs.gov_bin.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:ics-cert@hq.dhs.gov_rank.txt",
+   "path": "models/a:ics-cert@hq.dhs.gov_rank.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:jenkinsci-cert@googlegroups.com_bin.txt",
+   "path": "models/a:jenkinsci-cert@googlegroups.com_bin.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:jenkinsci-cert@googlegroups.com_rank.txt",
+   "path": "models/a:jenkinsci-cert@googlegroups.com_rank.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:mobile.security@samsung.com_bin.txt",
+   "path": "models/a:mobile.security@samsung.com_bin.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:mobile.security@samsung.com_rank.txt",
+   "path": "models/a:mobile.security@samsung.com_rank.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:product-security@apple.com_bin.txt",
+   "path": "models/a:product-security@apple.com_bin.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:product-security@apple.com_rank.txt",
+   "path": "models/a:product-security@apple.com_rank.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:product-security@qualcomm.com_bin.txt",
+   "path": "models/a:product-security@qualcomm.com_bin.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:product-security@qualcomm.com_rank.txt",
+   "path": "models/a:product-security@qualcomm.com_rank.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:productcert@siemens.com_bin.txt",
+   "path": "models/a:productcert@siemens.com_bin.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:productcert@siemens.com_rank.txt",
+   "path": "models/a:productcert@siemens.com_rank.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:psirt@adobe.com_bin.txt",
+   "path": "models/a:psirt@adobe.com_bin.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:psirt@adobe.com_rank.txt",
+   "path": "models/a:psirt@adobe.com_rank.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:psirt@cisco.com_bin.txt",
+   "path": "models/a:psirt@cisco.com_bin.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:psirt@cisco.com_rank.txt",
+   "path": "models/a:psirt@cisco.com_rank.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:psirt@huawei.com_bin.txt",
+   "path": "models/a:psirt@huawei.com_bin.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:psirt@huawei.com_rank.txt",
+   "path": "models/a:psirt@huawei.com_rank.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:psirt@us.ibm.com_bin.txt",
+   "path": "models/a:psirt@us.ibm.com_bin.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:psirt@us.ibm.com_rank.txt",
+   "path": "models/a:psirt@us.ibm.com_rank.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:secalert@redhat.com_bin.txt",
+   "path": "models/a:secalert@redhat.com_bin.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:secalert@redhat.com_rank.txt",
+   "path": "models/a:secalert@redhat.com_rank.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:secalert_us@oracle.com_bin.txt",
+   "path": "models/a:secalert_us@oracle.com_bin.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:secalert_us@oracle.com_rank.txt",
+   "path": "models/a:secalert_us@oracle.com_rank.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:secure@intel.com_bin.txt",
+   "path": "models/a:secure@intel.com_bin.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:secure@intel.com_rank.txt",
+   "path": "models/a:secure@intel.com_rank.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:secure@microsoft.com_bin.txt",
+   "path": "models/a:secure@microsoft.com_bin.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:secure@microsoft.com_rank.txt",
+   "path": "models/a:secure@microsoft.com_rank.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:security@android.com_bin.txt",
+   "path": "models/a:security@android.com_bin.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:security@android.com_rank.txt",
+   "path": "models/a:security@android.com_rank.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:security@apache.org_bin.txt",
+   "path": "models/a:security@apache.org_bin.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:security@apache.org_rank.txt",
+   "path": "models/a:security@apache.org_rank.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:security@huntr.dev_bin.txt",
+   "path": "models/a:security@huntr.dev_bin.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:security@huntr.dev_rank.txt",
+   "path": "models/a:security@huntr.dev_rank.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:security_alert@emc.com_bin.txt",
+   "path": "models/a:security_alert@emc.com_bin.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:security_alert@emc.com_rank.txt",
+   "path": "models/a:security_alert@emc.com_rank.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:talos-cna@cisco.com_bin.txt",
+   "path": "models/a:talos-cna@cisco.com_bin.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:talos-cna@cisco.com_rank.txt",
+   "path": "models/a:talos-cna@cisco.com_rank.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:vultures@jpcert.or.jp_bin.txt",
+   "path": "models/a:vultures@jpcert.or.jp_bin.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:vultures@jpcert.or.jp_rank.txt",
+   "path": "models/a:vultures@jpcert.or.jp_rank.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:zdi-disclosures@trendmicro.com_bin.txt",
+   "path": "models/a:zdi-disclosures@trendmicro.com_bin.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model a:zdi-disclosures@trendmicro.com_rank.txt",
+   "path": "models/a:zdi-disclosures@trendmicro.com_rank.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model github_bin.txt",
+   "path": "models/github_bin.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model github_rank.txt",
+   "path": "models/github_rank.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model kernel_bin.txt",
+   "path": "models/kernel_bin.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model kernel_rank.txt",
+   "path": "models/kernel_rank.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model kernel_spec_bin.txt",
+   "path": "models/kernel_spec_bin.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model kernel_spec_rank.txt",
+   "path": "models/kernel_spec_rank.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model mitre_bin.txt",
+   "path": "models/mitre_bin.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model mitre_rank.txt",
+   "path": "models/mitre_rank.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model residual_bin.txt",
+   "path": "models/residual_bin.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model residual_rank.txt",
+   "path": "models/residual_rank.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model vuldb_bin.txt",
+   "path": "models/vuldb_bin.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model vuldb_rank.txt",
+   "path": "models/vuldb_rank.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model wordpress_bin.txt",
+   "path": "models/wordpress_bin.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "model wordpress_rank.txt",
+   "path": "models/wordpress_rank.txt",
+   "kind": "bytes"
+  },
+  {
+   "name": "state",
+   "path": "state.pkl",
+   "kind": "pickle",
+   "ignore": [
+    "^/fitted_utc$",
+    "^/script_sha256$"
+   ]
+  },
+  {
+   "name": "pool tf-idf",
+   "path": "pool_tfidf.npz",
+   "kind": "arrays"
+  },
+  {
+   "name": "fit record",
+   "path": "fit.json",
+   "kind": "json",
+   "ignore": []
+  }
+ ]
+}

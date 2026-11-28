@@ -1,0 +1,895 @@
+{
+ "script_sha256": "af5234be9e23a0fccf23e6ee27ecd826f65cf10578bee65cfe1440c70c1a0556",
+ "inputs": [
+  "<working folder, not published>",
+  "<working folder, not published>",
+  "<working folder, not published>",
+  "<working folder, not published>",
+  "<working folder, not published>",
+  "$NVDORACLE_DATA/derived/meta-20260926.jsonl.gz",
+  "$NVDORACLE_DATA/derived/labels-clean-scrubbed-relabel-20260928.jsonl.gz",
+  "<working folder, not published>",
+  "$NVDORACLE_WORK/runs/gold-20261014-test/final/best_fp32/val_preds.jsonl.gz"
+ ],
+ "min_cell": 1000,
+ "scored_cves": 14833,
+ "train_cves": 138785,
+ "experts": [
+  "kernel",
+  "vuldb",
+  "github",
+  "wordpress",
+  "mitre",
+  "a:chrome-cve-admin@google.com",
+  "a:ics-cert@hq.dhs.gov",
+  "a:jenkinsci-cert@googlegroups.com",
+  "a:mobile.security@samsung.com",
+  "a:product-security@apple.com",
+  "a:product-security@qualcomm.com",
+  "a:productcert@siemens.com",
+  "a:psirt@adobe.com",
+  "a:psirt@cisco.com",
+  "a:psirt@huawei.com",
+  "a:psirt@us.ibm.com",
+  "a:secalert@redhat.com",
+  "a:secalert_us@oracle.com",
+  "a:secure@intel.com",
+  "a:secure@microsoft.com",
+  "a:security@android.com",
+  "a:security@apache.org",
+  "a:security@huntr.dev",
+  "a:security_alert@emc.com",
+  "a:talos-cna@cisco.com",
+  "a:vultures@jpcert.or.jp",
+  "a:zdi-disclosures@trendmicro.com",
+  "residual"
+ ],
+ "lines_used": {
+  "mitre|<=2019": {
+   "line": 0.9124617643798777,
+   "from": "segment",
+   "segment_cves": 5676
+  },
+  "a:secalert@redhat.com|<=2019": {
+   "line": 0.9322939281296895,
+   "from": "segment",
+   "segment_cves": 1072
+  },
+  "vuldb|2023+": {
+   "line": 0.825294032271145,
+   "from": "segment",
+   "segment_cves": 8728
+  },
+  "residual|2023+": {
+   "line": 0.8623351132074268,
+   "from": "segment",
+   "segment_cves": 13042
+  },
+  "residual|<=2019": {
+   "line": 0.9394220575296904,
+   "from": "segment",
+   "segment_cves": 1712
+  },
+  "a:security@apache.org|2023+": {
+   "line": 0.9940618577566295,
+   "from": "family",
+   "segment_cves": 443
+  },
+  "a:secure@microsoft.com|<=2019": {
+   "line": 0.9405441540065336,
+   "from": "family",
+   "segment_cves": 443
+  },
+  "a:psirt@adobe.com|<=2019": {
+   "line": 0.7684497034338515,
+   "from": "family",
+   "segment_cves": 634
+  },
+  "mitre|2023+": {
+   "line": 0.889502686851565,
+   "from": "segment",
+   "segment_cves": 8633
+  },
+  "a:psirt@cisco.com|<=2019": {
+   "line": 0.9049196113860967,
+   "from": "family",
+   "segment_cves": 569
+  },
+  "a:ics-cert@hq.dhs.gov|<=2019": {
+   "line": 0.9746195536896822,
+   "from": "family",
+   "segment_cves": 251
+  },
+  "a:vultures@jpcert.or.jp|<=2019": {
+   "line": 0.9064478448118293,
+   "from": "family",
+   "segment_cves": 101
+  },
+  "a:vultures@jpcert.or.jp|2023+": {
+   "line": 0.9064478448118293,
+   "from": "family",
+   "segment_cves": 445
+  },
+  "wordpress|2023+": {
+   "line": 0.7295009037922464,
+   "from": "segment",
+   "segment_cves": 8275
+  },
+  "a:security@apache.org|<=2019": {
+   "line": 0.9940618577566295,
+   "from": "family",
+   "segment_cves": 117
+  },
+  "a:product-security@qualcomm.com|2023+": {
+   "line": 0.9500478640508797,
+   "from": "family",
+   "segment_cves": 495
+  },
+  "a:security@android.com|2023+": {
+   "line": 0.914654526271138,
+   "from": "family",
+   "segment_cves": 932
+  },
+  "a:talos-cna@cisco.com|2023+": {
+   "line": 0.888611268539387,
+   "from": "family",
+   "segment_cves": 600
+  },
+  "a:secalert@redhat.com|2023+": {
+   "line": 0.9610737424786063,
+   "from": "family",
+   "segment_cves": 640
+  },
+  "a:chrome-cve-admin@google.com|2023+": {
+   "line": 0.9171679277379253,
+   "from": "family",
+   "segment_cves": 555
+  },
+  "a:psirt@huawei.com|2023+": {
+   "line": 0.9775457319779558,
+   "from": "family",
+   "segment_cves": 625
+  },
+  "a:ics-cert@hq.dhs.gov|2023+": {
+   "line": 0.9746195536896822,
+   "from": "family",
+   "segment_cves": 533
+  },
+  "a:psirt@adobe.com|2023+": {
+   "line": 0.7684497034338515,
+   "from": "family",
+   "segment_cves": 426
+  },
+  "kernel|2023+": {
+   "line": 0.8936425243049132,
+   "from": "segment",
+   "segment_cves": 7378
+  },
+  "a:psirt@cisco.com|2023+": {
+   "line": 0.9049196113860967,
+   "from": "family",
+   "segment_cves": 552
+  },
+  "github|2023+": {
+   "line": 0.9249854373244784,
+   "from": "segment",
+   "segment_cves": 4470
+  },
+  "a:security_alert@emc.com|2023+": {
+   "line": 0.9599251302283736,
+   "from": "family",
+   "segment_cves": 609
+  },
+  "a:product-security@apple.com|2023+": {
+   "line": 0.9877564772815185,
+   "from": "segment",
+   "segment_cves": 1193
+  },
+  "a:psirt@us.ibm.com|2023+": {
+   "line": 0.9694548108716303,
+   "from": "segment",
+   "segment_cves": 1102
+  },
+  "a:secure@intel.com|2023+": {
+   "line": 0.9639293087721188,
+   "from": "family",
+   "segment_cves": 514
+  },
+  "a:secure@microsoft.com|2023+": {
+   "line": 0.9405441540065336,
+   "from": "family",
+   "segment_cves": 470
+  },
+  "a:zdi-disclosures@trendmicro.com|2023+": {
+   "line": 0.6636118022542822,
+   "from": "segment",
+   "segment_cves": 1266
+  },
+  "a:security@huntr.dev|2023+": {
+   "line": 0.9898304813990348,
+   "from": "family",
+   "segment_cves": 977
+  },
+  "a:productcert@siemens.com|2023+": {
+   "line": 0.9550611224637647,
+   "from": "family",
+   "segment_cves": 400
+  },
+  "a:mobile.security@samsung.com|2023+": {
+   "line": 0.9641167125892064,
+   "from": "family",
+   "segment_cves": 573
+  },
+  "a:secalert_us@oracle.com|2023+": {
+   "line": 0.009264900996858613,
+   "from": "family",
+   "segment_cves": 51
+  },
+  "a:jenkinsci-cert@googlegroups.com|2023+": {
+   "line": 0.929851377758413,
+   "from": "family",
+   "segment_cves": 257
+  }
+ },
+ "overall": {
+  "cves": 14833,
+  "encoder_exact": 0.5838,
+  "gold_in_candidates": 0.8969,
+  "pick_exact": 0.5888,
+  "answered": 0.244,
+  "accuracy": 0.9052
+ },
+ "by_family": {
+  "a:chrome-cve-admin@google.com": {
+   "cves": 147,
+   "encoder_exact": 0.5238,
+   "gold_in_candidates": 0.7483,
+   "pick_exact": 0.5238,
+   "answered": 0.1497,
+   "accuracy": 0.6818
+  },
+  "a:ics-cert@hq.dhs.gov": {
+   "cves": 105,
+   "encoder_exact": 0.5524,
+   "gold_in_candidates": 0.9619,
+   "pick_exact": 0.5524,
+   "answered": 0.0476,
+   "accuracy": 1.0
+  },
+  "a:jenkinsci-cert@googlegroups.com": {
+   "cves": 6,
+   "encoder_exact": 0.3333,
+   "gold_in_candidates": 0.3333,
+   "pick_exact": 0.3333,
+   "answered": 0.3333,
+   "accuracy": 0.5
+  },
+  "a:mobile.security@samsung.com": {
+   "cves": 148,
+   "encoder_exact": 0.6216,
+   "gold_in_candidates": 0.9054,
+   "pick_exact": 0.6486,
+   "answered": 0.1014,
+   "accuracy": 0.9333
+  },
+  "a:product-security@apple.com": {
+   "cves": 89,
+   "encoder_exact": 0.2247,
+   "gold_in_candidates": 0.8539,
+   "pick_exact": 0.4157,
+   "answered": 0.0112,
+   "accuracy": 1.0
+  },
+  "a:product-security@qualcomm.com": {
+   "cves": 26,
+   "encoder_exact": 0.6154,
+   "gold_in_candidates": 0.7692,
+   "pick_exact": 0.6538,
+   "answered": 0.3077,
+   "accuracy": 0.625
+  },
+  "a:productcert@siemens.com": {
+   "cves": 18,
+   "encoder_exact": 0.3333,
+   "gold_in_candidates": 0.6667,
+   "pick_exact": 0.3889,
+   "answered": 0.3333,
+   "accuracy": 0.1667
+  },
+  "a:psirt@adobe.com": {
+   "cves": 50,
+   "encoder_exact": 0.2,
+   "gold_in_candidates": 0.88,
+   "pick_exact": 0.4,
+   "answered": 0.22,
+   "accuracy": 0.8182
+  },
+  "a:psirt@cisco.com": {
+   "cves": 42,
+   "encoder_exact": 0.6429,
+   "gold_in_candidates": 0.9286,
+   "pick_exact": 0.619,
+   "answered": 0.119,
+   "accuracy": 1.0
+  },
+  "a:psirt@huawei.com": {
+   "cves": 67,
+   "encoder_exact": 0.7612,
+   "gold_in_candidates": 0.9254,
+   "pick_exact": 0.7761,
+   "answered": 0.1493,
+   "accuracy": 1.0
+  },
+  "a:psirt@us.ibm.com": {
+   "cves": 375,
+   "encoder_exact": 0.6267,
+   "gold_in_candidates": 0.944,
+   "pick_exact": 0.6347,
+   "answered": 0.1093,
+   "accuracy": 1.0
+  },
+  "a:secalert@redhat.com": {
+   "cves": 170,
+   "encoder_exact": 0.5,
+   "gold_in_candidates": 0.8824,
+   "pick_exact": 0.4471,
+   "answered": 0.0588,
+   "accuracy": 0.6
+  },
+  "a:secalert_us@oracle.com": {
+   "cves": 22,
+   "encoder_exact": 0.4091,
+   "gold_in_candidates": 0.5,
+   "pick_exact": 0.4091,
+   "answered": 1.0,
+   "accuracy": 0.4091
+  },
+  "a:secure@intel.com": {
+   "cves": 54,
+   "encoder_exact": 0.1852,
+   "gold_in_candidates": 0.5,
+   "pick_exact": 0.1481,
+   "answered": 0.0556,
+   "accuracy": 1.0
+  },
+  "a:secure@microsoft.com": {
+   "cves": 450,
+   "encoder_exact": 0.7133,
+   "gold_in_candidates": 0.9422,
+   "pick_exact": 0.7222,
+   "answered": 0.1356,
+   "accuracy": 0.9508
+  },
+  "a:security@android.com": {
+   "cves": 48,
+   "encoder_exact": 0.5625,
+   "gold_in_candidates": 0.625,
+   "pick_exact": 0.5625,
+   "answered": 0.7917,
+   "accuracy": 0.5789
+  },
+  "a:security@apache.org": {
+   "cves": 148,
+   "encoder_exact": 0.4865,
+   "gold_in_candidates": 0.8581,
+   "pick_exact": 0.5,
+   "answered": 0.0135,
+   "accuracy": 0.5
+  },
+  "a:security@huntr.dev": {
+   "cves": 27,
+   "encoder_exact": 0.4074,
+   "gold_in_candidates": 0.963,
+   "pick_exact": 0.4444,
+   "answered": 0.0,
+   "accuracy": null
+  },
+  "a:security_alert@emc.com": {
+   "cves": 151,
+   "encoder_exact": 0.755,
+   "gold_in_candidates": 0.9603,
+   "pick_exact": 0.7483,
+   "answered": 0.3907,
+   "accuracy": 0.9322
+  },
+  "a:talos-cna@cisco.com": {
+   "cves": 39,
+   "encoder_exact": 0.0513,
+   "gold_in_candidates": 0.3846,
+   "pick_exact": 0.0513,
+   "answered": 0.7692,
+   "accuracy": 0.0
+  },
+  "a:vultures@jpcert.or.jp": {
+   "cves": 23,
+   "encoder_exact": 0.5652,
+   "gold_in_candidates": 0.9565,
+   "pick_exact": 0.6522,
+   "answered": 0.3043,
+   "accuracy": 1.0
+  },
+  "a:zdi-disclosures@trendmicro.com": {
+   "cves": 38,
+   "encoder_exact": 0.8947,
+   "gold_in_candidates": 1.0,
+   "pick_exact": 0.9737,
+   "answered": 0.6579,
+   "accuracy": 1.0
+  },
+  "github": {
+   "cves": 3691,
+   "encoder_exact": 0.4538,
+   "gold_in_candidates": 0.8778,
+   "pick_exact": 0.4552,
+   "answered": 0.0631,
+   "accuracy": 0.9056
+  },
+  "kernel": {
+   "cves": 2650,
+   "encoder_exact": 0.8472,
+   "gold_in_candidates": 0.966,
+   "pick_exact": 0.8555,
+   "answered": 0.6147,
+   "accuracy": 0.9484
+  },
+  "mitre": {
+   "cves": 420,
+   "encoder_exact": 0.4595,
+   "gold_in_candidates": 0.8214,
+   "pick_exact": 0.4595,
+   "answered": 0.1095,
+   "accuracy": 0.8478
+  },
+  "residual": {
+   "cves": 4670,
+   "encoder_exact": 0.5255,
+   "gold_in_candidates": 0.8769,
+   "pick_exact": 0.5208,
+   "answered": 0.1698,
+   "accuracy": 0.8739
+  },
+  "vuldb": {
+   "cves": 1043,
+   "encoder_exact": 0.6855,
+   "gold_in_candidates": 0.954,
+   "pick_exact": 0.7133,
+   "answered": 0.4391,
+   "accuracy": 0.9432
+  },
+  "wordpress": {
+   "cves": 116,
+   "encoder_exact": 0.7414,
+   "gold_in_candidates": 0.8534,
+   "pick_exact": 0.7759,
+   "answered": 0.6638,
+   "accuracy": 0.8182
+  }
+ },
+ "by_month": {
+  "2011-11": {
+   "cves": 1,
+   "encoder_exact": 1.0,
+   "gold_in_candidates": 1.0,
+   "pick_exact": 1.0,
+   "answered": 0.0,
+   "accuracy": null
+  },
+  "2012-01": {
+   "cves": 1,
+   "encoder_exact": 1.0,
+   "gold_in_candidates": 1.0,
+   "pick_exact": 1.0,
+   "answered": 0.0,
+   "accuracy": null
+  },
+  "2012-08": {
+   "cves": 1,
+   "encoder_exact": 1.0,
+   "gold_in_candidates": 1.0,
+   "pick_exact": 1.0,
+   "answered": 0.0,
+   "accuracy": null
+  },
+  "2012-11": {
+   "cves": 1,
+   "encoder_exact": 0.0,
+   "gold_in_candidates": 1.0,
+   "pick_exact": 0.0,
+   "answered": 0.0,
+   "accuracy": null
+  },
+  "2013-11": {
+   "cves": 1,
+   "encoder_exact": 1.0,
+   "gold_in_candidates": 1.0,
+   "pick_exact": 1.0,
+   "answered": 0.0,
+   "accuracy": null
+  },
+  "2014-07": {
+   "cves": 1,
+   "encoder_exact": 0.0,
+   "gold_in_candidates": 0.0,
+   "pick_exact": 0.0,
+   "answered": 0.0,
+   "accuracy": null
+  },
+  "2015-12": {
+   "cves": 3,
+   "encoder_exact": 1.0,
+   "gold_in_candidates": 1.0,
+   "pick_exact": 1.0,
+   "answered": 0.6667,
+   "accuracy": 1.0
+  },
+  "2017-02": {
+   "cves": 1,
+   "encoder_exact": 1.0,
+   "gold_in_candidates": 1.0,
+   "pick_exact": 1.0,
+   "answered": 0.0,
+   "accuracy": null
+  },
+  "2017-03": {
+   "cves": 3,
+   "encoder_exact": 0.6667,
+   "gold_in_candidates": 1.0,
+   "pick_exact": 0.6667,
+   "answered": 0.0,
+   "accuracy": null
+  },
+  "2017-04": {
+   "cves": 3,
+   "encoder_exact": 0.3333,
+   "gold_in_candidates": 0.3333,
+   "pick_exact": 0.3333,
+   "answered": 0.0,
+   "accuracy": null
+  },
+  "2017-05": {
+   "cves": 1,
+   "encoder_exact": 0.0,
+   "gold_in_candidates": 1.0,
+   "pick_exact": 0.0,
+   "answered": 0.0,
+   "accuracy": null
+  },
+  "2017-06": {
+   "cves": 3,
+   "encoder_exact": 0.3333,
+   "gold_in_candidates": 0.6667,
+   "pick_exact": 0.3333,
+   "answered": 0.3333,
+   "accuracy": 1.0
+  },
+  "2017-07": {
+   "cves": 2,
+   "encoder_exact": 0.0,
+   "gold_in_candidates": 0.5,
+   "pick_exact": 0.0,
+   "answered": 0.0,
+   "accuracy": null
+  },
+  "2017-09": {
+   "cves": 1,
+   "encoder_exact": 0.0,
+   "gold_in_candidates": 0.0,
+   "pick_exact": 0.0,
+   "answered": 0.0,
+   "accuracy": null
+  },
+  "2017-12": {
+   "cves": 1,
+   "encoder_exact": 0.0,
+   "gold_in_candidates": 0.0,
+   "pick_exact": 0.0,
+   "answered": 0.0,
+   "accuracy": null
+  },
+  "2018-08": {
+   "cves": 1,
+   "encoder_exact": 1.0,
+   "gold_in_candidates": 1.0,
+   "pick_exact": 0.0,
+   "answered": 0.0,
+   "accuracy": null
+  },
+  "2018-12": {
+   "cves": 2,
+   "encoder_exact": 1.0,
+   "gold_in_candidates": 1.0,
+   "pick_exact": 0.5,
+   "answered": 0.0,
+   "accuracy": null
+  },
+  "2019-05": {
+   "cves": 2,
+   "encoder_exact": 0.0,
+   "gold_in_candidates": 1.0,
+   "pick_exact": 0.0,
+   "answered": 0.0,
+   "accuracy": null
+  },
+  "2019-07": {
+   "cves": 1,
+   "encoder_exact": 1.0,
+   "gold_in_candidates": 1.0,
+   "pick_exact": 1.0,
+   "answered": 0.0,
+   "accuracy": null
+  },
+  "2019-08": {
+   "cves": 1,
+   "encoder_exact": 0.0,
+   "gold_in_candidates": 0.0,
+   "pick_exact": 0.0,
+   "answered": 1.0,
+   "accuracy": 0.0
+  },
+  "2023-08": {
+   "cves": 2,
+   "encoder_exact": 1.0,
+   "gold_in_candidates": 1.0,
+   "pick_exact": 1.0,
+   "answered": 0.0,
+   "accuracy": null
+  },
+  "2024-02": {
+   "cves": 4,
+   "encoder_exact": 0.25,
+   "gold_in_candidates": 1.0,
+   "pick_exact": 0.0,
+   "answered": 0.0,
+   "accuracy": null
+  },
+  "2024-03": {
+   "cves": 25,
+   "encoder_exact": 0.8,
+   "gold_in_candidates": 1.0,
+   "pick_exact": 0.8,
+   "answered": 0.52,
+   "accuracy": 1.0
+  },
+  "2024-04": {
+   "cves": 19,
+   "encoder_exact": 0.5263,
+   "gold_in_candidates": 0.9474,
+   "pick_exact": 0.5263,
+   "answered": 0.2632,
+   "accuracy": 1.0
+  },
+  "2024-05": {
+   "cves": 42,
+   "encoder_exact": 0.5238,
+   "gold_in_candidates": 0.881,
+   "pick_exact": 0.5952,
+   "answered": 0.2381,
+   "accuracy": 0.8
+  },
+  "2024-06": {
+   "cves": 10,
+   "encoder_exact": 0.4,
+   "gold_in_candidates": 0.8,
+   "pick_exact": 0.4,
+   "answered": 0.0,
+   "accuracy": null
+  },
+  "2024-07": {
+   "cves": 7,
+   "encoder_exact": 0.4286,
+   "gold_in_candidates": 0.7143,
+   "pick_exact": 0.4286,
+   "answered": 0.7143,
+   "accuracy": 0.6
+  },
+  "2024-08": {
+   "cves": 6,
+   "encoder_exact": 0.5,
+   "gold_in_candidates": 0.8333,
+   "pick_exact": 0.8333,
+   "answered": 0.3333,
+   "accuracy": 1.0
+  },
+  "2024-09": {
+   "cves": 1,
+   "encoder_exact": 0.0,
+   "gold_in_candidates": 1.0,
+   "pick_exact": 1.0,
+   "answered": 0.0,
+   "accuracy": null
+  },
+  "2024-10": {
+   "cves": 17,
+   "encoder_exact": 0.2941,
+   "gold_in_candidates": 0.7647,
+   "pick_exact": 0.3529,
+   "answered": 0.4706,
+   "accuracy": 0.375
+  },
+  "2024-11": {
+   "cves": 13,
+   "encoder_exact": 0.4615,
+   "gold_in_candidates": 0.7692,
+   "pick_exact": 0.4615,
+   "answered": 0.3846,
+   "accuracy": 1.0
+  },
+  "2024-12": {
+   "cves": 10,
+   "encoder_exact": 0.5,
+   "gold_in_candidates": 0.9,
+   "pick_exact": 0.5,
+   "answered": 0.3,
+   "accuracy": 1.0
+  },
+  "2025-01": {
+   "cves": 25,
+   "encoder_exact": 0.72,
+   "gold_in_candidates": 0.96,
+   "pick_exact": 0.72,
+   "answered": 0.32,
+   "accuracy": 0.875
+  },
+  "2025-02": {
+   "cves": 26,
+   "encoder_exact": 0.5769,
+   "gold_in_candidates": 0.9231,
+   "pick_exact": 0.5385,
+   "answered": 0.3077,
+   "accuracy": 0.75
+  },
+  "2025-03": {
+   "cves": 27,
+   "encoder_exact": 0.4074,
+   "gold_in_candidates": 0.8889,
+   "pick_exact": 0.4444,
+   "answered": 0.2222,
+   "accuracy": 0.6667
+  },
+  "2025-04": {
+   "cves": 39,
+   "encoder_exact": 0.641,
+   "gold_in_candidates": 0.8205,
+   "pick_exact": 0.6923,
+   "answered": 0.359,
+   "accuracy": 0.7857
+  },
+  "2025-05": {
+   "cves": 32,
+   "encoder_exact": 0.3125,
+   "gold_in_candidates": 0.7812,
+   "pick_exact": 0.3438,
+   "answered": 0.3438,
+   "accuracy": 0.7273
+  },
+  "2025-06": {
+   "cves": 70,
+   "encoder_exact": 0.5,
+   "gold_in_candidates": 0.7857,
+   "pick_exact": 0.4857,
+   "answered": 0.2429,
+   "accuracy": 0.6471
+  },
+  "2025-07": {
+   "cves": 60,
+   "encoder_exact": 0.6333,
+   "gold_in_candidates": 0.9167,
+   "pick_exact": 0.6333,
+   "answered": 0.2167,
+   "accuracy": 0.7692
+  },
+  "2025-08": {
+   "cves": 96,
+   "encoder_exact": 0.7188,
+   "gold_in_candidates": 0.8854,
+   "pick_exact": 0.7188,
+   "answered": 0.6042,
+   "accuracy": 0.8448
+  },
+  "2025-09": {
+   "cves": 168,
+   "encoder_exact": 0.744,
+   "gold_in_candidates": 0.9048,
+   "pick_exact": 0.7321,
+   "answered": 0.5774,
+   "accuracy": 0.8454
+  },
+  "2025-10": {
+   "cves": 452,
+   "encoder_exact": 0.8274,
+   "gold_in_candidates": 0.9558,
+   "pick_exact": 0.8407,
+   "answered": 0.6991,
+   "accuracy": 0.9272
+  },
+  "2025-11": {
+   "cves": 58,
+   "encoder_exact": 0.6724,
+   "gold_in_candidates": 0.8103,
+   "pick_exact": 0.6034,
+   "answered": 0.2241,
+   "accuracy": 0.7692
+  },
+  "2025-12": {
+   "cves": 434,
+   "encoder_exact": 0.5829,
+   "gold_in_candidates": 0.9147,
+   "pick_exact": 0.5853,
+   "answered": 0.2304,
+   "accuracy": 0.97
+  },
+  "2026-01": {
+   "cves": 1362,
+   "encoder_exact": 0.6329,
+   "gold_in_candidates": 0.917,
+   "pick_exact": 0.6424,
+   "answered": 0.2827,
+   "accuracy": 0.8831
+  },
+  "2026-02": {
+   "cves": 1889,
+   "encoder_exact": 0.5749,
+   "gold_in_candidates": 0.8809,
+   "pick_exact": 0.5828,
+   "answered": 0.2567,
+   "accuracy": 0.8845
+  },
+  "2026-03": {
+   "cves": 2446,
+   "encoder_exact": 0.5409,
+   "gold_in_candidates": 0.9002,
+   "pick_exact": 0.5572,
+   "answered": 0.1971,
+   "accuracy": 0.8797
+  },
+  "2026-04": {
+   "cves": 1643,
+   "encoder_exact": 0.5393,
+   "gold_in_candidates": 0.8868,
+   "pick_exact": 0.5545,
+   "answered": 0.2002,
+   "accuracy": 0.9392
+  },
+  "2026-05": {
+   "cves": 1819,
+   "encoder_exact": 0.6625,
+   "gold_in_candidates": 0.9368,
+   "pick_exact": 0.6647,
+   "answered": 0.3073,
+   "accuracy": 0.9696
+  },
+  "2026-06": {
+   "cves": 1364,
+   "encoder_exact": 0.5528,
+   "gold_in_candidates": 0.8776,
+   "pick_exact": 0.5513,
+   "answered": 0.2045,
+   "accuracy": 0.9283
+  },
+  "2026-07": {
+   "cves": 1335,
+   "encoder_exact": 0.5955,
+   "gold_in_candidates": 0.8989,
+   "pick_exact": 0.588,
+   "answered": 0.1888,
+   "accuracy": 0.9206
+  },
+  "2026-08": {
+   "cves": 767,
+   "encoder_exact": 0.4928,
+   "gold_in_candidates": 0.8618,
+   "pick_exact": 0.4785,
+   "answered": 0.086,
+   "accuracy": 0.7727
+  },
+  "2026-09": {
+   "cves": 534,
+   "encoder_exact": 0.4906,
+   "gold_in_candidates": 0.8558,
+   "pick_exact": 0.4775,
+   "answered": 0.1236,
+   "accuracy": 0.8636
+  }
+ },
+ "seconds": 311
+}

@@ -1,0 +1,38 @@
+2026-10-25T22:19:10-0400 >> serve_fit
+2 s inputs read: pool 138785
+12 s pool, neighbours, family tables built
+13 s drift history built
+15 s graded picker label: rows by matches [13, 290, 2605, 18166, 91024, 254790, 354652, 270933, 126264]
+15 s fitting 29 experts
+75 s fit wordpress 136312 saved saved
+81 s fit github 155881 saved saved
+123 s fit kernel 82333 saved saved
+129 s fit vuldb 124705 saved saved
+158 s fit residual 452357 saved saved
+166 s fit kernel_spec 82333 saved saved
+166 s fit a:secalert@redhat.com 74228 saved saved
+182 s fit mitre 601884 saved saved
+190 s fit a:secure@microsoft.com 55639 saved saved
+197 s fit a:psirt@us.ibm.com 48148 saved saved
+206 s fit a:product-security@apple.com 53824 saved saved
+213 s fit a:psirt@cisco.com 39246 saved saved
+214 s fit a:security@huntr.dev 36012 saved saved
+222 s fit a:ics-cert@hq.dhs.gov 34686 saved saved
+230 s fit a:security@android.com 32046 saved saved
+232 s fit a:psirt@huawei.com 26005 saved saved
+234 s fit a:talos-cna@cisco.com 30144 saved saved
+238 s fit a:jenkinsci-cert@googlegroups.com 24791 saved saved
+247 s fit a:chrome-cve-admin@google.com 24275 saved saved
+249 s fit a:psirt@adobe.com 23464 saved saved
+249 s fit a:security@apache.org 23148 saved saved
+253 s fit a:mobile.security@samsung.com 22460 saved saved
+262 s fit a:security_alert@emc.com 18968 saved saved
+262 s fit a:product-security@qualcomm.com 18375 saved saved
+262 s fit a:zdi-disclosures@trendmicro.com 21762 saved saved
+265 s fit a:productcert@siemens.com 18065 saved saved
+271 s fit a:secalert_us@oracle.com 12948 saved saved
+271 s fit a:secure@intel.com 14443 saved saved
+271 s fit a:vultures@jpcert.or.jp 16115 saved saved
+$NVDORACLE_WORK/repo/analysis/reranker/gold/serve.py:292: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "script_sha256": sha256_file(os.path.abspath(__file__)), "fitted_utc": dt.datetime.utcnow().isoformat() + "Z"}
+276 s saved <working folder, not published>

@@ -1,0 +1,8 @@
+MATCH  token ids
+MATCH  text keys
+MATCH  offsets
+MATCH  stored lengths
+MATCH  full lengths
+MATCH  rows
+MATCH  build summary
+PASS: 7/7 items match (0 skipped by --skip); 0 reference files unchecked; 0 candidate-only files -> $NVDORACLE_WORK/repo/results/stage4-20261025/datahost/compare_gold_cache.json

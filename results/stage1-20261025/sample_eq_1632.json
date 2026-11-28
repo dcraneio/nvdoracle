@@ -1,0 +1,18 @@
+{
+ "reference": "$NVDORACLE_DATA/teacher/fresh-1025_1632",
+ "every": 100,
+ "masker_key": "72e00c6a",
+ "audit_key": "a89157a4",
+ "mask_texts": 8174,
+ "mask_differ": 0,
+ "mask_differ_first": [],
+ "audit_texts": 11762,
+ "audit_differ": 0,
+ "audit_differ_first": [],
+ "seconds": {
+  "masker_build": 2.18,
+  "mask": 2.2,
+  "audit_build": 1.33,
+  "audit": 3.84
+ }
+}

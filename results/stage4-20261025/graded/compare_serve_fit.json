@@ -1,0 +1,522 @@
+{
+ "checks": "$NVDORACLE_WORK/repo/tests/compare/ranker_serve_fit.json",
+ "ref": "<working folder, not published>",
+ "cand": "<working folder, not published>",
+ "pass": true,
+ "skipped": [],
+ "map": [
+  "<working folder, not published>=<working folder, not published>"
+ ],
+ "json_ignore": [
+  "(^|/)seconds$",
+  "_s$",
+  "_utc$",
+  "(^|/)script$",
+  "_sha256$",
+  "^/fit_seconds_by_job/",
+  "^/fit_seconds_sum$"
+ ],
+ "items": [
+  {
+   "name": "model a:chrome-cve-admin@google.com_bin.txt",
+   "path": "models/a:chrome-cve-admin@google.com_bin.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "f1bb154faac74983b39ded099ef4e6d459e3d8b22d8f829c88ca3a39bf60c19b",
+   "cand": "f1bb154faac74983b39ded099ef4e6d459e3d8b22d8f829c88ca3a39bf60c19b"
+  },
+  {
+   "name": "model a:chrome-cve-admin@google.com_rank.txt",
+   "path": "models/a:chrome-cve-admin@google.com_rank.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "b04d07bd521e1241d64a35c3fe64009783c4f1ca62d4c192fed7f50260d93846",
+   "cand": "b04d07bd521e1241d64a35c3fe64009783c4f1ca62d4c192fed7f50260d93846"
+  },
+  {
+   "name": "model a:ics-cert@hq.dhs.gov_bin.txt",
+   "path": "models/a:ics-cert@hq.dhs.gov_bin.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "6dfba49c47c3320c1d5bbad3f69ff6fc8f813a2a14fed379efdb163c70c1bfc8",
+   "cand": "6dfba49c47c3320c1d5bbad3f69ff6fc8f813a2a14fed379efdb163c70c1bfc8"
+  },
+  {
+   "name": "model a:ics-cert@hq.dhs.gov_rank.txt",
+   "path": "models/a:ics-cert@hq.dhs.gov_rank.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "373313d8801f014d34acd866e2d3473ac48e3c7adc928d5d68f409649d3a7304",
+   "cand": "373313d8801f014d34acd866e2d3473ac48e3c7adc928d5d68f409649d3a7304"
+  },
+  {
+   "name": "model a:jenkinsci-cert@googlegroups.com_bin.txt",
+   "path": "models/a:jenkinsci-cert@googlegroups.com_bin.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "ffe9880b64db6c04e78f6107ee8686c0588950db8b2655d3099e997a6f27b831",
+   "cand": "ffe9880b64db6c04e78f6107ee8686c0588950db8b2655d3099e997a6f27b831"
+  },
+  {
+   "name": "model a:jenkinsci-cert@googlegroups.com_rank.txt",
+   "path": "models/a:jenkinsci-cert@googlegroups.com_rank.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "d387e58c09b71b04d0419a861d55e69e53123574764114c922246d3844334376",
+   "cand": "d387e58c09b71b04d0419a861d55e69e53123574764114c922246d3844334376"
+  },
+  {
+   "name": "model a:mobile.security@samsung.com_bin.txt",
+   "path": "models/a:mobile.security@samsung.com_bin.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "fcefc9143b1d6231babb3b124ea7a899e8745dbf6d460cfaf946affc058074b1",
+   "cand": "fcefc9143b1d6231babb3b124ea7a899e8745dbf6d460cfaf946affc058074b1"
+  },
+  {
+   "name": "model a:mobile.security@samsung.com_rank.txt",
+   "path": "models/a:mobile.security@samsung.com_rank.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "761f34e3c9cb01bca9295fa6b57222ad94e39c5ca7cd8cd7c6b79ea5e72504a4",
+   "cand": "761f34e3c9cb01bca9295fa6b57222ad94e39c5ca7cd8cd7c6b79ea5e72504a4"
+  },
+  {
+   "name": "model a:product-security@apple.com_bin.txt",
+   "path": "models/a:product-security@apple.com_bin.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "28bca7af17b74afe839026b87fd6c7aa6f6d8a982c31b85fc6439b510b1e5ad0",
+   "cand": "28bca7af17b74afe839026b87fd6c7aa6f6d8a982c31b85fc6439b510b1e5ad0"
+  },
+  {
+   "name": "model a:product-security@apple.com_rank.txt",
+   "path": "models/a:product-security@apple.com_rank.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "8dde8b1849038512a999b3bbf8f51b96b973d9cde372eea322f28a23830463b9",
+   "cand": "8dde8b1849038512a999b3bbf8f51b96b973d9cde372eea322f28a23830463b9"
+  },
+  {
+   "name": "model a:product-security@qualcomm.com_bin.txt",
+   "path": "models/a:product-security@qualcomm.com_bin.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "cfc623d051981445bf9425e2d130bdd0b41fa1157c1ade24e53e78d2c881523e",
+   "cand": "cfc623d051981445bf9425e2d130bdd0b41fa1157c1ade24e53e78d2c881523e"
+  },
+  {
+   "name": "model a:product-security@qualcomm.com_rank.txt",
+   "path": "models/a:product-security@qualcomm.com_rank.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "2beceb0ad80f1b6d48e16ee3b9499fa64049eafccf184db401cb0b45cf7341d7",
+   "cand": "2beceb0ad80f1b6d48e16ee3b9499fa64049eafccf184db401cb0b45cf7341d7"
+  },
+  {
+   "name": "model a:productcert@siemens.com_bin.txt",
+   "path": "models/a:productcert@siemens.com_bin.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "26a8b0b2e228e5046cf43fa72436cd2de3f67bd9d3251c599e291c92279241f5",
+   "cand": "26a8b0b2e228e5046cf43fa72436cd2de3f67bd9d3251c599e291c92279241f5"
+  },
+  {
+   "name": "model a:productcert@siemens.com_rank.txt",
+   "path": "models/a:productcert@siemens.com_rank.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "8ae54e80330c0d18b5fcde9db3682151abfde030caa28a4148aff1d6e55fd3f8",
+   "cand": "8ae54e80330c0d18b5fcde9db3682151abfde030caa28a4148aff1d6e55fd3f8"
+  },
+  {
+   "name": "model a:psirt@adobe.com_bin.txt",
+   "path": "models/a:psirt@adobe.com_bin.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "28b472c1d6d2752b96e7840b94880c647c530c28f9092b63ed0e4dc52cb33d75",
+   "cand": "28b472c1d6d2752b96e7840b94880c647c530c28f9092b63ed0e4dc52cb33d75"
+  },
+  {
+   "name": "model a:psirt@adobe.com_rank.txt",
+   "path": "models/a:psirt@adobe.com_rank.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "5dddf820ea53b9497fa24be01e71e21439b94486d7c06bbf8772e3b4ecae18cc",
+   "cand": "5dddf820ea53b9497fa24be01e71e21439b94486d7c06bbf8772e3b4ecae18cc"
+  },
+  {
+   "name": "model a:psirt@cisco.com_bin.txt",
+   "path": "models/a:psirt@cisco.com_bin.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "429704cd0c7bce5d73983764b0512cf40c58395b64324f055463fbbcdc40ff6f",
+   "cand": "429704cd0c7bce5d73983764b0512cf40c58395b64324f055463fbbcdc40ff6f"
+  },
+  {
+   "name": "model a:psirt@cisco.com_rank.txt",
+   "path": "models/a:psirt@cisco.com_rank.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "6876bc84051aff0152a8c532e47ec6ca4a28039c2b879a3e33ea087cd08bf446",
+   "cand": "6876bc84051aff0152a8c532e47ec6ca4a28039c2b879a3e33ea087cd08bf446"
+  },
+  {
+   "name": "model a:psirt@huawei.com_bin.txt",
+   "path": "models/a:psirt@huawei.com_bin.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "8a283a325418267a3303e9871b475ce523d25030956e4a0fabb8f30efe0a866e",
+   "cand": "8a283a325418267a3303e9871b475ce523d25030956e4a0fabb8f30efe0a866e"
+  },
+  {
+   "name": "model a:psirt@huawei.com_rank.txt",
+   "path": "models/a:psirt@huawei.com_rank.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "64f5c60e723473302920bad7dc05c04ce48b0bcd44dbb5bd389877e6824c914f",
+   "cand": "64f5c60e723473302920bad7dc05c04ce48b0bcd44dbb5bd389877e6824c914f"
+  },
+  {
+   "name": "model a:psirt@us.ibm.com_bin.txt",
+   "path": "models/a:psirt@us.ibm.com_bin.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "8d73642562952d8684266eb545e6d8cbec7fd5ee119a98e677ffafd20600f97e",
+   "cand": "8d73642562952d8684266eb545e6d8cbec7fd5ee119a98e677ffafd20600f97e"
+  },
+  {
+   "name": "model a:psirt@us.ibm.com_rank.txt",
+   "path": "models/a:psirt@us.ibm.com_rank.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "07567df69b3743d1dc4e2a3bea9138c938ab7e3eba26049d7613fef99bc1dc4a",
+   "cand": "07567df69b3743d1dc4e2a3bea9138c938ab7e3eba26049d7613fef99bc1dc4a"
+  },
+  {
+   "name": "model a:secalert@redhat.com_bin.txt",
+   "path": "models/a:secalert@redhat.com_bin.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "828c4f757c75ed75923948590cfdc12a78f77bb0d871e2535505641254109d36",
+   "cand": "828c4f757c75ed75923948590cfdc12a78f77bb0d871e2535505641254109d36"
+  },
+  {
+   "name": "model a:secalert@redhat.com_rank.txt",
+   "path": "models/a:secalert@redhat.com_rank.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "39d1a8c96785bed463cf8f1f96358d70264eb36f5a003b0ef5153c522cbd0fa2",
+   "cand": "39d1a8c96785bed463cf8f1f96358d70264eb36f5a003b0ef5153c522cbd0fa2"
+  },
+  {
+   "name": "model a:secalert_us@oracle.com_bin.txt",
+   "path": "models/a:secalert_us@oracle.com_bin.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "0429a3b1881ed9fac6e17bab94cf236f442ce8fa2c397504eb05a4a22dc89222",
+   "cand": "0429a3b1881ed9fac6e17bab94cf236f442ce8fa2c397504eb05a4a22dc89222"
+  },
+  {
+   "name": "model a:secalert_us@oracle.com_rank.txt",
+   "path": "models/a:secalert_us@oracle.com_rank.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "6227fb2774301623d39fe58a5879a13994a73729029dfb4e2ee417bf3804c43a",
+   "cand": "6227fb2774301623d39fe58a5879a13994a73729029dfb4e2ee417bf3804c43a"
+  },
+  {
+   "name": "model a:secure@intel.com_bin.txt",
+   "path": "models/a:secure@intel.com_bin.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "191c4e1a8d9901dadce5f25134986000dbc5d7bad92f9856fa803652ac44dfaf",
+   "cand": "191c4e1a8d9901dadce5f25134986000dbc5d7bad92f9856fa803652ac44dfaf"
+  },
+  {
+   "name": "model a:secure@intel.com_rank.txt",
+   "path": "models/a:secure@intel.com_rank.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "48ce3cb1b55ef5b5b8a123d1cbf1f0bc1a837babc8392af7354ac4ba445a43f4",
+   "cand": "48ce3cb1b55ef5b5b8a123d1cbf1f0bc1a837babc8392af7354ac4ba445a43f4"
+  },
+  {
+   "name": "model a:secure@microsoft.com_bin.txt",
+   "path": "models/a:secure@microsoft.com_bin.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "9ee6d8aebc9e3bfa5ef23cb1b4f5c36cec6f308b8b1a2eefdd96b3c8769c24e8",
+   "cand": "9ee6d8aebc9e3bfa5ef23cb1b4f5c36cec6f308b8b1a2eefdd96b3c8769c24e8"
+  },
+  {
+   "name": "model a:secure@microsoft.com_rank.txt",
+   "path": "models/a:secure@microsoft.com_rank.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "ed74fbc0a3f57694df38bc92d8c1db8ae994d5f254cf2890248ca3b197077066",
+   "cand": "ed74fbc0a3f57694df38bc92d8c1db8ae994d5f254cf2890248ca3b197077066"
+  },
+  {
+   "name": "model a:security@android.com_bin.txt",
+   "path": "models/a:security@android.com_bin.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "a314b72295ca59b85a82c382064d33f9c129b318476782cc415c0c994bf95177",
+   "cand": "a314b72295ca59b85a82c382064d33f9c129b318476782cc415c0c994bf95177"
+  },
+  {
+   "name": "model a:security@android.com_rank.txt",
+   "path": "models/a:security@android.com_rank.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "8350a1c8ae1526ee544ead3287cd740a60657ca43aab664e67631334601ef18a",
+   "cand": "8350a1c8ae1526ee544ead3287cd740a60657ca43aab664e67631334601ef18a"
+  },
+  {
+   "name": "model a:security@apache.org_bin.txt",
+   "path": "models/a:security@apache.org_bin.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "9ab20befe26deebfcb024b171efdcfc252ad0b4964d874b620f6b73007f13a64",
+   "cand": "9ab20befe26deebfcb024b171efdcfc252ad0b4964d874b620f6b73007f13a64"
+  },
+  {
+   "name": "model a:security@apache.org_rank.txt",
+   "path": "models/a:security@apache.org_rank.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "cf47423c194b8940c126cdbbb54f8b4311cee2058ff6d2aacd44bae875bd2224",
+   "cand": "cf47423c194b8940c126cdbbb54f8b4311cee2058ff6d2aacd44bae875bd2224"
+  },
+  {
+   "name": "model a:security@huntr.dev_bin.txt",
+   "path": "models/a:security@huntr.dev_bin.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "e9ed6e166d5aa71efed9433b5da01a20dec02f1ee89915471e342257a6a2d7ff",
+   "cand": "e9ed6e166d5aa71efed9433b5da01a20dec02f1ee89915471e342257a6a2d7ff"
+  },
+  {
+   "name": "model a:security@huntr.dev_rank.txt",
+   "path": "models/a:security@huntr.dev_rank.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "02d2627a43246857fc3746fb024fba601fae5316db2cfcbb809dd481446d74de",
+   "cand": "02d2627a43246857fc3746fb024fba601fae5316db2cfcbb809dd481446d74de"
+  },
+  {
+   "name": "model a:security_alert@emc.com_bin.txt",
+   "path": "models/a:security_alert@emc.com_bin.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "af56b089fc9e348401dd305e6b56f80a02701f918a1305caf191e2c7c13632bd",
+   "cand": "af56b089fc9e348401dd305e6b56f80a02701f918a1305caf191e2c7c13632bd"
+  },
+  {
+   "name": "model a:security_alert@emc.com_rank.txt",
+   "path": "models/a:security_alert@emc.com_rank.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "7c851062dfb7a71aec6d4ef246e3ffe25acee29a62fc61b37b189c6cf1cb2c6e",
+   "cand": "7c851062dfb7a71aec6d4ef246e3ffe25acee29a62fc61b37b189c6cf1cb2c6e"
+  },
+  {
+   "name": "model a:talos-cna@cisco.com_bin.txt",
+   "path": "models/a:talos-cna@cisco.com_bin.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "4f3e79173773e94f8da23f85c233fce0829ce8971675838c475abc0b0936c949",
+   "cand": "4f3e79173773e94f8da23f85c233fce0829ce8971675838c475abc0b0936c949"
+  },
+  {
+   "name": "model a:talos-cna@cisco.com_rank.txt",
+   "path": "models/a:talos-cna@cisco.com_rank.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "3a70e4944218ef81aaa818c477842856db4bf7c9498cfc8ed8c9b8e1ca563370",
+   "cand": "3a70e4944218ef81aaa818c477842856db4bf7c9498cfc8ed8c9b8e1ca563370"
+  },
+  {
+   "name": "model a:vultures@jpcert.or.jp_bin.txt",
+   "path": "models/a:vultures@jpcert.or.jp_bin.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "e005f1e921d12494c6f5577aa00e5b53f19fc2cdc3c99f81340b0e2ff8a16af5",
+   "cand": "e005f1e921d12494c6f5577aa00e5b53f19fc2cdc3c99f81340b0e2ff8a16af5"
+  },
+  {
+   "name": "model a:vultures@jpcert.or.jp_rank.txt",
+   "path": "models/a:vultures@jpcert.or.jp_rank.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "1f32495c3faa76f4edfffd164ee01408e187f0e1488b38453e9ee1a58c8f2f19",
+   "cand": "1f32495c3faa76f4edfffd164ee01408e187f0e1488b38453e9ee1a58c8f2f19"
+  },
+  {
+   "name": "model a:zdi-disclosures@trendmicro.com_bin.txt",
+   "path": "models/a:zdi-disclosures@trendmicro.com_bin.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "e5983fa2a4be089022bb94cc3cdb81be9df76c8977bac36811f3ca7bddb6d1e1",
+   "cand": "e5983fa2a4be089022bb94cc3cdb81be9df76c8977bac36811f3ca7bddb6d1e1"
+  },
+  {
+   "name": "model a:zdi-disclosures@trendmicro.com_rank.txt",
+   "path": "models/a:zdi-disclosures@trendmicro.com_rank.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "82a3c6d961f7324ebda1b58774349833898d5e8ff98d96697eb5e7649e6d8898",
+   "cand": "82a3c6d961f7324ebda1b58774349833898d5e8ff98d96697eb5e7649e6d8898"
+  },
+  {
+   "name": "model github_bin.txt",
+   "path": "models/github_bin.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "09453cc643889373efb27410cdcda33db20d07781906169f33e29d58adc817ed",
+   "cand": "09453cc643889373efb27410cdcda33db20d07781906169f33e29d58adc817ed"
+  },
+  {
+   "name": "model github_rank.txt",
+   "path": "models/github_rank.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "91fa23fbec1a92f3549da9cac957583427e4b20322e7de6ba940644fc2f965dc",
+   "cand": "91fa23fbec1a92f3549da9cac957583427e4b20322e7de6ba940644fc2f965dc"
+  },
+  {
+   "name": "model kernel_bin.txt",
+   "path": "models/kernel_bin.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "3efe126d027898a1884f9f8fb34b44e2b17567ee336466aad4efc8a506370756",
+   "cand": "3efe126d027898a1884f9f8fb34b44e2b17567ee336466aad4efc8a506370756"
+  },
+  {
+   "name": "model kernel_rank.txt",
+   "path": "models/kernel_rank.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "c298c6d2d411961193f953aa53923b3e0228d730377e952888d1c755d1a03381",
+   "cand": "c298c6d2d411961193f953aa53923b3e0228d730377e952888d1c755d1a03381"
+  },
+  {
+   "name": "model kernel_spec_bin.txt",
+   "path": "models/kernel_spec_bin.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "ba39b2facfe1d012eeea0721fa095db5745889b857d75bdd71fe4b4d94cb633c",
+   "cand": "ba39b2facfe1d012eeea0721fa095db5745889b857d75bdd71fe4b4d94cb633c"
+  },
+  {
+   "name": "model kernel_spec_rank.txt",
+   "path": "models/kernel_spec_rank.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "241016194bc86c628fff4ed4d085b0a551064bd91b55e55d193ddd565ae45e15",
+   "cand": "241016194bc86c628fff4ed4d085b0a551064bd91b55e55d193ddd565ae45e15"
+  },
+  {
+   "name": "model mitre_bin.txt",
+   "path": "models/mitre_bin.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "bb58acdc7dd42083fb1381595763cb0b34da9fd91ab477f90fc816353ccb60e9",
+   "cand": "bb58acdc7dd42083fb1381595763cb0b34da9fd91ab477f90fc816353ccb60e9"
+  },
+  {
+   "name": "model mitre_rank.txt",
+   "path": "models/mitre_rank.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "86ac04924139e1f0c3977ab41c13c198013d6a629e3acf2ee402e6c2fb83472e",
+   "cand": "86ac04924139e1f0c3977ab41c13c198013d6a629e3acf2ee402e6c2fb83472e"
+  },
+  {
+   "name": "model residual_bin.txt",
+   "path": "models/residual_bin.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "e61c66b89b0eefd241389ecb86cc16c935673302b7d6b120a3e883c3acf1b516",
+   "cand": "e61c66b89b0eefd241389ecb86cc16c935673302b7d6b120a3e883c3acf1b516"
+  },
+  {
+   "name": "model residual_rank.txt",
+   "path": "models/residual_rank.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "2786bf76db21d50a940fc185a7600c1101dbc5030617bcf3a2e15a49ec2498ec",
+   "cand": "2786bf76db21d50a940fc185a7600c1101dbc5030617bcf3a2e15a49ec2498ec"
+  },
+  {
+   "name": "model vuldb_bin.txt",
+   "path": "models/vuldb_bin.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "8af7387fbb062a280a104277952c5239fa36a2891574401d44b0c16a6a0029c1",
+   "cand": "8af7387fbb062a280a104277952c5239fa36a2891574401d44b0c16a6a0029c1"
+  },
+  {
+   "name": "model vuldb_rank.txt",
+   "path": "models/vuldb_rank.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "3e106e839044f68f4fbb83b2800df08f28372eaa018326b036274a9e5822517e",
+   "cand": "3e106e839044f68f4fbb83b2800df08f28372eaa018326b036274a9e5822517e"
+  },
+  {
+   "name": "model wordpress_bin.txt",
+   "path": "models/wordpress_bin.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "5b9b7fcb44c5adaaf3768cb492153717187809062a2b21c6d71036870e6d8b71",
+   "cand": "5b9b7fcb44c5adaaf3768cb492153717187809062a2b21c6d71036870e6d8b71"
+  },
+  {
+   "name": "model wordpress_rank.txt",
+   "path": "models/wordpress_rank.txt",
+   "kind": "bytes",
+   "match": true,
+   "ref": "68cd85b43bc21e5380d81fe379014508857405f16e4597b114861362e60493b8",
+   "cand": "68cd85b43bc21e5380d81fe379014508857405f16e4597b114861362e60493b8"
+  },
+  {
+   "name": "state",
+   "path": "state.pkl",
+   "kind": "pickle",
+   "match": true,
+   "how": "loaded",
+   "ignored": [
+    "^/fitted_utc$",
+    "^/script_sha256$"
+   ],
+   "ref_sha256": "c19c86835509698ef68b831a8ee458a27f56df319d1d6a708bfb9ac65df9a8d9",
+   "cand_sha256": "897c06043ffb10d8bf1a741f3627067ba1dc4f40be022d8c8e459cfa0e4daf50"
+  },
+  {
+   "name": "pool tf-idf",
+   "path": "pool_tfidf.npz",
+   "kind": "arrays",
+   "match": true,
+   "arrays": 5,
+   "differs": []
+  },
+  {
+   "name": "fit record",
+   "path": "fit.json",
+   "kind": "json",
+   "match": true,
+   "compared_leaves": 300,
+   "ignored_keys": [
+    "/fitted_utc",
+    "/script_sha256"
+   ],
+   "differs": [],
+   "n_differs": 0
+  }
+ ],
+ "unchecked_ref_files": [],
+ "candidate_only_files": [],
+ "tool_sha8": "8bb260a2"
+}

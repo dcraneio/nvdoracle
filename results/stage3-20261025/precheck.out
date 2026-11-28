@@ -1,0 +1,44 @@
+20:51:05 >> secfacts
+20:51:14 >> table
+20:51:28 >> drift
+20:51:32 >> kernel
+20:51:47 >> specfeat
+20:51:55 >> vectors
+20:51:59 >> compose
+20:52:04 >> score.sh
+MATCH  sections facts
+MATCH  table features
+MATCH  table candidates
+MATCH  table summary
+MATCH  drift features
+MATCH  drift info
+SKIP   experts per CVE
+SKIP   experts summary
+SKIP   experts candidate scores
+SKIP   experts curve
+SKIP   experts curve arrays
+SKIP   global stub
+DIFFER kernel classes  [{"key": "/inputs[4]", "ref": "$NVDORACLE_DATA/cache/empty.jsonl.gz", "cand": "<missing>"}]
+MATCH  kernel classes per CVE
+MATCH  spec features
+MATCH  spec features info
+SKIP   spec experts per CVE
+SKIP   spec experts summary
+SKIP   spec experts candidate scores
+SKIP   lines
+SKIP   lines per CVE
+MATCH  pick vectors
+DIFFER pick vectors check  [{"key": "/pick_mismatch", "ref": 0, "cand": "<missing>"}, {"key": "/runner_mismatch", "ref": 0, "cand": "<missing>"}]
+MATCH  composed out-of-fold
+MATCH  composed out-of-fold summary
+FAIL: 12/25 items match (11 skipped by --skip); 0 reference files unchecked; 0 candidate-only files -> /tmp/rk3/compare_chain.json
+MATCH  sections facts
+MATCH  gold picks
+MATCH  gold summary
+MATCH  per-metric picks
+MATCH  per-metric rows
+MATCH  per-metric summary
+MATCH  arbitrated picks
+MATCH  arbitration summary
+PASS: 8/8 items match (0 skipped by --skip); 0 reference files unchecked; 0 candidate-only files -> /tmp/rk3/compare_score.json
+20:53:05 PRECHECK DONE

@@ -1,0 +1,26 @@
+train {'no_reference_text': 16240, 'shared_only': 7191, 'thin_specific': 8918, 'substantial': 83232} 115581
+val {'no_reference_text': 2717, 'shared_only': 636, 'thin_specific': 1556, 'substantial': 18295} 23204
+test {'no_reference_text': 1047, 'shared_only': 563, 'thin_specific': 1049, 'substantial': 12174} 14833
+ctivsp {'no_reference_text': 186, 'shared_only': 20, 'thin_specific': 72, 'substantial': 721} 999
+all {'no_reference_text': 20190, 'shared_only': 8410, 'thin_specific': 11595, 'substantial': 114422} 154617
+why no text: [{"reason": "fetched, but no usable section", "cves": 9532}, {"reason": "fetches failed", "cves": 8917}, {"reason": "never fetched (deferred/not planned)", "cves": 1741}]
+  3077  vuldb.com  (out_aggregator)
+  2395  github.com  (ghweb)
+  1276  helpx.adobe.com  (bulletin)
+  1062  github.com  (github_api)
+   635  launchpad.support.sap.com  (out_sap)
+   512  packetstormsecurity.com  (js_rendered)
+   490  fortiguard.com  (static_tail)
+   390  www.arubanetworks.com  (static_tail)
+   386  portal.msrc.microsoft.com  (msrc)
+   376  nvidia.custhelp.com  (static_tail)
+   371  security.samsungmobile.com  (bulletin)
+   367  wiki.scn.sap.com  (static_tail)
+   346  www.sap.com  (static_tail)
+   302  www.jetbrains.com  (static_tail)
+   298  download.schneider-electric.com  (static_tail)
+   267  gitlab.com  (bulk_or_api)
+   225  medium.com  (static_tail)
+   223  forums.ivanti.com  (static_tail)
+   211  www.autodesk.com  (static_tail)
+   210  phpgurukul.com  (static_tail)

@@ -1,0 +1,5 @@
+21:23:06 >> goldcache_old
+rows 1079072 unique texts 881576 26 s
+ids 433307053 stored, 433352736 full; 881576 texts from the source cache, 0 tokenized 38 s
+near-duplicates 66057 56 s
+{"files": ["$NVDORACLE_DATA/derived/refs-sections-20261014-gold.jsonl.gz"], "cap": 8192, "rows": 1079072, "unique_texts": 881576, "stored_ids": 433307053, "full_tokens": 433352736, "near_duplicate_rows": 66057, "texts_over_cap": 30, "seconds": 64, "script_sha256": "7006a0f1e29140406b756c4cf138f3ea6bdcc637e6f3f58bfce602e6e1a8d99c", "from_cache": "$NVDORACLE_DATA/tokcache/sections-modernbert-large", "texts_from_cache": 881576, "texts_tokenized": 0}
